@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-11-28T08:37:50.385811+00:00",
+ "generated_at": "2026-11-29T08:13:04.308462+00:00",
  "scanned_labs": 110,
- "scanned_jobs": 9167,
+ "scanned_jobs": 9168,
  "by_kind": {
-  "blindspot": 393,
-  "tracked": 181,
-  "discovery": 331,
+  "blindspot": 392,
+  "tracked": 167,
+  "discovery": 330,
   "evergreen": 25
  },
- "total_listings": 930,
- "matched": 181,
+ "total_listings": 914,
+ "matched": 167,
  "off_board_file": 6,
  "evergreen": 25,
  "xposts": 18,
- "discover": 724,
+ "discover": 722,
  "simplify": {
   "season": "Summer2027",
   "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
   "tried": [
-   "Summer2027: 5313 live",
+   "Summer2027: 5306 live",
    "Summer2028: HTTP 404",
-   "Summer2026: 5313 live"
+   "Summer2026: 5306 live"
   ],
   "newest_entry_age_days": 0,
   "stale": false,
-  "total": 17759,
-  "active": 5313,
-  "phd": 1301,
-  "blindspot": 393,
-  "discovery": 429,
+  "total": 17688,
+  "active": 5306,
+  "phd": 1299,
+  "blindspot": 392,
+  "discovery": 428,
   "dropped_tracked": 79,
   "dropped_category": 386,
   "dropped_excluded": 14,
   "by_title": 110,
-  "discovery_after_title_filter": 331
+  "discovery_after_title_filter": 330
  },
- "new": 30,
+ "new": 1,
  "by_lab": [
   {
    "lab": "Microsoft / MSR",
    "ats": "eightfold",
    "slug": "apply.careers.microsoft.com/microsoft.com",
-   "postings": 90,
+   "postings": 89,
    "matched": 66,
    "evergreen": 0,
    "error": null
@@ -50,7 +50,7 @@
    "lab": "Waymo",
    "ats": "greenhouse",
    "slug": "waymo",
-   "postings": 352,
+   "postings": 353,
    "matched": 38,
    "evergreen": 0,
    "error": null
@@ -464,7 +464,7 @@
    "lab": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "postings": 108,
+   "postings": 109,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -991,7 +991,7 @@
    "matched": 0,
    "evergreen": 0,
    "error": "ValueError: http 429 on 'research intern'",
-   "carried": 6
+   "carried": 0
   },
   {
    "lab": "Langfuse",
@@ -1010,7 +1010,7 @@
    "matched": 0,
    "evergreen": 0,
    "error": "ValueError: http 429 on 'research intern'",
-   "carried": 6
+   "carried": 0
   },
   {
    "lab": "Sony (global)",
@@ -1020,7 +1020,7 @@
    "matched": 0,
    "evergreen": 0,
    "error": "ValueError: http 429 on 'research intern'",
-   "carried": 1
+   "carried": 0
   },
   {
    "lab": "Samsung Research",
@@ -1030,7 +1030,7 @@
    "matched": 0,
    "evergreen": 0,
    "error": "ValueError: http 429 on 'research intern'",
-   "carried": 1
+   "carried": 0
   }
  ],
  "silent_labs": [
