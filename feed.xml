@@ -5,7 +5,14 @@
   <link rel="alternate" href="https://phd-intern-board.github.io/"/>
   <link rel="self" href="https://phd-intern-board.github.io/feed.xml"/>
   <id>https://phd-intern-board.github.io/</id>
-  <updated>2026-11-27T23:55:59+00:00</updated>
+  <updated>2026-11-29T23:46:54+00:00</updated>
+  <entry>
+    <title>Meta &#8212; Research Scientist Intern - PyTorch On-Device - PhD</title>
+    <link rel="alternate" href="https://www.metacareers.com/jobs/1446699654285629"/>
+    <id>urn:phd-intern-board:simplify:b71d0248-c58c-4ea6-ac3f-a086a68eec41</id>
+    <updated>2026-11-29T23:46:54+00:00</updated>
+    <summary>Menlo Park, CA · Big tech</summary>
+  </entry>
   <entry>
     <title>Microsoft &#8212; Research Intern - Distributed AI systems for agentic workflows</title>
     <link rel="alternate" href="https://apply.careers.microsoft.com/careers/job/1970393557106762"/>
@@ -418,12 +425,5 @@
     <id>urn:phd-intern-board:simplify:4edf0f90-682a-46d8-b1c3-0b640372e7dd</id>
     <updated>2026-11-20T00:00:00+00:00</updated>
     <summary>Malta, NY · Other · PhD</summary>
-  </entry>
-  <entry>
-    <title>Thomson Reuters &#8212; Research Intern - Multiple Teams</title>
-    <link rel="alternate" href="https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom-London/Research-Intern---Agentic-AI---NLP---ML_JREQ205375"/>
-    <id>urn:phd-intern-board:simplify:c747d4ed-3d3e-4384-891a-5c604173888e</id>
-    <updated>2026-11-20T00:00:00+00:00</updated>
-    <summary>London, UK · Other · PhD</summary>
   </entry>
 </feed>
