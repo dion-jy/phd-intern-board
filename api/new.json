@@ -1,65 +1,18 @@
 {
- "generated_at": "2026-12-01T16:56:26.149001+00:00",
+ "generated_at": "2026-12-02T22:18:44.473438+00:00",
  "first_run": false,
- "count": 17,
+ "count": 36,
  "jobs": [
   {
-   "company": "Wayve",
-   "tier": "startup",
-   "ats": "ashby",
-   "domain": "wayve.ai",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "Intern, MEGA",
-   "location": "Sunnyvale, California USA",
-   "url": "https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb",
-   "posted_at": "2026-12-01T14:22:35.034+00:00",
-   "department": "Wayve Labs",
-   "confidence": "medium",
-   "match": [
-    "body-research-role"
-   ],
-   "phd": false,
-   "job_id": "ashby:wayve:ccae83b5-3a5e-45d6-8c6c-22b55577d3cb",
-   "order": 0,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Wayve",
-   "tier": "startup",
-   "ats": "ashby",
-   "domain": "wayve.ai",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "Intern, Spatial AI",
-   "location": "Vancouver, Canada; Sunnyvale, California USA",
-   "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
-   "posted_at": "2026-12-01T14:20:57.964+00:00",
-   "department": "Wayve Labs",
-   "confidence": "medium",
-   "match": [
-    "title-research"
-   ],
-   "phd": false,
-   "job_id": "ashby:wayve:4647155f-9251-4dd8-90e7-66acf43da25d",
-   "order": 1,
-   "regions": [
-    "Canada",
-    "US"
-   ]
-  },
-  {
-   "company": "TikTok",
+   "company": "Apple",
    "tier": "bigtech",
    "ats": "simplify",
    "source": "simplify",
    "kind": "blindspot",
-   "title": "AI Agent Research Engineer Intern",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7712474642816764213",
-   "posted_at": "2026-12-01T11:33:03+00:00",
+   "title": "Adaptive Modeling Speech Intern",
+   "location": "Cambridge, UK",
+   "url": "https://jobs.apple.com/en-us/details/200697450",
+   "posted_at": "2026-12-02T15:58:54+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
@@ -67,121 +20,89 @@
    ],
    "phd": true,
    "degrees": [
+    "Master's",
     "PhD"
    ],
    "sponsorship": "Other",
    "terms": [
-    "Winter 2027"
+    "N/A"
    ],
-   "domain": "bytedance.com",
-   "job_id": "simplify:acc20cfa-5e62-4300-80ca-c587dcd3a2df",
+   "domain": "apple.com",
+   "job_id": "simplify:7ff6d6a6-f7ff-4002-a487-3495a7a1513a",
+   "order": 0,
+   "regions": [
+    "UK"
+   ]
+  },
+  {
+   "company": "Wayve",
+   "tier": "startup",
+   "ats": "ashby",
+   "domain": "wayve.ai",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "Intern, FORGE",
+   "location": "London, United Kingdom; Vancouver, Canada; Sunnyvale, California USA",
+   "url": "https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1",
+   "posted_at": "2026-12-02T13:52:22.914+00:00",
+   "department": "Wayve Labs",
+   "confidence": "medium",
+   "match": [
+    "body-research-role"
+   ],
+   "phd": true,
+   "job_id": "ashby:wayve:cc8748b7-4391-4a04-a302-75413ccd0ee1",
+   "order": 1,
+   "regions": [
+    "UK",
+    "Canada",
+    "US"
+   ]
+  },
+  {
+   "company": "Flexion Robotics",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Research Intern - World Representations",
+   "location": "SF, Zürich, Switzerland",
+   "url": "https://apply.workable.com/flexion-robotics/j/41D551E5FD/apply",
+   "posted_at": "2026-12-02T12:56:05+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:4119cc71-3201-4ac5-9551-800bda42bc8b",
    "order": 2,
    "regions": [
+    "Europe",
     "US"
    ]
   },
   {
-   "company": "Meta",
-   "tier": "bigtech",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "blindspot",
-   "title": "Research Scientist Intern - Multimodal Agentic Post-Training",
-   "location": "Menlo Park, CA, NYC",
-   "url": "https://www.metacareers.com/jobs/4748097332169551",
-   "posted_at": "2026-12-01T03:00:29+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-research-title"
-   ],
-   "phd": false,
-   "degrees": [],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "meta.com",
-   "job_id": "simplify:764cf40b-f340-4e08-b750-522b43d29670",
-   "order": 3,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Snorkel AI",
+   "company": "Calico Labs",
    "tier": "other",
    "ats": "simplify",
    "source": "simplify",
    "kind": "discovery",
-   "title": "Research Internship - Human AI Systems",
-   "location": "SF, NYC",
-   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
-   "posted_at": "2026-12-01T01:55:52+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-strong"
-   ],
-   "phd": true,
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "",
-   "job_id": "simplify:1c0d6e08-4a37-45bd-8dc9-440e30f2e8a2",
-   "order": 4,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Snorkel AI",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "Research Intern - Open Benchmarks Red Team",
-   "location": "SF, NYC",
-   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004",
-   "posted_at": "2026-12-01T01:29:14+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-strong"
-   ],
-   "phd": true,
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "",
-   "job_id": "simplify:669afffc-3c95-4392-ba98-128ac12ff92f",
-   "order": 5,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Texas Instruments",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "Systems Engineer Intern - Edge AI",
-   "location": "Dallas, TX",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332",
-   "posted_at": "2026-11-30T23:36:22+00:00",
+   "title": "Machine Learning for Molecule Design Intern",
+   "location": "South SF",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8967962002",
+   "posted_at": "2026-12-02T03:29:19+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
@@ -196,81 +117,25 @@
    ],
    "sponsorship": "Other",
    "terms": [
-    "N/A"
+    "Summer 2027"
    ],
    "domain": "",
-   "job_id": "simplify:35078432-ca48-4e07-b0d4-997ab0591ae9",
-   "order": 6,
+   "job_id": "simplify:b77011dd-08a1-4a14-bbc9-87a128ce460c",
+   "order": 3,
    "regions": [
     "US"
    ]
   },
   {
-   "company": "Meta",
-   "tier": "bigtech",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "blindspot",
-   "title": "Research Scientist Intern - AI Core Machine Learning",
-   "location": "NYC",
-   "url": "https://www.metacareers.com/jobs/2725531314532977",
-   "posted_at": "2026-11-30T23:10:47+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-research-title"
-   ],
-   "phd": false,
-   "degrees": [],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "meta.com",
-   "job_id": "simplify:cf49f96a-ec34-4c82-85ad-6214ed997331",
-   "order": 7,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Meta",
-   "tier": "bigtech",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "blindspot",
-   "title": "Research Scientist Intern - Optical Metrology",
-   "location": "Redmond, WA",
-   "url": "https://www.metacareers.com/jobs/1454731929468335",
-   "posted_at": "2026-11-30T23:10:47+00:00",
-   "department": "Hardware",
-   "confidence": "medium",
-   "match": [
-    "simplify-research-title"
-   ],
-   "phd": false,
-   "degrees": [],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "meta.com",
-   "job_id": "simplify:e7051786-cf6c-4d11-8d89-9ede435263e4",
-   "order": 8,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Datadog",
+   "company": "Calico Labs",
    "tier": "other",
    "ats": "simplify",
    "source": "simplify",
    "kind": "discovery",
-   "title": "Research Science Intern",
-   "location": "NYC",
-   "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
-   "posted_at": "2026-11-30T15:23:01+00:00",
+   "title": "Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern",
+   "location": "South SF",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8967959002",
+   "posted_at": "2026-12-02T03:29:01+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
@@ -280,84 +145,7 @@
    ],
    "phd": true,
    "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "",
-   "job_id": "simplify:2891126a-bf78-4d0d-95f9-5f4050c16463",
-   "order": 9,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Waymo",
-   "tier": "bigtech",
-   "ats": "greenhouse",
-   "domain": "waymo.com",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "2027 Summer Intern, PhD, Research, Multimodal LLM",
-   "location": "Mountain View, CA, USA; Mountain View (US-MTV-EMF680)",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8418200",
-   "posted_at": "2026-11-30T13:04:33-05:00",
-   "department": "Pipeline (N/A)",
-   "confidence": "high",
-   "match": [
-    "title-strong"
-   ],
-   "phd": true,
-   "job_id": "greenhouse:waymo:8418200",
-   "order": 10,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Waymo",
-   "tier": "bigtech",
-   "ats": "greenhouse",
-   "domain": "waymo.com",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "2027 Summer Intern, PhD, Generative Sensor Simulation",
-   "location": "Mountain View, California, United States; Mountain View (US-MTV-EMF680)",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8414710",
-   "posted_at": "2026-11-30T12:57:27-05:00",
-   "department": "Pipeline (N/A)",
-   "confidence": "high",
-   "match": [
-    "title-strong"
-   ],
-   "phd": true,
-   "job_id": "greenhouse:waymo:8414710",
-   "order": 11,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "ASML",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "AI & Computational Science Intern",
-   "location": "San Diego, CA",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--AI---Computational-Science--Virtual-Source_J-00359008",
-   "posted_at": "2026-11-30T00:00:00+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
+    "Master's",
     "PhD"
    ],
    "sponsorship": "Other",
@@ -365,8 +153,103 @@
     "Summer 2027"
    ],
    "domain": "",
-   "job_id": "simplify:a0e15362-1362-49ad-8197-c9b8bb9060bd",
-   "order": 12,
+   "job_id": "simplify:4a4636b1-43e0-4545-81ab-f22f56acf17c",
+   "order": 4,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Calico Labs",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Machine Learning and Genomics Intern",
+   "location": "South SF",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8967953002",
+   "posted_at": "2026-12-02T03:28:49+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:0a5b72b7-724f-4cb2-aa77-b7e6655b7903",
+   "order": 5,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Microsoft",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Research Intern - AI-Assisted Hardware Design and Security",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
+   "posted_at": "2026-12-02T02:11:11+00:00",
+   "department": "Hardware",
+   "confidence": "medium",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "microsoft.com",
+   "job_id": "simplify:c6e71168-5228-45f2-aae2-4d2e90ad34a0",
+   "order": 6,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Microsoft",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
+   "posted_at": "2026-12-02T02:11:10+00:00",
+   "department": "Hardware",
+   "confidence": "medium",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "microsoft.com",
+   "job_id": "simplify:8e06a607-9399-48e5-8bf0-e469a69d5d8a",
+   "order": 7,
    "regions": [
     "US"
    ]
@@ -378,21 +261,424 @@
    "domain": "microsoft.com",
    "source": "ats",
    "kind": "tracked",
-   "title": "AI for Science Internship - AI for biomolecular modelling and simulation",
-   "location": "Germany, Berlin, Berlin; United Kingdom, Cambridgeshire, Cambridge",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557106763",
-   "posted_at": "2026-11-27T14:55:35+00:00",
-   "department": "HR Group",
+   "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
+   "posted_at": "2026-12-02T00:04:51+00:00",
+   "department": "Cloud + AI",
+   "confidence": "high",
+   "match": [
+    "title-strong"
+   ],
+   "phd": false,
+   "job_id": "eightfold:microsoft.com:1970393557113294",
+   "order": 8,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Snorkel AI",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Research Intern",
+   "location": "SF, NYC",
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004",
+   "posted_at": "2026-12-02T00:02:30+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:ac07ca3a-2ab0-4872-8cfe-b1e6ab1b6849",
+   "order": 9,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Apple",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Machine Learning Research Intern - Science of Training",
+   "location": "Cambridge, UK",
+   "url": "https://jobs.apple.com/en-us/details/200697050",
+   "posted_at": "2026-12-01T23:59:07+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Spring 2027"
+   ],
+   "domain": "apple.com",
+   "job_id": "simplify:8a915c20-7aab-40d7-a33d-8ce67fafb909",
+   "order": 10,
+   "regions": [
+    "UK"
+   ]
+  },
+  {
+   "company": "Meta",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Research Scientist Intern - Applied Perception Science",
+   "location": "Redmond, WA",
+   "url": "https://www.metacareers.com/jobs/1416472113892601",
+   "posted_at": "2026-12-01T23:50:28+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-research-title"
+   ],
+   "phd": false,
+   "degrees": [],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "meta.com",
+   "job_id": "simplify:928e3f08-11e3-47d7-ac91-784179cba266",
+   "order": 11,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Microsoft / MSR",
+   "tier": "bigtech",
+   "ats": "eightfold",
+   "domain": "microsoft.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "Research Intern - AI-Assisted Hardware Design and Security",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
+   "posted_at": "2026-12-01T23:50:27+00:00",
+   "department": "Cloud + AI",
+   "confidence": "high",
+   "match": [
+    "title-strong"
+   ],
+   "phd": true,
+   "job_id": "eightfold:microsoft.com:1970393557113289",
+   "order": 12,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Netflix",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Machine Learning Engineer Intern",
+   "location": "LA, Los Gatos, CA, NYC",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
+   "posted_at": "2026-12-01T23:29:55+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "netflix.com",
+   "job_id": "simplify:12e6ae89-706f-4dd4-99b3-3c0bd8d03e40",
+   "order": 13,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Netflix",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Machine Learning/Artificial Intelligence Scientist Intern",
+   "location": "LA, Los Gatos, CA, NYC",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319819645",
+   "posted_at": "2026-12-01T23:29:55+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "netflix.com",
+   "job_id": "simplify:42d26e6e-582f-40ae-a167-aaf309234ec3",
+   "order": 14,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Microsoft",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Research Intern - Mind Gliders",
+   "location": "Cambridge, MA, Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
+   "posted_at": "2026-12-01T23:28:56+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "microsoft.com",
+   "job_id": "simplify:8d448037-87b0-4c21-af3f-a774ae5fe5ce",
+   "order": 15,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "W.W. Grainger",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Applied Machine Learning Intern - Applied Machine Learning",
+   "location": "Chicago, IL",
+   "url": "https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors",
+   "posted_at": "2026-12-01T23:24:40+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:0a6e706d-2de7-472c-b17a-7703799bb606",
+   "order": 16,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Texas Instruments",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Machine Learning Research Engineer Intern - Kilby Labs",
+   "location": "Dallas, TX",
+   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328",
+   "posted_at": "2026-12-01T23:06:57+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:e467c028-50e6-4d86-8fdd-63c6b28d0f8f",
+   "order": 17,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Toyota Research Institute",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Research Scientist Intern - Human-Scale Mobility",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704/apply",
+   "posted_at": "2026-12-01T23:03:42+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:4e5c6abc-6f8d-43e6-a270-fd6d2b36f845",
+   "order": 18,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Snorkel AI",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Research Intern - Frontier Benchmarks & Environments",
+   "location": "SF, NYC",
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004",
+   "posted_at": "2026-12-01T17:20:32+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:8213f628-5761-464f-b7d8-2e55300ec9c2",
+   "order": 19,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Moloco",
+   "tier": "startup",
+   "ats": "greenhouse",
+   "domain": "moloco.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "Machine Learning Engineer Intern (2027 Summer U.S.)",
+   "location": "Menlo Park, California, United States; Seattle, Washington, United States; Menlo Park - Office; Seattle - Office",
+   "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
+   "posted_at": "2026-12-01T14:35:28-05:00",
+   "department": "Engineering",
    "confidence": "medium",
    "match": [
     "title-research"
    ],
    "phd": true,
-   "job_id": "eightfold:microsoft.com:1970393557106763",
-   "order": 16,
+   "job_id": "greenhouse:moloco:8220103003",
+   "order": 21,
    "regions": [
-    "UK",
-    "Europe"
+    "US"
+   ]
+  },
+  {
+   "company": "Microsoft / MSR",
+   "tier": "bigtech",
+   "ats": "eightfold",
+   "domain": "microsoft.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "Research Intern - Mind Gliders",
+   "location": "United States, Washington, Redmond; United States, Massachusetts, Cambridge",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
+   "posted_at": "2026-12-01T00:22:52+00:00",
+   "department": "Cloud + AI",
+   "confidence": "high",
+   "match": [
+    "title-strong"
+   ],
+   "phd": false,
+   "job_id": "eightfold:microsoft.com:1970393557109739",
+   "order": 28,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Adobe",
+   "tier": "bigtech",
+   "ats": "workday",
+   "domain": "adobe.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "2027 Intern - Product Manager, Adobe.com (AI Acquisition Growth)",
+   "location": "San Jose; San Francisco",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408",
+   "posted_at": "2026-12-01T00:00:00+00:00",
+   "department": "",
+   "confidence": "medium",
+   "match": [
+    "title-research"
+   ],
+   "phd": false,
+   "job_id": "workday:adobe.wd5.myworkdayjobs.com/adobe/external_experienced:R173408",
+   "order": 29,
+   "regions": [
+    "US"
    ]
   },
   {
@@ -402,10 +688,10 @@
    "domain": "woven.toyota",
    "source": "ats",
    "kind": "tracked",
-   "title": "Junior ML Platform Engineer, AD (Internship)",
+   "title": "Machine Learning Engineer, Perception (Internship)",
    "location": "Tokyo",
-   "url": "https://jobs.lever.co/woven-by-toyota/0246a3d2-2a48-4bcd-9726-876322867986",
-   "posted_at": "2026-11-24T06:42:36.033000+00:00",
+   "url": "https://jobs.lever.co/woven-by-toyota/7314e017-bebe-4b96-b809-c6bf69a87fdb",
+   "posted_at": "2026-11-24T06:23:28.981000+00:00",
    "department": "Internship",
    "confidence": "high",
    "match": [
@@ -413,34 +699,203 @@
     "title-research"
    ],
    "phd": true,
-   "job_id": "lever:woven-by-toyota:0246a3d2-2a48-4bcd-9726-876322867986",
-   "order": 41,
+   "job_id": "lever:woven-by-toyota:7314e017-bebe-4b96-b809-c6bf69a87fdb",
+   "order": 65,
    "regions": [
     "Asia"
    ]
   },
   {
-   "company": "Woven by Toyota",
+   "company": "Adobe",
    "tier": "bigtech",
-   "ats": "lever",
-   "domain": "woven.toyota",
+   "ats": "workday",
+   "domain": "adobe.com",
    "source": "ats",
    "kind": "tracked",
-   "title": "Applied Machine Learning Engineer (Internship)",
-   "location": "Tokyo",
-   "url": "https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1",
-   "posted_at": "2026-11-24T05:52:25.881000+00:00",
-   "department": "Internship",
-   "confidence": "high",
+   "title": "2027 Intern - Applied and Research Scientist/Engineer",
+   "location": "San Jose; College Park; San Francisco; Seattle; Cambridge; New York",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064",
+   "posted_at": "2026-11-23T00:00:00+00:00",
+   "department": "",
+   "confidence": "medium",
    "match": [
-    "ats-intern-flag",
     "title-research"
    ],
    "phd": true,
-   "job_id": "lever:woven-by-toyota:32514b0d-47b7-45d8-b62a-3910e7bd22f1",
-   "order": 42,
+   "job_id": "workday:adobe.wd5.myworkdayjobs.com/adobe/external_experienced:R172064",
+   "order": 75,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Microsoft / MSR",
+   "tier": "bigtech",
+   "ats": "eightfold",
+   "domain": "microsoft.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "UX Research: Intern Opportunities for University Students",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557078227",
+   "posted_at": "2026-11-22T12:05:14+00:00",
+   "department": "HR Group",
+   "confidence": "medium",
+   "match": [
+    "title-research"
+   ],
+   "phd": false,
+   "job_id": "eightfold:microsoft.com:1970393557078227",
+   "order": 79,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Adobe",
+   "tier": "bigtech",
+   "ats": "workday",
+   "domain": "adobe.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "2027 Intern - Research Scientist",
+   "location": "London",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/London/XMLNAME-2027-Intern---Research-Scientist_R173345",
+   "posted_at": "2026-11-13T00:00:00+00:00",
+   "department": "",
+   "confidence": "medium",
+   "match": [
+    "title-research"
+   ],
+   "phd": true,
+   "job_id": "workday:adobe.wd5.myworkdayjobs.com/adobe/external_experienced:R173345",
+   "order": 173,
+   "regions": [
+    "UK"
+   ]
+  },
+  {
+   "company": "Adobe",
+   "tier": "bigtech",
+   "ats": "workday",
+   "domain": "adobe.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "2027 Intern - AI & Architecture",
+   "location": "San Jose",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998",
+   "posted_at": "2026-10-19T00:00:00+00:00",
+   "department": "",
+   "confidence": "medium",
+   "match": [
+    "title-research"
+   ],
+   "phd": false,
+   "job_id": "workday:adobe.wd5.myworkdayjobs.com/adobe/external_experienced:R172998",
+   "order": 439,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Adobe",
+   "tier": "bigtech",
+   "ats": "workday",
+   "domain": "adobe.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "2027 Intern - Experience Researcher",
+   "location": "San Jose",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Experience-Researcher_R172996",
+   "posted_at": "2026-10-19T00:00:00+00:00",
+   "department": "",
+   "confidence": "medium",
+   "match": [
+    "title-research"
+   ],
+   "phd": false,
+   "job_id": "workday:adobe.wd5.myworkdayjobs.com/adobe/external_experienced:R172996",
+   "order": 440,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Adobe",
+   "tier": "bigtech",
+   "ats": "workday",
+   "domain": "adobe.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "2027 Intern - Research PhD Intern",
+   "location": "Bangalore",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/XMLNAME-2027-Intern---Research-PhD-Intern_R173016",
+   "posted_at": "2026-10-19T00:00:00+00:00",
+   "department": "",
+   "confidence": "high",
+   "match": [
+    "title-strong"
+   ],
+   "phd": true,
+   "job_id": "workday:adobe.wd5.myworkdayjobs.com/adobe/external_experienced:R173016",
+   "order": 441,
    "regions": [
     "Asia"
+   ]
+  },
+  {
+   "company": "Merck",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Associate Scientist Postdoctoral Fellow - AI/ML and Agentic AI for Drug Discovery",
+   "location": "South SF",
+   "url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---California---South-San-Francisco-Grand-Ave/Associate-Scientist--Postdoctoral-Fellow---AI-ML-and-Agentic-AI-for-Drug-Discovery_R420647-1",
+   "posted_at": "2026-10-08T00:00:00+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:61dda24d-33f5-4c50-9d90-8d7de6ea82a6",
+   "order": 542,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Adobe",
+   "tier": "bigtech",
+   "ats": "workday",
+   "domain": "adobe.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "2027 Intern - Machine Learning Engineer",
+   "location": "San Jose; Waltham; San Francisco; Austin; Seattle; Lehi; New York",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519",
+   "posted_at": "2026-10-01T00:00:00+00:00",
+   "department": "",
+   "confidence": "medium",
+   "match": [
+    "title-research"
+   ],
+   "phd": true,
+   "job_id": "workday:adobe.wd5.myworkdayjobs.com/adobe/external_experienced:R171519",
+   "order": 573,
+   "regions": [
+    "US"
    ]
   },
   {
@@ -449,10 +904,10 @@
    "ats": "simplify",
    "source": "simplify",
    "kind": "discovery",
-   "title": "Robot Perception Co-op",
+   "title": "Robot Perception",
    "location": "Wilmington, MA",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-op---Robot-Perception_R8113-1",
-   "posted_at": "2026-09-23T00:00:00+00:00",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964",
+   "posted_at": "2026-09-21T00:00:00+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
@@ -467,11 +922,87 @@
    ],
    "sponsorship": "Other",
    "terms": [
-    "Spring 2027"
+    "N/A"
    ],
    "domain": "",
-   "job_id": "simplify:c59a1b99-17f3-442e-99fa-80e233cb39fb",
-   "order": 579,
+   "job_id": "simplify:6a8df327-be36-4d08-802c-d5a2793c0b67",
+   "order": 618,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Microsoft",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Data Scientist Intern",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556982928",
+   "posted_at": "2026-09-01T22:37:12+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Winter 2026"
+   ],
+   "domain": "microsoft.com",
+   "job_id": "simplify:8df7539c-d0c7-4783-8d10-a19510da93da",
+   "order": 675,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Microsoft / MSR",
+   "tier": "bigtech",
+   "ats": "eightfold",
+   "domain": "microsoft.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "Data Science: PhD Internship Opportunities - Redmond",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556982928",
+   "posted_at": "2026-08-28T11:33:31+00:00",
+   "department": "AI Experiences",
+   "confidence": "high",
+   "match": [
+    "title-strong"
+   ],
+   "phd": true,
+   "job_id": "eightfold:microsoft.com:1970393556982928",
+   "order": 690,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Microsoft / MSR",
+   "tier": "bigtech",
+   "ats": "eightfold",
+   "domain": "microsoft.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556922929",
+   "posted_at": "2026-07-01T20:38:11+00:00",
+   "department": "HR Group",
+   "confidence": "medium",
+   "match": [
+    "title-research"
+   ],
+   "phd": false,
+   "job_id": "eightfold:microsoft.com:1970393556922929",
+   "order": 817,
    "regions": [
     "US"
    ]
