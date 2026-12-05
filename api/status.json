@@ -1,48 +1,48 @@
 {
- "generated_at": "2026-12-04T01:39:36.950410+00:00",
+ "generated_at": "2026-12-05T08:42:02.264560+00:00",
  "scanned_labs": 110,
- "scanned_jobs": 8666,
+ "scanned_jobs": 8684,
  "by_kind": {
-  "blindspot": 376,
-  "discovery": 338,
-  "tracked": 188,
+  "blindspot": 378,
+  "tracked": 191,
+  "discovery": 341,
   "evergreen": 26
  },
- "total_listings": 928,
- "matched": 188,
+ "total_listings": 936,
+ "matched": 191,
  "off_board_file": 6,
  "evergreen": 26,
  "xposts": 20,
- "discover": 714,
+ "discover": 719,
  "simplify": {
   "season": "Summer2027",
   "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
   "tried": [
-   "Summer2027: 5113 live",
+   "Summer2027: 5088 live",
    "Summer2028: HTTP 404",
-   "Summer2026: 5113 live"
+   "Summer2026: 5088 live"
   ],
   "newest_entry_age_days": 0,
   "stale": false,
-  "total": 17849,
-  "active": 5113,
-  "phd": 1299,
-  "blindspot": 376,
-  "discovery": 449,
-  "dropped_tracked": 82,
-  "dropped_category": 377,
+  "total": 17875,
+  "active": 5088,
+  "phd": 1305,
+  "blindspot": 378,
+  "discovery": 451,
+  "dropped_tracked": 81,
+  "dropped_category": 380,
   "dropped_excluded": 15,
-  "by_title": 111,
-  "discovery_after_title_filter": 338
+  "by_title": 110,
+  "discovery_after_title_filter": 341
  },
- "new": 20,
+ "new": 26,
  "by_lab": [
   {
    "lab": "Microsoft / MSR",
    "ats": "eightfold",
    "slug": "apply.careers.microsoft.com/microsoft.com",
-   "postings": 103,
-   "matched": 72,
+   "postings": 101,
+   "matched": 73,
    "evergreen": 0,
    "error": null
   },
@@ -50,8 +50,8 @@
    "lab": "Waymo",
    "ats": "greenhouse",
    "slug": "waymo",
-   "postings": 345,
-   "matched": 40,
+   "postings": 333,
+   "matched": 36,
    "evergreen": 0,
    "error": null
   },
@@ -68,7 +68,7 @@
    "lab": "Mistral AI",
    "ats": "ashby",
    "slug": "mistral.ai",
-   "postings": 278,
+   "postings": 288,
    "matched": 6,
    "evergreen": 0,
    "error": null
@@ -77,7 +77,7 @@
    "lab": "Scale AI",
    "ats": "greenhouse",
    "slug": "scaleai",
-   "postings": 162,
+   "postings": 160,
    "matched": 6,
    "evergreen": 0,
    "error": null
@@ -86,7 +86,25 @@
    "lab": "Applied Intuition",
    "ats": "ashby",
    "slug": "applied",
-   "postings": 325,
+   "postings": 321,
+   "matched": 5,
+   "evergreen": 0,
+   "error": null
+  },
+  {
+   "lab": "Woven by Toyota",
+   "ats": "lever",
+   "slug": "woven-by-toyota",
+   "postings": 150,
+   "matched": 5,
+   "evergreen": 0,
+   "error": null
+  },
+  {
+   "lab": "Spotify",
+   "ats": "lever",
+   "slug": "spotify",
+   "postings": 110,
    "matched": 5,
    "evergreen": 0,
    "error": null
@@ -95,25 +113,16 @@
    "lab": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "postings": 646,
+   "postings": 668,
    "matched": 3,
    "evergreen": 1,
-   "error": null
-  },
-  {
-   "lab": "Woven by Toyota",
-   "ats": "lever",
-   "slug": "woven-by-toyota",
-   "postings": 149,
-   "matched": 4,
-   "evergreen": 0,
    "error": null
   },
   {
    "lab": "Cresta",
    "ats": "greenhouse",
    "slug": "cresta",
-   "postings": 71,
+   "postings": 68,
    "matched": 4,
    "evergreen": 0,
    "error": null
@@ -131,7 +140,7 @@
    "lab": "Wayve",
    "ats": "ashby",
    "slug": "wayve",
-   "postings": 147,
+   "postings": 146,
    "matched": 3,
    "evergreen": 0,
    "error": null
@@ -149,7 +158,7 @@
    "lab": "Etched",
    "ats": "ashby",
    "slug": "etched",
-   "postings": 117,
+   "postings": 119,
    "matched": 2,
    "evergreen": 1,
    "error": null
@@ -167,7 +176,7 @@
    "lab": "SambaNova",
    "ats": "greenhouse",
    "slug": "sambanovasystems",
-   "postings": 94,
+   "postings": 96,
    "matched": 3,
    "evergreen": 0,
    "error": null
@@ -194,7 +203,7 @@
    "lab": "Waabi",
    "ats": "lever",
    "slug": "waabi",
-   "postings": 76,
+   "postings": 73,
    "matched": 2,
    "evergreen": 0,
    "error": null
@@ -212,7 +221,7 @@
    "lab": "Databricks",
    "ats": "greenhouse",
    "slug": "databricks",
-   "postings": 857,
+   "postings": 847,
    "matched": 1,
    "evergreen": 0,
    "error": null
@@ -221,7 +230,7 @@
    "lab": "Sierra",
    "ats": "ashby",
    "slug": "sierra",
-   "postings": 200,
+   "postings": 203,
    "matched": 1,
    "evergreen": 0,
    "error": null
@@ -239,7 +248,7 @@
    "lab": "Tenstorrent",
    "ats": "greenhouse",
    "slug": "tenstorrent",
-   "postings": 137,
+   "postings": 140,
    "matched": 1,
    "evergreen": 0,
    "error": null
@@ -248,7 +257,7 @@
    "lab": "Cognition",
    "ats": "ashby",
    "slug": "cognition",
-   "postings": 124,
+   "postings": 127,
    "matched": 0,
    "evergreen": 1,
    "error": null
@@ -257,7 +266,7 @@
    "lab": "1X",
    "ats": "ashby",
    "slug": "1x",
-   "postings": 120,
+   "postings": 121,
    "matched": 1,
    "evergreen": 0,
    "error": null
@@ -266,7 +275,7 @@
    "lab": "Glean",
    "ats": "greenhouse",
    "slug": "gleanwork",
-   "postings": 113,
+   "postings": 116,
    "matched": 1,
    "evergreen": 0,
    "error": null
@@ -275,7 +284,7 @@
    "lab": "Baseten",
    "ats": "ashby",
    "slug": "baseten",
-   "postings": 108,
+   "postings": 113,
    "matched": 1,
    "evergreen": 0,
    "error": null
@@ -311,7 +320,7 @@
    "lab": "Isomorphic Labs",
    "ats": "greenhouse",
    "slug": "isomorphiclabs",
-   "postings": 38,
+   "postings": 39,
    "matched": 0,
    "evergreen": 1,
    "error": null
@@ -365,7 +374,7 @@
    "lab": "Photoroom",
    "ats": "ashby",
    "slug": "photoroom",
-   "postings": 8,
+   "postings": 9,
    "matched": 0,
    "evergreen": 1,
    "error": null
@@ -428,7 +437,7 @@
    "lab": "Harvey",
    "ats": "ashby",
    "slug": "harvey",
-   "postings": 372,
+   "postings": 367,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -437,7 +446,7 @@
    "lab": "CoreWeave",
    "ats": "greenhouse",
    "slug": "coreweave",
-   "postings": 330,
+   "postings": 332,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -446,16 +455,7 @@
    "lab": "Cerebras",
    "ats": "ashby",
    "slug": "cerebras",
-   "postings": 112,
-   "matched": 0,
-   "evergreen": 0,
-   "error": null
-  },
-  {
-   "lab": "Spotify",
-   "ats": "lever",
-   "slug": "spotify",
-   "postings": 106,
+   "postings": 111,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -464,7 +464,25 @@
    "lab": "Lambda",
    "ats": "ashby",
    "slug": "lambda",
-   "postings": 105,
+   "postings": 106,
+   "matched": 0,
+   "evergreen": 0,
+   "error": null
+  },
+  {
+   "lab": "Fireworks AI",
+   "ats": "ashby",
+   "slug": "fireworks",
+   "postings": 104,
+   "matched": 0,
+   "evergreen": 0,
+   "error": null
+  },
+  {
+   "lab": "Figure AI",
+   "ats": "greenhouse",
+   "slug": "figureai",
+   "postings": 103,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -482,25 +500,7 @@
    "lab": "Nuro",
    "ats": "greenhouse",
    "slug": "nuro",
-   "postings": 103,
-   "matched": 0,
-   "evergreen": 0,
-   "error": null
-  },
-  {
-   "lab": "Fireworks AI",
-   "ats": "ashby",
-   "slug": "fireworks",
-   "postings": 103,
-   "matched": 0,
-   "evergreen": 0,
-   "error": null
-  },
-  {
-   "lab": "Figure AI",
-   "ats": "greenhouse",
-   "slug": "figureai",
-   "postings": 100,
+   "postings": 99,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -509,7 +509,7 @@
    "lab": "Faculty",
    "ats": "ashby",
    "slug": "faculty",
-   "postings": 98,
+   "postings": 99,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -518,7 +518,7 @@
    "lab": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "postings": 96,
+   "postings": 95,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -527,7 +527,7 @@
    "lab": "Decagon",
    "ats": "ashby",
    "slug": "decagon",
-   "postings": 92,
+   "postings": 90,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -545,7 +545,7 @@
    "lab": "Lovable",
    "ats": "ashby",
    "slug": "lovable",
-   "postings": 76,
+   "postings": 75,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -563,7 +563,7 @@
    "lab": "Agility Robotics",
    "ats": "greenhouse",
    "slug": "agilityrobotics",
-   "postings": 66,
+   "postings": 65,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -572,7 +572,7 @@
    "lab": "Thinking Machines Lab",
    "ats": "ashby",
    "slug": "thinkingmachines",
-   "postings": 58,
+   "postings": 59,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -596,19 +596,19 @@
    "error": null
   },
   {
-   "lab": "Sarvam AI",
+   "lab": "Writer",
    "ats": "ashby",
-   "slug": "sarvam",
+   "slug": "writer",
    "postings": 47,
    "matched": 0,
    "evergreen": 0,
    "error": null
   },
   {
-   "lab": "Writer",
+   "lab": "Sarvam AI",
    "ats": "ashby",
-   "slug": "writer",
-   "postings": 46,
+   "slug": "sarvam",
+   "postings": 47,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -623,18 +623,18 @@
    "error": null
   },
   {
-   "lab": "Abridge",
+   "lab": "Prime Intellect",
    "ats": "ashby",
-   "slug": "abridge",
-   "postings": 36,
+   "slug": "primeintellect",
+   "postings": 35,
    "matched": 0,
    "evergreen": 0,
    "error": null
   },
   {
-   "lab": "Prime Intellect",
+   "lab": "Abridge",
    "ats": "ashby",
-   "slug": "primeintellect",
+   "slug": "abridge",
    "postings": 35,
    "matched": 0,
    "evergreen": 0,
@@ -650,18 +650,18 @@
    "error": null
   },
   {
-   "lab": "Cartesia",
+   "lab": "Anyscale",
    "ats": "ashby",
-   "slug": "cartesia",
-   "postings": 23,
+   "slug": "anyscale",
+   "postings": 24,
    "matched": 0,
    "evergreen": 0,
    "error": null
   },
   {
-   "lab": "Anyscale",
+   "lab": "Cartesia",
    "ats": "ashby",
-   "slug": "anyscale",
+   "slug": "cartesia",
    "postings": 23,
    "matched": 0,
    "evergreen": 0,
@@ -725,7 +725,7 @@
    "lab": "Dexterity",
    "ats": "lever",
    "slug": "dexterity",
-   "postings": 11,
+   "postings": 10,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -794,19 +794,19 @@
    "error": null
   },
   {
-   "lab": "Sail Research",
+   "lab": "Aleph Alpha",
    "ats": "ashby",
-   "slug": "sail",
+   "slug": "alephalpha",
    "postings": 8,
    "matched": 0,
    "evergreen": 0,
    "error": null
   },
   {
-   "lab": "Aleph Alpha",
+   "lab": "Sail Research",
    "ats": "ashby",
-   "slug": "alephalpha",
-   "postings": 6,
+   "slug": "sail",
+   "postings": 7,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -857,18 +857,18 @@
    "error": null
   },
   {
-   "lab": "deepset",
+   "lab": "Reka AI",
    "ats": "ashby",
-   "slug": "deepsetai",
-   "postings": 4,
+   "slug": "reka",
+   "postings": 3,
    "matched": 0,
    "evergreen": 0,
    "error": null
   },
   {
-   "lab": "Reka AI",
+   "lab": "deepset",
    "ats": "ashby",
-   "slug": "reka",
+   "slug": "deepsetai",
    "postings": 3,
    "matched": 0,
    "evergreen": 0,
@@ -983,7 +983,7 @@
    "postings": null,
    "matched": 0,
    "evergreen": 0,
-   "error": "ValueError: http 429 on 'research intern'",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "carried": 0
   },
   {
@@ -993,7 +993,7 @@
    "postings": null,
    "matched": 0,
    "evergreen": 0,
-   "error": "ValueError: http 429 on 'research intern'",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "carried": 7
   },
   {
@@ -1012,7 +1012,7 @@
    "postings": null,
    "matched": 0,
    "evergreen": 0,
-   "error": "ValueError: http 429 on 'research intern'",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "carried": 0
   },
   {
@@ -1041,12 +1041,11 @@
   "Harvey",
   "CoreWeave",
   "Cerebras",
-  "Spotify",
   "Lambda",
-  "LangChain",
-  "Nuro",
   "Fireworks AI",
   "Figure AI",
+  "LangChain",
+  "Nuro",
   "Faculty",
   "ElevenLabs",
   "Decagon",
@@ -1057,14 +1056,14 @@
   "Thinking Machines Lab",
   "FuriosaAI",
   "Suno",
-  "Sarvam AI",
   "Writer",
+  "Sarvam AI",
   "Parloa",
-  "Abridge",
   "Prime Intellect",
+  "Abridge",
   "Dust",
-  "Cartesia",
   "Anyscale",
+  "Cartesia",
   "Black Forest Labs",
   "Synthesia",
   "HeyGen",
@@ -1079,15 +1078,15 @@
   "DeepL",
   "Nabla",
   "World Labs",
-  "Sail Research",
   "Aleph Alpha",
+  "Sail Research",
   "Stability AI",
   "LlamaIndex",
   "Inflection AI",
   "Poolside",
   "Cradle",
-  "deepset",
   "Reka AI",
+  "deepset",
   "Imbue",
   "Liquid AI",
   "Ideogram",
@@ -1117,19 +1116,19 @@
    "lab": "NVIDIA",
    "ats": "workday",
    "slug": "nvidia.wd5.myworkdayjobs.com/nvidia/NVIDIAExternalCareerSite",
-   "error": "ValueError: http 429 on 'research intern'"
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "lab": "Adobe",
    "ats": "workday",
    "slug": "adobe.wd5.myworkdayjobs.com/adobe/external_experienced",
-   "error": "ValueError: http 429 on 'research intern'"
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "lab": "Sony AI (Japan)",
    "ats": "workday",
    "slug": "sonyglobal.wd1.myworkdayjobs.com/sonyglobal/SonyJapanCareers",
-   "error": "ValueError: http 429 on 'research intern'"
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "lab": "Sony (global)",

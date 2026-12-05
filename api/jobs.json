@@ -1,7 +1,30 @@
 {
- "generated_at": "2026-12-04T01:39:36.950410+00:00",
- "count": 188,
+ "generated_at": "2026-12-05T08:42:02.264560+00:00",
+ "count": 191,
  "jobs": [
+  {
+   "company": "Microsoft / MSR",
+   "tier": "bigtech",
+   "ats": "eightfold",
+   "domain": "microsoft.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "Research Intern - AI System Architecture Modeling and Performance",
+   "location": "United States, Washington, Redmond; United States, Oregon, Hillsboro",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280",
+   "posted_at": "2026-12-04T20:51:04+00:00",
+   "department": "Cloud + AI",
+   "confidence": "high",
+   "match": [
+    "title-strong"
+   ],
+   "phd": true,
+   "job_id": "eightfold:microsoft.com:1970393557115280",
+   "order": 1,
+   "regions": [
+    "US"
+   ]
+  },
   {
    "company": "Microsoft / MSR",
    "tier": "bigtech",
@@ -20,7 +43,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557114605",
-   "order": 4,
+   "order": 17,
    "regions": [
     "US"
    ]
@@ -43,7 +66,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557114581",
-   "order": 5,
+   "order": 18,
    "regions": [
     "US"
    ]
@@ -66,7 +89,7 @@
    ],
    "phd": true,
    "job_id": "ashby:wayve:cc8748b7-4391-4a04-a302-75413ccd0ee1",
-   "order": 14,
+   "order": 30,
    "regions": [
     "UK",
     "Canada",
@@ -91,7 +114,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393557113294",
-   "order": 20,
+   "order": 36,
    "regions": [
     "US"
    ]
@@ -114,7 +137,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557113289",
-   "order": 28,
+   "order": 44,
    "regions": [
     "US"
    ]
@@ -137,7 +160,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:moloco:8220103003",
-   "order": 37,
+   "order": 53,
    "regions": [
     "US"
    ]
@@ -160,7 +183,7 @@
    ],
    "phd": false,
    "job_id": "ashby:wayve:ccae83b5-3a5e-45d6-8c6c-22b55577d3cb",
-   "order": 38,
+   "order": 54,
    "regions": [
     "US"
    ]
@@ -183,10 +206,34 @@
    ],
    "phd": false,
    "job_id": "ashby:wayve:4647155f-9251-4dd8-90e7-66acf43da25d",
-   "order": 39,
+   "order": 55,
    "regions": [
     "Canada",
     "US"
+   ]
+  },
+  {
+   "company": "Woven by Toyota",
+   "tier": "bigtech",
+   "ats": "lever",
+   "domain": "woven.toyota",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "AI / ML Engineer, Digital Twin Platform (Internship)",
+   "location": "Tokyo",
+   "url": "https://jobs.lever.co/woven-by-toyota/e56cc0db-ba40-4899-b618-fc17fb82f4b8",
+   "posted_at": "2026-12-01T06:45:19.348000+00:00",
+   "department": "Internship",
+   "confidence": "high",
+   "match": [
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "job_id": "lever:woven-by-toyota:e56cc0db-ba40-4899-b618-fc17fb82f4b8",
+   "order": 57,
+   "regions": [
+    "Asia"
    ]
   },
   {
@@ -207,7 +254,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393557109739",
-   "order": 44,
+   "order": 61,
    "regions": [
     "US"
    ]
@@ -230,11 +277,131 @@
    ],
    "phd": false,
    "job_id": "workday:adobe.wd5.myworkdayjobs.com/adobe/external_experienced:R173408",
-   "order": 45,
+   "order": 62,
    "regions": [
     "US"
    ],
    "stale_since": "2026-12-04"
+  },
+  {
+   "company": "Spotify",
+   "tier": "bigtech",
+   "ats": "lever",
+   "domain": "spotify.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (Stockholm)",
+   "location": "Stockholm",
+   "url": "https://jobs.lever.co/spotify/2fa4af32-a782-4a77-b510-206ccf12f8b1",
+   "posted_at": "2026-11-30T21:01:53.940000+00:00",
+   "department": "Students",
+   "confidence": "high",
+   "match": [
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "job_id": "lever:spotify:2fa4af32-a782-4a77-b510-206ccf12f8b1",
+   "order": 67,
+   "regions": [
+    "Europe"
+   ]
+  },
+  {
+   "company": "Spotify",
+   "tier": "bigtech",
+   "ats": "lever",
+   "domain": "spotify.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (London)",
+   "location": "London",
+   "url": "https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304",
+   "posted_at": "2026-11-30T21:00:33.800000+00:00",
+   "department": "Students",
+   "confidence": "high",
+   "match": [
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "job_id": "lever:spotify:e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304",
+   "order": 68,
+   "regions": [
+    "UK"
+   ]
+  },
+  {
+   "company": "Spotify",
+   "tier": "bigtech",
+   "ats": "lever",
+   "domain": "spotify.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (London)",
+   "location": "London",
+   "url": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f",
+   "posted_at": "2026-11-30T20:58:48.947000+00:00",
+   "department": "Students",
+   "confidence": "high",
+   "match": [
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "job_id": "lever:spotify:a7434f24-4a92-4771-9a5e-82d3f73da02f",
+   "order": 69,
+   "regions": [
+    "UK"
+   ]
+  },
+  {
+   "company": "Spotify",
+   "tier": "bigtech",
+   "ats": "lever",
+   "domain": "spotify.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56",
+   "posted_at": "2026-11-30T20:54:57.465000+00:00",
+   "department": "Students",
+   "confidence": "high",
+   "match": [
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "job_id": "lever:spotify:c71bde83-3569-4602-95ef-8bd438f24e56",
+   "order": 70,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Spotify",
+   "tier": "bigtech",
+   "ats": "lever",
+   "domain": "spotify.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (New York City)",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
+   "posted_at": "2026-11-30T20:53:05.490000+00:00",
+   "department": "Students",
+   "confidence": "high",
+   "match": [
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "job_id": "lever:spotify:47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
+   "order": 71,
+   "regions": [
+    "US"
+   ]
   },
   {
    "company": "Waymo",
@@ -254,7 +421,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8418200",
-   "order": 51,
+   "order": 73,
    "regions": [
     "US"
    ]
@@ -277,7 +444,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8414710",
-   "order": 52,
+   "order": 74,
    "regions": [
     "US"
    ]
@@ -300,7 +467,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557106763",
-   "order": 56,
+   "order": 78,
    "regions": [
     "UK",
     "Europe"
@@ -314,7 +481,7 @@
    "source": "ats",
    "kind": "tracked",
    "title": "Cambridge Research Intern - Distributed AI systems for agentic workflows",
-   "location": "United Kingdom, Cambridgeshire, Cambridge",
+   "location": "",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557106762",
    "posted_at": "2026-11-27T14:41:47+00:00",
    "department": "HR Group",
@@ -324,9 +491,9 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557106762",
-   "order": 57,
+   "order": 79,
    "regions": [
-    "UK"
+    "Unspecified"
    ]
   },
   {
@@ -347,7 +514,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557097217",
-   "order": 61,
+   "order": 82,
    "regions": [
     "US"
    ]
@@ -370,7 +537,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:sambanovasystems:6271395004",
-   "order": 64,
+   "order": 85,
    "regions": [
     "US"
    ]
@@ -393,7 +560,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8415223",
-   "order": 65,
+   "order": 86,
    "regions": [
     "US"
    ]
@@ -416,7 +583,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:sambanovasystems:6271289004",
-   "order": 66,
+   "order": 87,
    "regions": [
     "US"
    ]
@@ -439,7 +606,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:sambanovasystems:6271183004",
-   "order": 67,
+   "order": 88,
    "regions": [
     "US"
    ]
@@ -462,7 +629,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557079448",
-   "order": 71,
+   "order": 92,
    "regions": [
     "US"
    ]
@@ -485,7 +652,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557079445",
-   "order": 73,
+   "order": 94,
    "regions": [
     "US"
    ]
@@ -508,7 +675,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557079428",
-   "order": 77,
+   "order": 98,
    "regions": [
     "US"
    ]
@@ -532,7 +699,7 @@
    ],
    "phd": false,
    "job_id": "ashby:mistral.ai:fcdb8407-20b9-4179-81b6-f2ca2c79a39b",
-   "order": 79,
+   "order": 101,
    "regions": [
     "Europe"
    ]
@@ -556,7 +723,7 @@
    ],
    "phd": true,
    "job_id": "ashby:mistral.ai:f2443351-6105-44fb-8024-f31b9ba60d0b",
-   "order": 80,
+   "order": 102,
    "regions": [
     "Europe"
    ]
@@ -580,7 +747,7 @@
    ],
    "phd": true,
    "job_id": "ashby:mistral.ai:36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2",
-   "order": 81,
+   "order": 103,
    "regions": [
     "Europe"
    ]
@@ -604,7 +771,7 @@
    ],
    "phd": true,
    "job_id": "lever:woven-by-toyota:0246a3d2-2a48-4bcd-9726-876322867986",
-   "order": 82,
+   "order": 104,
    "regions": [
     "Asia"
    ]
@@ -628,7 +795,7 @@
    ],
    "phd": true,
    "job_id": "lever:woven-by-toyota:7314e017-bebe-4b96-b809-c6bf69a87fdb",
-   "order": 83,
+   "order": 105,
    "regions": [
     "Asia"
    ]
@@ -652,7 +819,7 @@
    ],
    "phd": true,
    "job_id": "lever:woven-by-toyota:32514b0d-47b7-45d8-b62a-3910e7bd22f1",
-   "order": 84,
+   "order": 106,
    "regions": [
     "Asia"
    ]
@@ -675,7 +842,7 @@
    ],
    "phd": true,
    "job_id": "workday:adobe.wd5.myworkdayjobs.com/adobe/external_experienced:R172064",
-   "order": 92,
+   "order": 113,
    "regions": [
     "US"
    ],
@@ -699,7 +866,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393557078227",
-   "order": 96,
+   "order": 117,
    "regions": [
     "US"
    ]
@@ -722,7 +889,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557077583",
-   "order": 102,
+   "order": 123,
    "regions": [
     "US"
    ]
@@ -745,7 +912,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557076525",
-   "order": 103,
+   "order": 124,
    "regions": [
     "US"
    ]
@@ -768,7 +935,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:thealleninstitute:8404052",
-   "order": 105,
+   "order": 126,
    "regions": [
     "US"
    ]
@@ -791,7 +958,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557076215",
-   "order": 122,
+   "order": 143,
    "regions": [
     "US"
    ]
@@ -814,7 +981,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557076203",
-   "order": 126,
+   "order": 147,
    "regions": [
     "Canada"
    ]
@@ -837,7 +1004,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557076159",
-   "order": 129,
+   "order": 150,
    "regions": [
     "US"
    ]
@@ -860,7 +1027,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557076142",
-   "order": 130,
+   "order": 151,
    "regions": [
     "US"
    ]
@@ -883,30 +1050,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557076095",
-   "order": 132,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Waymo",
-   "tier": "bigtech",
-   "ats": "greenhouse",
-   "domain": "waymo.com",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "2027 Summer Intern, PhD, Agentic AI",
-   "location": "Mountain View, California, United States; Mountain View (US-MTV-EMF680)",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8401116",
-   "posted_at": "2026-11-19T18:05:23-05:00",
-   "department": "Pipeline (N/A)",
-   "confidence": "high",
-   "match": [
-    "title-strong"
-   ],
-   "phd": true,
-   "job_id": "greenhouse:waymo:8401116",
-   "order": 133,
+   "order": 153,
    "regions": [
     "US"
    ]
@@ -929,7 +1073,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557075527",
-   "order": 143,
+   "order": 163,
    "regions": [
     "US"
    ]
@@ -952,7 +1096,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557075490",
-   "order": 145,
+   "order": 165,
    "regions": [
     "US"
    ]
@@ -975,7 +1119,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557075474",
-   "order": 146,
+   "order": 166,
    "regions": [
     "Canada"
    ]
@@ -998,7 +1142,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557075457",
-   "order": 147,
+   "order": 167,
    "regions": [
     "US"
    ]
@@ -1021,7 +1165,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557075448",
-   "order": 148,
+   "order": 168,
    "regions": [
     "UK"
    ]
@@ -1044,7 +1188,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557075140",
-   "order": 155,
+   "order": 175,
    "regions": [
     "US"
    ]
@@ -1067,7 +1211,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557075136",
-   "order": 156,
+   "order": 176,
    "regions": [
     "US"
    ]
@@ -1090,7 +1234,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393557075074",
-   "order": 157,
+   "order": 177,
    "regions": [
     "US"
    ]
@@ -1113,7 +1257,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557074642",
-   "order": 164,
+   "order": 184,
    "regions": [
     "US"
    ]
@@ -1136,7 +1280,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393557073455",
-   "order": 185,
+   "order": 204,
    "regions": [
     "US"
    ]
@@ -1159,7 +1303,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557073416",
-   "order": 186,
+   "order": 205,
    "regions": [
     "US"
    ]
@@ -1182,7 +1326,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:thealleninstitute:8293636",
-   "order": 187,
+   "order": 206,
    "regions": [
     "US"
    ]
@@ -1205,7 +1349,7 @@
    ],
    "phd": true,
    "job_id": "workday:adobe.wd5.myworkdayjobs.com/adobe/external_experienced:R173345",
-   "order": 189,
+   "order": 208,
    "regions": [
     "UK"
    ],
@@ -1229,7 +1373,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557070382",
-   "order": 210,
+   "order": 230,
    "regions": [
     "UK"
    ]
@@ -1252,7 +1396,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557070079",
-   "order": 216,
+   "order": 235,
    "regions": [
     "US"
    ]
@@ -1275,7 +1419,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557056017",
-   "order": 234,
+   "order": 253,
    "regions": [
     "US"
    ]
@@ -1299,7 +1443,7 @@
    ],
    "phd": true,
    "job_id": "ashby:mistral.ai:f7245b49-92a0-4111-bba1-343183de7d97",
-   "order": 238,
+   "order": 257,
    "regions": [
     "UK",
     "Europe"
@@ -1323,7 +1467,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8351210",
-   "order": 239,
+   "order": 258,
    "regions": [
     "US"
    ]
@@ -1346,7 +1490,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8358262",
-   "order": 240,
+   "order": 259,
    "regions": [
     "US"
    ]
@@ -1369,7 +1513,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:thealleninstitute:8337364",
-   "order": 252,
+   "order": 269,
    "regions": [
     "US"
    ]
@@ -1392,7 +1536,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557054069",
-   "order": 270,
+   "order": 288,
    "regions": [
     "US"
    ]
@@ -1408,7 +1552,7 @@
    "location": "San Jose",
    "url": "https://jobs.ashbyhq.com/Etched/05d67dff-a7a4-4ece-a809-3200d95e7440",
    "posted_at": "2026-11-04T02:39:25.525+00:00",
-   "department": "Infrastructure",
+   "department": "Software",
    "confidence": "high",
    "match": [
     "ats-intern-flag",
@@ -1416,7 +1560,7 @@
    ],
    "phd": true,
    "job_id": "ashby:etched:05d67dff-a7a4-4ece-a809-3200d95e7440",
-   "order": 272,
+   "order": 290,
    "regions": [
     "US"
    ]
@@ -1439,7 +1583,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557053024",
-   "order": 294,
+   "order": 312,
    "regions": [
     "US"
    ]
@@ -1462,7 +1606,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557053016",
-   "order": 295,
+   "order": 313,
    "regions": [
     "US"
    ]
@@ -1485,7 +1629,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557052982",
-   "order": 296,
+   "order": 314,
    "regions": [
     "US"
    ]
@@ -1509,7 +1653,7 @@
    ],
    "phd": true,
    "job_id": "ashby:sierra:ef896ee9-e903-4a1f-84c2-537373cb9081",
-   "order": 301,
+   "order": 319,
    "regions": [
     "US"
    ]
@@ -1532,7 +1676,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557051409",
-   "order": 309,
+   "order": 327,
    "regions": [
     "US"
    ]
@@ -1555,7 +1699,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8337719",
-   "order": 311,
+   "order": 329,
    "regions": [
     "US"
    ]
@@ -1578,7 +1722,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557050154",
-   "order": 333,
+   "order": 349,
    "regions": [
     "US"
    ]
@@ -1601,7 +1745,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393557050150",
-   "order": 334,
+   "order": 350,
    "regions": [
     "US"
    ]
@@ -1624,7 +1768,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557050112",
-   "order": 335,
+   "order": 351,
    "regions": [
     "Europe"
    ]
@@ -1647,7 +1791,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557050039",
-   "order": 336,
+   "order": 352,
    "regions": [
     "US"
    ]
@@ -1670,7 +1814,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557049981",
-   "order": 338,
+   "order": 354,
    "regions": [
     "US"
    ]
@@ -1694,7 +1838,7 @@
    ],
    "phd": false,
    "job_id": "ashby:mercor:2b1a4fd9-300d-4ae9-b5c8-eacba99bf4ae",
-   "order": 343,
+   "order": 359,
    "regions": [
     "US"
    ]
@@ -1718,7 +1862,7 @@
    ],
    "phd": false,
    "job_id": "ashby:mercor:049bd532-6fb7-4ae6-85a1-788dd31a14ca",
-   "order": 344,
+   "order": 360,
    "regions": [
     "US"
    ]
@@ -1741,7 +1885,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:moloco:8044892003",
-   "order": 367,
+   "order": 382,
    "regions": [
     "Asia"
    ]
@@ -1764,7 +1908,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:thealleninstitute:8319350",
-   "order": 368,
+   "order": 383,
    "regions": [
     "US"
    ]
@@ -1787,7 +1931,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8304574",
-   "order": 376,
+   "order": 391,
    "regions": [
     "US"
    ]
@@ -1810,7 +1954,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557045963",
-   "order": 377,
+   "order": 392,
    "regions": [
     "US"
    ]
@@ -1833,7 +1977,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8287385",
-   "order": 378,
+   "order": 393,
    "regions": [
     "US"
    ]
@@ -1856,7 +2000,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557045445",
-   "order": 404,
+   "order": 419,
    "regions": [
     "US"
    ]
@@ -1879,7 +2023,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8306779",
-   "order": 405,
+   "order": 420,
    "regions": [
     "US"
    ]
@@ -1902,7 +2046,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8306867",
-   "order": 406,
+   "order": 421,
    "regions": [
     "US"
    ]
@@ -1925,7 +2069,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8306841",
-   "order": 407,
+   "order": 422,
    "regions": [
     "US"
    ]
@@ -1948,7 +2092,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:graphcore:8894738002",
-   "order": 428,
+   "order": 443,
    "regions": [
     "UK"
    ]
@@ -1971,7 +2115,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557043754",
-   "order": 443,
+   "order": 457,
    "regions": [
     "US"
    ]
@@ -1994,7 +2138,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557043740",
-   "order": 444,
+   "order": 458,
    "regions": [
     "US"
    ]
@@ -2017,7 +2161,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8301854",
-   "order": 445,
+   "order": 459,
    "regions": [
     "US"
    ]
@@ -2040,7 +2184,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8283558",
-   "order": 446,
+   "order": 460,
    "regions": [
     "US"
    ]
@@ -2063,7 +2207,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:thealleninstitute:8293641",
-   "order": 447,
+   "order": 461,
    "regions": [
     "US"
    ]
@@ -2086,7 +2230,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:thealleninstitute:8293615",
-   "order": 448,
+   "order": 462,
    "regions": [
     "US"
    ]
@@ -2109,7 +2253,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:scaleai:4735665005",
-   "order": 449,
+   "order": 463,
    "regions": [
     "US"
    ]
@@ -2132,7 +2276,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557043465",
-   "order": 450,
+   "order": 464,
    "regions": [
     "Asia"
    ]
@@ -2155,7 +2299,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8292367",
-   "order": 451,
+   "order": 465,
    "regions": [
     "US"
    ]
@@ -2178,7 +2322,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8289816",
-   "order": 452,
+   "order": 466,
    "regions": [
     "US"
    ]
@@ -2201,7 +2345,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393557043380",
-   "order": 453,
+   "order": 467,
    "regions": [
     "Asia"
    ]
@@ -2224,7 +2368,7 @@
    ],
    "phd": true,
    "job_id": "workday:adobe.wd5.myworkdayjobs.com/adobe/external_experienced:R173016",
-   "order": 456,
+   "order": 470,
    "regions": [
     "Asia"
    ],
@@ -2248,7 +2392,7 @@
    ],
    "phd": false,
    "job_id": "workday:adobe.wd5.myworkdayjobs.com/adobe/external_experienced:R172996",
-   "order": 455,
+   "order": 469,
    "regions": [
     "US"
    ],
@@ -2272,7 +2416,7 @@
    ],
    "phd": false,
    "job_id": "workday:adobe.wd5.myworkdayjobs.com/adobe/external_experienced:R172998",
-   "order": 454,
+   "order": 468,
    "regions": [
     "US"
    ],
@@ -2296,7 +2440,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393557042488",
-   "order": 458,
+   "order": 472,
    "regions": [
     "Asia"
    ]
@@ -2319,7 +2463,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557042156",
-   "order": 462,
+   "order": 476,
    "regions": [
     "US"
    ]
@@ -2342,7 +2486,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557042145",
-   "order": 463,
+   "order": 477,
    "regions": [
     "US"
    ]
@@ -2365,7 +2509,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:scaleai:4744402005",
-   "order": 464,
+   "order": 478,
    "regions": [
     "US",
     "Remote"
@@ -2389,7 +2533,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557041731",
-   "order": 468,
+   "order": 482,
    "regions": [
     "US"
    ]
@@ -2412,7 +2556,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8244128",
-   "order": 474,
+   "order": 488,
    "regions": [
     "US"
    ]
@@ -2435,7 +2579,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557041012",
-   "order": 483,
+   "order": 497,
    "regions": [
     "US"
    ]
@@ -2458,7 +2602,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557040502",
-   "order": 496,
+   "order": 510,
    "regions": [
     "US"
    ]
@@ -2481,7 +2625,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557040344",
-   "order": 506,
+   "order": 519,
    "regions": [
     "US"
    ]
@@ -2504,7 +2648,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557040333",
-   "order": 507,
+   "order": 520,
    "regions": [
     "US"
    ]
@@ -2527,32 +2671,9 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8279620",
-   "order": 508,
+   "order": 521,
    "regions": [
     "US"
-   ]
-  },
-  {
-   "company": "Waymo",
-   "tier": "bigtech",
-   "ats": "greenhouse",
-   "domain": "waymo.com",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "2027 Summer Intern, PhD, Machine Learning, Simulation Realism",
-   "location": "London, England, United Kingdom; London (UK-LON-40BR)",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8265868",
-   "posted_at": "2026-10-13T12:22:39-04:00",
-   "department": "Pipeline (N/A)",
-   "confidence": "high",
-   "match": [
-    "title-strong"
-   ],
-   "phd": true,
-   "job_id": "greenhouse:waymo:8265868",
-   "order": 509,
-   "regions": [
-    "UK"
    ]
   },
   {
@@ -2573,7 +2694,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557039243",
-   "order": 516,
+   "order": 528,
    "regions": [
     "US"
    ]
@@ -2596,7 +2717,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8258070",
-   "order": 527,
+   "order": 539,
    "regions": [
     "US"
    ]
@@ -2619,7 +2740,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8257006",
-   "order": 528,
+   "order": 540,
    "regions": [
     "US"
    ]
@@ -2642,7 +2763,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557037649",
-   "order": 529,
+   "order": 541,
    "regions": [
     "US"
    ]
@@ -2665,7 +2786,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557027387",
-   "order": 544,
+   "order": 556,
    "regions": [
     "US"
    ]
@@ -2688,7 +2809,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557027378",
-   "order": 545,
+   "order": 557,
    "regions": [
     "US"
    ]
@@ -2711,7 +2832,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557027326",
-   "order": 546,
+   "order": 558,
    "regions": [
     "US"
    ]
@@ -2734,7 +2855,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8265173",
-   "order": 547,
+   "order": 559,
    "regions": [
     "US"
    ]
@@ -2757,7 +2878,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8262154",
-   "order": 548,
+   "order": 560,
    "regions": [
     "US"
    ]
@@ -2780,32 +2901,9 @@
    ],
    "phd": false,
    "job_id": "lever:woven-by-toyota:f6416c93-457d-45f1-b69a-92e3e780fad7",
-   "order": 549,
+   "order": 561,
    "regions": [
     "Other"
-   ]
-  },
-  {
-   "company": "Waymo",
-   "tier": "bigtech",
-   "ats": "greenhouse",
-   "domain": "waymo.com",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "2027 Summer Intern, MS/PhD, Perception, Robotics",
-   "location": "Mountain View, CA, USA; Mountain View (US-MTV-EMF680)",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8227633",
-   "posted_at": "2026-10-07T15:11:14-04:00",
-   "department": "Driver Intelligence (7LT)",
-   "confidence": "medium",
-   "match": [
-    "title-research"
-   ],
-   "phd": true,
-   "job_id": "greenhouse:waymo:8227633",
-   "order": 558,
-   "regions": [
-    "US"
    ]
   },
   {
@@ -2826,7 +2924,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8257801",
-   "order": 561,
+   "order": 572,
    "regions": [
     "US"
    ]
@@ -2850,30 +2948,7 @@
    ],
    "phd": false,
    "job_id": "ashby:mercor:e6502490-37c6-471a-9ffb-cf397764c518",
-   "order": 567,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Waymo",
-   "tier": "bigtech",
-   "ats": "greenhouse",
-   "domain": "waymo.com",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "2027 Summer Intern, MS/PhD, ML Systems & Behavior Discovery",
-   "location": "Mountain View, CA, USA; Mountain View (US-MTV-EMF680)",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8257159",
-   "posted_at": "2026-10-05T15:41:27-04:00",
-   "department": "Pipeline (N/A)",
-   "confidence": "medium",
-   "match": [
-    "title-research"
-   ],
-   "phd": true,
-   "job_id": "greenhouse:waymo:8257159",
-   "order": 568,
+   "order": 578,
    "regions": [
     "US"
    ]
@@ -2896,7 +2971,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8243732",
-   "order": 575,
+   "order": 585,
    "regions": [
     "US"
    ]
@@ -2919,7 +2994,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557022480",
-   "order": 582,
+   "order": 592,
    "regions": [
     "US"
    ]
@@ -2942,7 +3017,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8243556",
-   "order": 584,
+   "order": 594,
    "regions": [
     "US"
    ]
@@ -2965,7 +3040,7 @@
    ],
    "phd": true,
    "job_id": "workday:adobe.wd5.myworkdayjobs.com/adobe/external_experienced:R171519",
-   "order": 586,
+   "order": 596,
    "regions": [
     "US"
    ],
@@ -2989,7 +3064,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557021663",
-   "order": 591,
+   "order": 601,
    "regions": [
     "US"
    ]
@@ -3012,7 +3087,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8234876",
-   "order": 597,
+   "order": 607,
    "regions": [
     "US"
    ]
@@ -3035,7 +3110,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8237997",
-   "order": 601,
+   "order": 611,
    "regions": [
     "US"
    ]
@@ -3058,7 +3133,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8227411",
-   "order": 607,
+   "order": 617,
    "regions": [
     "US"
    ]
@@ -3081,7 +3156,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:thealleninstitute:8234262",
-   "order": 608,
+   "order": 618,
    "regions": [
     "US"
    ]
@@ -3104,7 +3179,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8233746",
-   "order": 609,
+   "order": 619,
    "regions": [
     "US"
    ]
@@ -3127,7 +3202,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557008574",
-   "order": 610,
+   "order": 620,
    "regions": [
     "US"
    ]
@@ -3150,7 +3225,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8231711",
-   "order": 611,
+   "order": 621,
    "regions": [
     "US"
    ]
@@ -3173,7 +3248,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8227640",
-   "order": 614,
+   "order": 624,
    "regions": [
     "US"
    ]
@@ -3196,7 +3271,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8221956",
-   "order": 619,
+   "order": 629,
    "regions": [
     "US"
    ]
@@ -3219,7 +3294,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8223735",
-   "order": 620,
+   "order": 630,
    "regions": [
     "US"
    ]
@@ -3242,7 +3317,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8221851",
-   "order": 625,
+   "order": 635,
    "regions": [
     "US"
    ]
@@ -3265,7 +3340,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8221795",
-   "order": 626,
+   "order": 636,
    "regions": [
     "US"
    ]
@@ -3288,7 +3363,7 @@
    ],
    "phd": false,
    "job_id": "ashby:perplexity:ab076e26-adf1-414f-a006-7b1bdc9247c8",
-   "order": 632,
+   "order": 642,
    "regions": [
     "US"
    ]
@@ -3311,7 +3386,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8203191",
-   "order": 634,
+   "order": 644,
    "regions": [
     "US"
    ]
@@ -3334,7 +3409,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393556998782",
-   "order": 652,
+   "order": 660,
    "regions": [
     "Europe"
    ]
@@ -3357,7 +3432,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8197899",
-   "order": 665,
+   "order": 674,
    "regions": [
     "US"
    ]
@@ -3380,7 +3455,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393556986148",
-   "order": 685,
+   "order": 694,
    "regions": [
     "US"
    ]
@@ -3403,7 +3478,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393556982928",
-   "order": 703,
+   "order": 712,
    "regions": [
     "US"
    ]
@@ -3426,7 +3501,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393556982268",
-   "order": 704,
+   "order": 713,
    "regions": [
     "Asia"
    ]
@@ -3449,7 +3524,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393556972877",
-   "order": 716,
+   "order": 725,
    "regions": [
     "Asia"
    ]
@@ -3472,7 +3547,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393556972317",
-   "order": 729,
+   "order": 738,
    "regions": [
     "Asia"
    ]
@@ -3495,7 +3570,7 @@
    ],
    "phd": true,
    "job_id": "ashby:modal:38888294-6bc7-4dab-b072-6d0f0c2ed79a",
-   "order": 801,
+   "order": 809,
    "regions": [
     "US"
    ]
@@ -3518,7 +3593,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:thealleninstitute:8090222",
-   "order": 802,
+   "order": 810,
    "regions": [
     "US"
    ]
@@ -3541,7 +3616,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:gleanwork:4717716005",
-   "order": 805,
+   "order": 813,
    "regions": [
     "US",
     "Remote"
@@ -3566,7 +3641,7 @@
    ],
    "phd": true,
    "job_id": "ashby:pika:e135acb1-2a0b-47b4-81b2-3cb0f787657a",
-   "order": 817,
+   "order": 825,
    "regions": [
     "US"
    ]
@@ -3589,7 +3664,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:thealleninstitute:8054878",
-   "order": 818,
+   "order": 826,
    "regions": [
     "US"
    ]
@@ -3612,7 +3687,7 @@
    ],
    "phd": true,
    "job_id": "ashby:baseten:58d7d8e6-86ee-43a1-baec-3dddcb661d51",
-   "order": 821,
+   "order": 829,
    "regions": [
     "US"
    ]
@@ -3636,7 +3711,7 @@
    ],
    "phd": true,
    "job_id": "ashby:mistral.ai:de46ba8b-00cb-4618-83df-66e15a78434e",
-   "order": 824,
+   "order": 832,
    "regions": [
     "UK",
     "Europe"
@@ -3660,7 +3735,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393556922929",
-   "order": 830,
+   "order": 838,
    "regions": [
     "US"
    ]
@@ -3683,7 +3758,7 @@
    ],
    "phd": false,
    "job_id": "ashby:1x:5b2b4c73-13b5-46ca-8467-8024741a4b57",
-   "order": 833,
+   "order": 841,
    "regions": [
     "US"
    ]
@@ -3706,7 +3781,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:tenstorrent:5148052007",
-   "order": 856,
+   "order": 864,
    "regions": [
     "US"
    ]
@@ -3730,7 +3805,7 @@
    ],
    "phd": false,
    "job_id": "ashby:cohere:36d1f52f-8270-4652-adf5-5303a0ff341b",
-   "order": 865,
+   "order": 873,
    "regions": [
     "UK",
     "Europe",
@@ -3757,7 +3832,7 @@
    ],
    "phd": true,
    "job_id": "ashby:cohere:73bd3e2b-6597-4124-b64b-1e5dbc32e785",
-   "order": 867,
+   "order": 875,
    "regions": [
     "UK",
     "Europe",
@@ -3783,7 +3858,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:scaleai:4689947005",
-   "order": 869,
+   "order": 877,
    "regions": [
     "UK",
     "Canada",
@@ -3809,7 +3884,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:anthropic:5183053008",
-   "order": 872,
+   "order": 880,
    "regions": [
     "UK",
     "US",
@@ -3834,7 +3909,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:anthropic:5183051008",
-   "order": 887,
+   "order": 895,
    "regions": [
     "UK",
     "US",
@@ -3859,7 +3934,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:anthropic:5183044008",
-   "order": 888,
+   "order": 896,
    "regions": [
     "UK",
     "US",
@@ -3884,7 +3959,7 @@
    ],
    "phd": false,
    "job_id": "ashby:perplexity:71168628-1998-47d3-87a9-be7bc56a430d",
-   "order": 889,
+   "order": 897,
    "regions": [
     "UK"
    ]
@@ -3908,7 +3983,7 @@
    ],
    "phd": true,
    "job_id": "ashby:mistral.ai:7c401bbf-ee63-4fcd-a44a-a16b9b787697",
-   "order": 891,
+   "order": 899,
    "regions": [
     "Canada",
     "US"
@@ -3933,7 +4008,7 @@
    ],
    "phd": false,
    "job_id": "ashby:applied:edc2528d-6e6c-4a67-b871-bfe7d9c890b4",
-   "order": 893,
+   "order": 901,
    "regions": [
     "US"
    ]
@@ -3957,7 +4032,7 @@
    ],
    "phd": false,
    "job_id": "ashby:applied:5bb0567a-8d07-4cc4-be7c-c06b31361883",
-   "order": 894,
+   "order": 902,
    "regions": [
     "US"
    ]
@@ -3981,7 +4056,7 @@
    ],
    "phd": false,
    "job_id": "ashby:applied:bb953f29-0059-4a40-aa9e-3a8c88733902",
-   "order": 895,
+   "order": 903,
    "regions": [
     "US"
    ]
@@ -4005,7 +4080,7 @@
    ],
    "phd": false,
    "job_id": "ashby:applied:91e0686e-272a-4780-b33d-d7860b94a7b4",
-   "order": 896,
+   "order": 904,
    "regions": [
     "US"
    ]
@@ -4028,7 +4103,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:scaleai:4660340005",
-   "order": 897,
+   "order": 905,
    "regions": [
     "UK",
     "Canada",
@@ -4054,7 +4129,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:cresta:5106468008",
-   "order": 898,
+   "order": 906,
    "regions": [
     "Canada",
     "Remote"
@@ -4078,7 +4153,7 @@
    ],
    "phd": true,
    "job_id": "ashby:perplexity:9246cf02-26fd-4ae8-90c5-639c6e85e9e2",
-   "order": 899,
+   "order": 907,
    "regions": [
     "Europe"
    ]
@@ -4101,7 +4176,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:cresta:5047247008",
-   "order": 900,
+   "order": 908,
    "regions": [
     "Canada"
    ]
@@ -4125,7 +4200,7 @@
    ],
    "phd": true,
    "job_id": "lever:waabi:0fd4e30b-9bd1-4b53-9043-6088457363cb",
-   "order": 901,
+   "order": 909,
    "regions": [
     "Canada",
     "US",
@@ -4151,7 +4226,7 @@
    ],
    "phd": true,
    "job_id": "lever:waabi:62700386-b9db-4c78-aec3-5ef59cbe841e",
-   "order": 902,
+   "order": 910,
    "regions": [
     "Canada",
     "US"
@@ -4176,7 +4251,7 @@
    ],
    "phd": true,
    "job_id": "ashby:etched:6f23713f-5409-45b7-aae8-adb8710cdbc3",
-   "order": 903,
+   "order": 911,
    "regions": [
     "US"
    ]
@@ -4199,7 +4274,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:scaleai:4591782005",
-   "order": 907,
+   "order": 915,
    "regions": [
     "UK",
     "Canada",
@@ -4225,7 +4300,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:scaleai:4574113005",
-   "order": 908,
+   "order": 916,
    "regions": [
     "UK",
     "Canada",
@@ -4251,7 +4326,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:goodfire:4499053008",
-   "order": 910,
+   "order": 918,
    "regions": [
     "US"
    ]
@@ -4274,7 +4349,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:cresta:4476000008",
-   "order": 911,
+   "order": 919,
    "regions": [
     "Canada"
    ]
@@ -4298,7 +4373,7 @@
    ],
    "phd": false,
    "job_id": "ashby:applied:ce58d9fd-f22b-4336-80b5-ba1e8d764526",
-   "order": 912,
+   "order": 920,
    "regions": [
     "US"
    ]
@@ -4321,7 +4396,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:cresta:4123863008",
-   "order": 913,
+   "order": 921,
    "regions": [
     "Canada",
     "Remote"
@@ -4346,7 +4421,7 @@
    ],
    "phd": false,
    "job_id": "ashby:physicalintelligence:f020ff1a-4b4c-4415-8434-2da5010a7076",
-   "order": 914,
+   "order": 922,
    "regions": [
     "US"
    ]
@@ -4369,7 +4444,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:databricks:7011263002",
-   "order": 918,
+   "order": 926,
    "regions": [
     "US"
    ]
@@ -4392,7 +4467,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:lgairesearch:4130830005",
-   "order": 920,
+   "order": 928,
    "regions": [
     "US"
    ]
