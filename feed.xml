@@ -5,7 +5,14 @@
   <link rel="alternate" href="https://phd-intern-board.github.io/"/>
   <link rel="self" href="https://phd-intern-board.github.io/feed.xml"/>
   <id>https://phd-intern-board.github.io/</id>
-  <updated>2026-12-04T23:21:02+00:00</updated>
+  <updated>2026-12-05T10:50:32+00:00</updated>
+  <entry>
+    <title>Seven Research &#8212; Machine Learning Engineer Intern</title>
+    <link rel="alternate" href="https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008"/>
+    <id>urn:phd-intern-board:simplify:a6f10414-dfbf-4fec-8640-f1df227b5458</id>
+    <updated>2026-12-05T10:50:32+00:00</updated>
+    <summary>NYC · Other · PhD</summary>
+  </entry>
   <entry>
     <title>Microsoft &#8212; Research Intern - AI System Architecture Modeling and Performance</title>
     <link rel="alternate" href="https://apply.careers.microsoft.com/careers/job/1970393557115280"/>
@@ -418,12 +425,5 @@
     <id>urn:phd-intern-board:simplify:764cf40b-f340-4e08-b750-522b43d29670</id>
     <updated>2026-12-01T03:00:29+00:00</updated>
     <summary>Menlo Park, CA, NYC · Big tech</summary>
-  </entry>
-  <entry>
-    <title>Snorkel AI &#8212; Research Internship - Human AI Systems</title>
-    <link rel="alternate" href="https://job-boards.greenhouse.io/snorkelai/jobs/6275141004"/>
-    <id>urn:phd-intern-board:simplify:1c0d6e08-4a37-45bd-8dc9-440e30f2e8a2</id>
-    <updated>2026-12-01T01:55:52+00:00</updated>
-    <summary>SF, NYC · Other · PhD</summary>
   </entry>
 </feed>

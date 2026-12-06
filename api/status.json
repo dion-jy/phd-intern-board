@@ -1,48 +1,48 @@
 {
- "generated_at": "2026-12-05T08:42:02.264560+00:00",
+ "generated_at": "2026-12-06T08:27:40.731659+00:00",
  "scanned_labs": 110,
- "scanned_jobs": 8684,
+ "scanned_jobs": 8680,
  "by_kind": {
+  "discovery": 342,
   "blindspot": 378,
-  "tracked": 191,
-  "discovery": 341,
+  "tracked": 190,
   "evergreen": 26
  },
  "total_listings": 936,
- "matched": 191,
+ "matched": 190,
  "off_board_file": 6,
  "evergreen": 26,
  "xposts": 20,
- "discover": 719,
+ "discover": 720,
  "simplify": {
   "season": "Summer2027",
   "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
   "tried": [
-   "Summer2027: 5088 live",
+   "Summer2027: 5069 live",
    "Summer2028: HTTP 404",
-   "Summer2026: 5088 live"
+   "Summer2026: 5069 live"
   ],
   "newest_entry_age_days": 0,
   "stale": false,
-  "total": 17875,
-  "active": 5088,
+  "total": 17784,
+  "active": 5069,
   "phd": 1305,
   "blindspot": 378,
-  "discovery": 451,
-  "dropped_tracked": 81,
+  "discovery": 454,
+  "dropped_tracked": 78,
   "dropped_category": 380,
   "dropped_excluded": 15,
-  "by_title": 110,
-  "discovery_after_title_filter": 341
+  "by_title": 108,
+  "discovery_after_title_filter": 342
  },
- "new": 26,
+ "new": 1,
  "by_lab": [
   {
    "lab": "Microsoft / MSR",
    "ats": "eightfold",
    "slug": "apply.careers.microsoft.com/microsoft.com",
-   "postings": 101,
-   "matched": 73,
+   "postings": 100,
+   "matched": 72,
    "evergreen": 0,
    "error": null
   },
@@ -113,7 +113,7 @@
    "lab": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "postings": 668,
+   "postings": 667,
    "matched": 3,
    "evergreen": 1,
    "error": null
@@ -167,7 +167,7 @@
    "lab": "Mercor",
    "ats": "ashby",
    "slug": "mercor",
-   "postings": 102,
+   "postings": 103,
    "matched": 3,
    "evergreen": 0,
    "error": null
@@ -221,7 +221,7 @@
    "lab": "Databricks",
    "ats": "greenhouse",
    "slug": "databricks",
-   "postings": 847,
+   "postings": 846,
    "matched": 1,
    "evergreen": 0,
    "error": null
@@ -437,7 +437,7 @@
    "lab": "Harvey",
    "ats": "ashby",
    "slug": "harvey",
-   "postings": 367,
+   "postings": 366,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -446,7 +446,7 @@
    "lab": "CoreWeave",
    "ats": "greenhouse",
    "slug": "coreweave",
-   "postings": 332,
+   "postings": 331,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -983,7 +983,7 @@
    "postings": null,
    "matched": 0,
    "evergreen": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "error": "ValueError: http 429 on 'research intern'",
    "carried": 0
   },
   {
@@ -993,7 +993,7 @@
    "postings": null,
    "matched": 0,
    "evergreen": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "error": "ValueError: http 429 on 'research intern'",
    "carried": 7
   },
   {
@@ -1012,7 +1012,7 @@
    "postings": null,
    "matched": 0,
    "evergreen": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "error": "ValueError: http 429 on 'research intern'",
    "carried": 0
   },
   {
@@ -1116,19 +1116,19 @@
    "lab": "NVIDIA",
    "ats": "workday",
    "slug": "nvidia.wd5.myworkdayjobs.com/nvidia/NVIDIAExternalCareerSite",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "ValueError: http 429 on 'research intern'"
   },
   {
    "lab": "Adobe",
    "ats": "workday",
    "slug": "adobe.wd5.myworkdayjobs.com/adobe/external_experienced",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "ValueError: http 429 on 'research intern'"
   },
   {
    "lab": "Sony AI (Japan)",
    "ats": "workday",
    "slug": "sonyglobal.wd1.myworkdayjobs.com/sonyglobal/SonyJapanCareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "ValueError: http 429 on 'research intern'"
   },
   {
    "lab": "Sony (global)",

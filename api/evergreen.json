@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:42:02.264560+00:00",
+ "generated_at": "2026-12-06T08:27:40.731659+00:00",
  "count": 20,
  "jobs": [
   {
@@ -119,7 +119,7 @@
    ],
    "phd": false,
    "job_id": "ashby:etched:2021199f-221e-4a8c-aa66-210496cb38da",
-   "order": 839,
+   "order": 840,
    "regions": [
     "US"
    ]
@@ -257,7 +257,7 @@
    ],
    "phd": false,
    "job_id": "ashby:corti:51db89f4-91e5-4f71-acf6-d2c743c61e17",
-   "order": 52,
+   "order": 53,
    "regions": [
     "UK",
     "Europe",
@@ -306,7 +306,7 @@
    ],
    "phd": false,
    "job_id": "ashby:lumaai:54903477-7bc2-43cd-a8a1-0b4ee22fa888",
-   "order": 811,
+   "order": 812,
    "regions": [
     "US"
    ]
@@ -329,7 +329,7 @@
    ],
    "phd": false,
    "job_id": "ashby:midjourney:2ef177d4-42a0-4756-9c11-0738b9bcbc87",
-   "order": 835,
+   "order": 836,
    "regions": [
     "US",
     "Remote"
@@ -376,7 +376,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:moloco:7711666003",
-   "order": 881,
+   "order": 882,
    "regions": [
     "Asia"
    ]
@@ -399,7 +399,7 @@
    ],
    "phd": false,
    "job_id": "ashby:owkin:df61cb5d-97ed-45bf-8bd8-5bf4733edc52",
-   "order": 264,
+   "order": 265,
    "regions": [
     "UK",
     "Europe",
@@ -424,7 +424,7 @@
    ],
    "phd": false,
    "job_id": "ashby:owkin:5655e4da-b3a6-4566-bb84-cdf0052d26cd",
-   "order": 263,
+   "order": 264,
    "regions": [
     "UK",
     "Europe"
@@ -448,7 +448,7 @@
    ],
    "phd": false,
    "job_id": "ashby:owkin:b2c73a65-59a9-4110-b3ab-eae6c39fb5ab",
-   "order": 262,
+   "order": 263,
    "regions": [
     "Europe"
    ]
@@ -471,7 +471,7 @@
    ],
    "phd": false,
    "job_id": "ashby:photoroom:7bd6681c-d26a-4f8d-837c-2b3d66b04333",
-   "order": 19,
+   "order": 20,
    "regions": [
     "Europe"
    ]
