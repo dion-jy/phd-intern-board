@@ -1,18 +1,113 @@
 {
- "generated_at": "2026-12-06T08:27:40.731659+00:00",
+ "generated_at": "2026-12-07T09:19:19.198572+00:00",
  "first_run": false,
- "count": 1,
+ "count": 8,
  "jobs": [
   {
-   "company": "Seven Research",
+   "company": "Apple",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Applied ML Intern - Applied Machine Learning - Developer Publications Intelligence",
+   "location": "London, UK",
+   "url": "https://jobs.apple.com/en-us/details/200698078",
+   "posted_at": "2026-12-07T07:50:29+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "apple.com",
+   "job_id": "simplify:be780d34-2eb4-4df4-bf81-acc6659daab5",
+   "order": 0,
+   "regions": [
+    "UK"
+   ]
+  },
+  {
+   "company": "Biohub",
    "tier": "other",
    "ats": "simplify",
    "source": "simplify",
    "kind": "discovery",
-   "title": "Machine Learning Engineer Intern",
-   "location": "NYC",
-   "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
-   "posted_at": "2026-12-05T10:50:32+00:00",
+   "title": "AI Research Scientist Intern",
+   "location": "Redwood City, CA, NYC",
+   "url": "https://job-boards.greenhouse.io/biohub/jobs/8400682",
+   "posted_at": "2026-11-20T17:54:10+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:3e95bd83-3d96-4d6d-b233-f8ff7fe4738b",
+   "order": 127,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Toyota Research Institute",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Research Intern - Spatial Intelligence for Robotics",
+   "location": "Cambridge, MA",
+   "url": "https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e/apply",
+   "posted_at": "2026-11-16T15:49:57+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:7773a702-7d45-44c7-b86b-0b8ad53a257b",
+   "order": 194,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Toyota Research Institute",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Automated Driving Advanced Development Intern - Machine Learning Research",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.lever.co/tri/9c48b236-e6ad-4b97-9380-c675e5432415/apply",
+   "posted_at": "2026-11-09T23:42:01+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
@@ -22,7 +117,136 @@
    ],
    "phd": true,
    "degrees": [
-    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:f8f1d3de-c885-4d0f-b2bb-5d806c23fd4d",
+   "order": 235,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Toyota Research Institute",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Robotics Intern - Human-Robot Interaction",
+   "location": "Cambridge, MA",
+   "url": "https://jobs.lever.co/tri/11da7518-14d4-4960-a3aa-57dc010f3642/apply",
+   "posted_at": "2026-11-05T23:39:49+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:c856142a-f394-49c5-b12d-1b6b4aaade29",
+   "order": 272,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Toyota Research Institute",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Human Interactive Driving Research Intern - Decision-Making for Driving at the Limits",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.lever.co/tri/3e69a8d4-6286-4d00-8677-7597e98fdb56/apply",
+   "posted_at": "2026-10-29T22:51:54+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2026"
+   ],
+   "domain": "",
+   "job_id": "simplify:7f61dfdd-f708-4cc6-9b60-e611d259033f",
+   "order": 339,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Toyota Research Institute",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Human Interactive Driving Research Intern - Perception for Driving at the Limits",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.lever.co/tri/33c33641-756d-4cd1-8238-0100af2224b8/apply",
+   "posted_at": "2026-10-29T22:51:53+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:e3c3ec07-903b-4d30-ab26-7781d86dbcb9",
+   "order": 343,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Skyworks",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Audio AI Engineer Intern",
+   "location": "Hillsboro, OR",
+   "url": "https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/?ats=successfactors",
+   "posted_at": "2026-08-15T00:37:55+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
     "Master's",
     "PhD"
    ],
@@ -31,8 +255,8 @@
     "Summer 2027"
    ],
    "domain": "",
-   "job_id": "simplify:a6f10414-dfbf-4fec-8640-f1df227b5458",
-   "order": 0,
+   "job_id": "simplify:35ea42df-d69b-4926-b15d-6c676e955727",
+   "order": 750,
    "regions": [
     "US"
    ]

@@ -5,7 +5,14 @@
   <link rel="alternate" href="https://phd-intern-board.github.io/"/>
   <link rel="self" href="https://phd-intern-board.github.io/feed.xml"/>
   <id>https://phd-intern-board.github.io/</id>
-  <updated>2026-12-05T10:50:32+00:00</updated>
+  <updated>2026-12-07T07:50:29+00:00</updated>
+  <entry>
+    <title>Apple &#8212; Applied ML Intern - Applied Machine Learning - Developer Publications Intelligence</title>
+    <link rel="alternate" href="https://jobs.apple.com/en-us/details/200698078"/>
+    <id>urn:phd-intern-board:simplify:be780d34-2eb4-4df4-bf81-acc6659daab5</id>
+    <updated>2026-12-07T07:50:29+00:00</updated>
+    <summary>London, UK · Big tech · PhD</summary>
+  </entry>
   <entry>
     <title>Seven Research &#8212; Machine Learning Engineer Intern</title>
     <link rel="alternate" href="https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008"/>
@@ -418,12 +425,5 @@
     <id>urn:phd-intern-board:lever:woven-by-toyota:e56cc0db-ba40-4899-b618-fc17fb82f4b8</id>
     <updated>2026-12-01T06:45:19.348000+00:00</updated>
     <summary>Tokyo · Big tech · PhD</summary>
-  </entry>
-  <entry>
-    <title>Meta &#8212; Research Scientist Intern - Multimodal Agentic Post-Training</title>
-    <link rel="alternate" href="https://www.metacareers.com/jobs/4748097332169551"/>
-    <id>urn:phd-intern-board:simplify:764cf40b-f340-4e08-b750-522b43d29670</id>
-    <updated>2026-12-01T03:00:29+00:00</updated>
-    <summary>Menlo Park, CA, NYC · Big tech</summary>
   </entry>
 </feed>
