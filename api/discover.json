@@ -1,30 +1,217 @@
 {
- "generated_at": "2026-12-08T11:33:09.654134+00:00",
- "count": 730,
- "blindspot": 378,
+ "generated_at": "2026-12-09T12:15:07.133918+00:00",
+ "count": 732,
+ "blindspot": 380,
  "discovery": 352,
  "stats": {
   "season": "Summer2027",
   "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
   "tried": [
-   "Summer2027: 5064 live",
+   "Summer2027: 5071 live",
    "Summer2028: HTTP 404",
-   "Summer2026: 5064 live"
+   "Summer2026: 5071 live"
   ],
   "newest_entry_age_days": 0,
   "stale": false,
-  "total": 17899,
-  "active": 5064,
-  "phd": 1335,
-  "blindspot": 378,
-  "discovery": 460,
-  "dropped_tracked": 80,
-  "dropped_category": 402,
+  "total": 17979,
+  "active": 5071,
+  "phd": 1330,
+  "blindspot": 380,
+  "discovery": 463,
+  "dropped_tracked": 77,
+  "dropped_category": 395,
   "dropped_excluded": 15,
-  "by_title": 109,
+  "by_title": 110,
   "discovery_after_title_filter": 352
  },
  "jobs": [
+  {
+   "company": "Samsung Research America",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Machine Learning Research Engineer Intern - AI Agent Security",
+   "location": "Mountain View, CA",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+   "posted_at": "2026-12-09T00:32:28+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:8383d2e6-d632-42ce-a63a-7b25c42295fd",
+   "order": 0,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "TikTok",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Data Scientist Intern - PhD",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7714184011961010437",
+   "posted_at": "2026-12-09T00:11:23+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "bytedance.com",
+   "job_id": "simplify:f01e3af2-afc9-4015-a06e-876e5f8cf4bb",
+   "order": 1,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Meta",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Research Scientist Intern - Eye Tracking and Health - PhD",
+   "location": "Redmond, WA",
+   "url": "https://www.metacareers.com/jobs/2406739783423460",
+   "posted_at": "2026-12-09T00:04:36+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-research-title"
+   ],
+   "phd": false,
+   "degrees": [],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "meta.com",
+   "job_id": "simplify:712a5c64-601f-478b-ad71-6f88d2efce3b",
+   "order": 2,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Meta",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Research Scientist Intern - Exocentric-to-Egocentric Video Generation - PhD",
+   "location": "Burlingame, CA",
+   "url": "https://www.metacareers.com/jobs/1700962954937243",
+   "posted_at": "2026-12-09T00:04:35+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-research-title"
+   ],
+   "phd": false,
+   "degrees": [],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "meta.com",
+   "job_id": "simplify:b0e87a85-6902-4d73-a900-815642d8b331",
+   "order": 3,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Innovative Defense Technologies",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "AI Software Engineer Intern",
+   "location": "Mt Laurel Township, NJ, Arlington County, Arlington, VA",
+   "url": "https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq",
+   "posted_at": "2026-12-08T14:35:34+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:9c3d3213-3eba-47c4-9000-37fafadf40b9",
+   "order": 5,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Innovative Defense Technologies",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "AI Software Engineer Intern",
+   "location": "Mt Laurel Township, NJ, Arlington County, Arlington, VA",
+   "url": "https://idtus.pinpointhq.com/en/postings/f2e5c34f-0544-477e-9424-ba1f6062a6c0?ats=pinpointhq",
+   "posted_at": "2026-12-08T14:29:47+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:f251118b-b435-4771-8b8d-36e6a60e6b39",
+   "order": 6,
+   "regions": [
+    "US"
+   ]
+  },
   {
    "company": "Samsung",
    "tier": "other",
@@ -54,7 +241,7 @@
    ],
    "domain": "",
    "job_id": "simplify:d2cf16d4-8893-4e05-b6d4-ae77f87d1900",
-   "order": 0,
+   "order": 7,
    "regions": [
     "US"
    ]
@@ -87,7 +274,38 @@
    ],
    "domain": "",
    "job_id": "simplify:f50b8554-b043-4841-8f08-99b7b8700279",
-   "order": 1,
+   "order": 8,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "NVIDIA",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Research Intern - Monai-Physio",
+   "location": "Durham, NC",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436",
+   "posted_at": "2026-12-08T00:00:00+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "nvidia.com",
+   "job_id": "simplify:baff9cfe-e20f-4d09-a6fd-3ae6f3e514e3",
+   "order": 10,
    "regions": [
     "US"
    ]
@@ -120,7 +338,7 @@
    ],
    "domain": "",
    "job_id": "simplify:7710aaa9-9fa1-41ad-9c25-60c90797ea58",
-   "order": 3,
+   "order": 11,
    "regions": [
     "US"
    ]
@@ -153,7 +371,7 @@
    ],
    "domain": "",
    "job_id": "simplify:fae94d30-b7ab-4cfa-8d3d-c4bf40d0ad55",
-   "order": 4,
+   "order": 12,
    "regions": [
     "US"
    ]
@@ -188,7 +406,7 @@
    ],
    "domain": "",
    "job_id": "simplify:ac6203c3-ae2f-4c31-b236-a8eef5c53df6",
-   "order": 5,
+   "order": 13,
    "regions": [
     "US"
    ]
@@ -219,7 +437,7 @@
    ],
    "domain": "apple.com",
    "job_id": "simplify:8f0b7693-f7fc-444b-ac02-ab871daa7d78",
-   "order": 6,
+   "order": 14,
    "regions": [
     "UK"
    ]
@@ -250,7 +468,7 @@
    ],
    "domain": "apple.com",
    "job_id": "simplify:be780d34-2eb4-4df4-bf81-acc6659daab5",
-   "order": 8,
+   "order": 16,
    "regions": [
     "UK"
    ]
@@ -284,7 +502,7 @@
    ],
    "domain": "",
    "job_id": "simplify:f62f44db-1bc9-4f81-9a67-eb12d2f6a363",
-   "order": 11,
+   "order": 19,
    "regions": [
     "US"
    ]
@@ -318,7 +536,7 @@
    ],
    "domain": "",
    "job_id": "simplify:86598ad9-7f25-4fd3-8f03-29fd31278433",
-   "order": 12,
+   "order": 20,
    "regions": [
     "US"
    ]
@@ -351,7 +569,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e5468a7a-feaa-4fd0-880d-9604a223547d",
-   "order": 9,
+   "order": 17,
    "regions": [
     "US"
    ]
@@ -384,7 +602,7 @@
    ],
    "domain": "",
    "job_id": "simplify:2e30605e-0ce4-44c8-9bdf-7065b7d76dbf",
-   "order": 10,
+   "order": 18,
    "regions": [
     "US"
    ]
@@ -418,7 +636,7 @@
    ],
    "domain": "",
    "job_id": "simplify:a6f10414-dfbf-4fec-8640-f1df227b5458",
-   "order": 13,
+   "order": 21,
    "regions": [
     "US"
    ]
@@ -448,7 +666,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:ef8a61f9-888f-4e90-8516-8ee777851b21",
-   "order": 14,
+   "order": 22,
    "regions": [
     "US"
    ]
@@ -481,7 +699,7 @@
    ],
    "domain": "",
    "job_id": "simplify:730f64e0-f424-4e1e-88d3-410bd9cde491",
-   "order": 16,
+   "order": 25,
    "regions": [
     "US"
    ]
@@ -514,7 +732,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e5cc359d-79a3-484b-9f12-003d6f474ad2",
-   "order": 17,
+   "order": 26,
    "regions": [
     "US"
    ]
@@ -547,7 +765,7 @@
    ],
    "domain": "",
    "job_id": "simplify:a74c7ee2-e18b-4cae-8c98-32b386320bdc",
-   "order": 25,
+   "order": 34,
    "regions": [
     "US"
    ]
@@ -580,7 +798,7 @@
    ],
    "domain": "",
    "job_id": "simplify:16652e28-880b-454c-a2b8-3fc921a03777",
-   "order": 26,
+   "order": 35,
    "regions": [
     "US"
    ]
@@ -608,7 +826,7 @@
    ],
    "domain": "snap.com",
    "job_id": "simplify:13deec22-62db-4b11-acc6-91cc61cf63fc",
-   "order": 24,
+   "order": 33,
    "regions": [
     "US"
    ]
@@ -639,7 +857,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:47254cbe-8e4e-4823-9498-2c31032a6739",
-   "order": 23,
+   "order": 32,
    "regions": [
     "Canada",
     "US"
@@ -674,7 +892,7 @@
    ],
    "domain": "",
    "job_id": "simplify:af7624cf-35ed-44fc-b5b9-2612e3321a9a",
-   "order": 22,
+   "order": 31,
    "regions": [
     "UK"
    ]
@@ -706,7 +924,7 @@
    ],
    "domain": "",
    "job_id": "simplify:329599fa-50e3-4015-b3f7-e98bc411f0e3",
-   "order": 21,
+   "order": 30,
    "regions": [
     "US"
    ]
@@ -739,7 +957,7 @@
    ],
    "domain": "",
    "job_id": "simplify:f43aa93b-60a2-4c8c-b8f9-498eaf454462",
-   "order": 20,
+   "order": 29,
    "regions": [
     "US"
    ]
@@ -772,7 +990,7 @@
    ],
    "domain": "",
    "job_id": "simplify:9a91ca34-7334-4015-ba98-0b13bd39af9b",
-   "order": 19,
+   "order": 28,
    "regions": [
     "US"
    ]
@@ -805,7 +1023,7 @@
    ],
    "domain": "",
    "job_id": "simplify:c06aecd8-286c-4833-be8b-b435e8fbcb57",
-   "order": 18,
+   "order": 27,
    "regions": [
     "US"
    ]
@@ -836,7 +1054,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:72a4a02d-2420-406e-a13b-ca4f937fa528",
-   "order": 27,
+   "order": 36,
    "regions": [
     "US"
    ]
@@ -869,7 +1087,7 @@
    ],
    "domain": "",
    "job_id": "simplify:42fa7bef-edc6-429a-b9b6-a78f3be35392",
-   "order": 28,
+   "order": 37,
    "regions": [
     "US"
    ]
@@ -897,7 +1115,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:f2c9a375-f900-495f-8a2e-dce3d651f746",
-   "order": 29,
+   "order": 38,
    "regions": [
     "US"
    ]
@@ -925,7 +1143,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:9d127811-bd27-4937-abfb-0232529b511a",
-   "order": 30,
+   "order": 39,
    "regions": [
     "US"
    ]
@@ -957,7 +1175,7 @@
    ],
    "domain": "qualcomm.com",
    "job_id": "simplify:9bd2e02f-60c4-4082-a651-e2c2b25649cb",
-   "order": 34,
+   "order": 43,
    "regions": [
     "Canada"
    ]
@@ -987,7 +1205,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:bdaa16bf-f557-4450-b9c4-bf5a5f14b634",
-   "order": 39,
+   "order": 48,
    "regions": [
     "Canada",
     "US"
@@ -1022,7 +1240,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e7f13c8a-30d0-4e52-be93-affb13d42604",
-   "order": 36,
+   "order": 45,
    "regions": [
     "US"
    ]
@@ -1056,7 +1274,7 @@
    ],
    "domain": "",
    "job_id": "simplify:86799902-d631-4976-b3cf-b9a18945c02e",
-   "order": 37,
+   "order": 46,
    "regions": [
     "US"
    ]
@@ -1090,7 +1308,7 @@
    ],
    "domain": "",
    "job_id": "simplify:efb3d9f4-6a9d-43c4-92a7-d364afa37488",
-   "order": 38,
+   "order": 47,
    "regions": [
     "US"
    ]
@@ -1123,7 +1341,7 @@
    ],
    "domain": "",
    "job_id": "simplify:30373e59-2ce3-4c10-872f-389f0a6d7f99",
-   "order": 35,
+   "order": 44,
    "regions": [
     "US"
    ]
@@ -1155,7 +1373,7 @@
    ],
    "domain": "",
    "job_id": "simplify:da1913e7-ef1a-4e83-a101-c84476090344",
-   "order": 40,
+   "order": 49,
    "regions": [
     "US"
    ]
@@ -1188,7 +1406,7 @@
    ],
    "domain": "",
    "job_id": "simplify:1dc40afb-739a-4d31-bd72-f2b310a9ec7c",
-   "order": 41,
+   "order": 50,
    "regions": [
     "US"
    ]
@@ -1221,7 +1439,7 @@
    ],
    "domain": "",
    "job_id": "simplify:c0aed789-49bb-4850-9de6-09203a4e1a7a",
-   "order": 43,
+   "order": 52,
    "regions": [
     "US"
    ]
@@ -1252,7 +1470,7 @@
    ],
    "domain": "apple.com",
    "job_id": "simplify:7ff6d6a6-f7ff-4002-a487-3495a7a1513a",
-   "order": 44,
+   "order": 53,
    "regions": [
     "UK"
    ]
@@ -1285,7 +1503,7 @@
    ],
    "domain": "",
    "job_id": "simplify:b77011dd-08a1-4a14-bbc9-87a128ce460c",
-   "order": 46,
+   "order": 55,
    "regions": [
     "US"
    ]
@@ -1318,7 +1536,7 @@
    ],
    "domain": "",
    "job_id": "simplify:4a4636b1-43e0-4545-81ab-f22f56acf17c",
-   "order": 47,
+   "order": 56,
    "regions": [
     "US"
    ]
@@ -1351,7 +1569,7 @@
    ],
    "domain": "",
    "job_id": "simplify:0a5b72b7-724f-4cb2-aa77-b7e6655b7903",
-   "order": 48,
+   "order": 57,
    "regions": [
     "US"
    ]
@@ -1382,7 +1600,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:c6e71168-5228-45f2-aae2-4d2e90ad34a0",
-   "order": 49,
+   "order": 58,
    "regions": [
     "US"
    ]
@@ -1413,7 +1631,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:8e06a607-9399-48e5-8bf0-e469a69d5d8a",
-   "order": 50,
+   "order": 59,
    "regions": [
     "US"
    ]
@@ -1445,7 +1663,7 @@
    ],
    "domain": "",
    "job_id": "simplify:ac07ca3a-2ab0-4872-8cfe-b1e6ab1b6849",
-   "order": 52,
+   "order": 61,
    "regions": [
     "US"
    ]
@@ -1478,7 +1696,7 @@
    ],
    "domain": "",
    "job_id": "simplify:b53b2b63-dc75-452b-96fa-63ce88cae999",
-   "order": 56,
+   "order": 65,
    "regions": [
     "US"
    ]
@@ -1510,7 +1728,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:adb4c290-c45c-4678-bc05-e62a33519a5d",
-   "order": 55,
+   "order": 64,
    "regions": [
     "Canada",
     "US",
@@ -1545,7 +1763,7 @@
    ],
    "domain": "",
    "job_id": "simplify:bb77c626-f06c-4d10-a6bd-f68f05bdfb04",
-   "order": 54,
+   "order": 63,
    "regions": [
     "US"
    ]
@@ -1579,7 +1797,7 @@
    ],
    "domain": "",
    "job_id": "simplify:fffb6316-7e52-49fb-a4d3-871c62db7ace",
-   "order": 53,
+   "order": 62,
    "regions": [
     "US"
    ]
@@ -1609,7 +1827,7 @@
    ],
    "domain": "apple.com",
    "job_id": "simplify:8a915c20-7aab-40d7-a33d-8ce67fafb909",
-   "order": 57,
+   "order": 66,
    "regions": [
     "UK"
    ]
@@ -1637,7 +1855,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:928e3f08-11e3-47d7-ac91-784179cba266",
-   "order": 58,
+   "order": 67,
    "regions": [
     "US"
    ]
@@ -1667,7 +1885,7 @@
    ],
    "domain": "netflix.com",
    "job_id": "simplify:42d26e6e-582f-40ae-a167-aaf309234ec3",
-   "order": 61,
+   "order": 70,
    "regions": [
     "US"
    ]
@@ -1698,7 +1916,7 @@
    ],
    "domain": "netflix.com",
    "job_id": "simplify:12e6ae89-706f-4dd4-99b3-3c0bd8d03e40",
-   "order": 60,
+   "order": 69,
    "regions": [
     "US"
    ]
@@ -1729,7 +1947,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:8d448037-87b0-4c21-af3f-a774ae5fe5ce",
-   "order": 62,
+   "order": 71,
    "regions": [
     "US"
    ]
@@ -1763,7 +1981,7 @@
    ],
    "domain": "",
    "job_id": "simplify:0a6e706d-2de7-472c-b17a-7703799bb606",
-   "order": 63,
+   "order": 72,
    "regions": [
     "US"
    ]
@@ -1795,7 +2013,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e467c028-50e6-4d86-8fdd-63c6b28d0f8f",
-   "order": 64,
+   "order": 73,
    "regions": [
     "US"
    ]
@@ -1827,7 +2045,7 @@
    ],
    "domain": "",
    "job_id": "simplify:4e5c6abc-6f8d-43e6-a270-fd6d2b36f845",
-   "order": 65,
+   "order": 74,
    "regions": [
     "US"
    ]
@@ -1859,7 +2077,7 @@
    ],
    "domain": "",
    "job_id": "simplify:8213f628-5761-464f-b7d8-2e55300ec9c2",
-   "order": 66,
+   "order": 75,
    "regions": [
     "US"
    ]
@@ -1889,7 +2107,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:acc20cfa-5e62-4300-80ca-c587dcd3a2df",
-   "order": 71,
+   "order": 80,
    "regions": [
     "US"
    ]
@@ -1917,7 +2135,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:764cf40b-f340-4e08-b750-522b43d29670",
-   "order": 73,
+   "order": 82,
    "regions": [
     "US"
    ]
@@ -1949,7 +2167,7 @@
    ],
    "domain": "",
    "job_id": "simplify:1c0d6e08-4a37-45bd-8dc9-440e30f2e8a2",
-   "order": 74,
+   "order": 83,
    "regions": [
     "US"
    ]
@@ -1981,7 +2199,7 @@
    ],
    "domain": "",
    "job_id": "simplify:669afffc-3c95-4392-ba98-128ac12ff92f",
-   "order": 75,
+   "order": 84,
    "regions": [
     "US"
    ]
@@ -2012,7 +2230,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:3ad575d4-f04c-4932-adab-09d4c4467844",
-   "order": 78,
+   "order": 87,
    "regions": [
     "Canada"
    ]
@@ -2045,7 +2263,7 @@
    ],
    "domain": "",
    "job_id": "simplify:35078432-ca48-4e07-b0d4-997ab0591ae9",
-   "order": 79,
+   "order": 88,
    "regions": [
     "US"
    ]
@@ -2073,7 +2291,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:e7051786-cf6c-4d11-8d89-9ede435263e4",
-   "order": 81,
+   "order": 90,
    "regions": [
     "US"
    ]
@@ -2101,7 +2319,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:cf49f96a-ec34-4c82-85ad-6214ed997331",
-   "order": 80,
+   "order": 89,
    "regions": [
     "US"
    ]
@@ -2133,7 +2351,7 @@
    ],
    "domain": "",
    "job_id": "simplify:2891126a-bf78-4d0d-95f9-5f4050c16463",
-   "order": 87,
+   "order": 91,
    "regions": [
     "US"
    ]
@@ -2165,7 +2383,7 @@
    ],
    "domain": "",
    "job_id": "simplify:a0e15362-1362-49ad-8197-c9b8bb9060bd",
-   "order": 90,
+   "order": 94,
    "regions": [
     "US"
    ]
@@ -2193,7 +2411,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:b71d0248-c58c-4ea6-ac3f-a086a68eec41",
-   "order": 91,
+   "order": 95,
    "regions": [
     "US"
    ]
@@ -2223,7 +2441,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:e473c3fe-63c0-4a4e-be41-a27e89b8f122",
-   "order": 92,
+   "order": 96,
    "regions": [
     "UK"
    ]
@@ -2253,7 +2471,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:fbf4266e-b848-473e-8302-c9828621276d",
-   "order": 95,
+   "order": 99,
    "regions": [
     "US"
    ]
@@ -2283,7 +2501,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:18d68763-3c47-4ab5-b01f-6be06b7897f9",
-   "order": 96,
+   "order": 100,
    "regions": [
     "US"
    ]
@@ -2317,7 +2535,7 @@
    ],
    "domain": "",
    "job_id": "simplify:f4341e5f-56b8-4f46-9743-f31471747414",
-   "order": 98,
+   "order": 102,
    "regions": [
     "US"
    ]
@@ -2351,7 +2569,7 @@
    ],
    "domain": "",
    "job_id": "simplify:a0d0bb39-5469-44b9-b60c-35ff95656ea4",
-   "order": 99,
+   "order": 103,
    "regions": [
     "US"
    ]
@@ -2381,7 +2599,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:e5e856c3-4982-40e5-92e4-b5dae10efbab",
-   "order": 106,
+   "order": 110,
    "regions": [
     "US"
    ]
@@ -2411,7 +2629,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:8b4b2bce-20ad-45a0-bf4e-a27a396c5f72",
-   "order": 104,
+   "order": 108,
    "regions": [
     "US"
    ]
@@ -2441,7 +2659,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:a25c6fcf-1b2b-4b7f-be99-31a8e0e14608",
-   "order": 105,
+   "order": 109,
    "regions": [
     "US"
    ]
@@ -2474,41 +2692,8 @@
    ],
    "domain": "",
    "job_id": "simplify:0a1029c2-aaef-48e1-9dac-d3e082d6683e",
-   "order": 108,
+   "order": 112,
    "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "NVIDIA",
-   "tier": "bigtech",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "blindspot",
-   "title": "Software Engineer Intern - Simulation Technology",
-   "location": "Canada, Santa Clara, CA, United States",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531",
-   "posted_at": "2026-11-25T00:00:00+00:00",
-   "department": "Software",
-   "confidence": "medium",
-   "match": [
-    "simplify-degrees-phd"
-   ],
-   "phd": true,
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "domain": "nvidia.com",
-   "job_id": "simplify:ad11f524-0929-491f-9aaa-55d13ed77160",
-   "order": 111,
-   "regions": [
-    "Canada",
     "US"
    ]
   },
@@ -2538,7 +2723,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:0088827d-b7eb-43e6-859e-8a9dc7b56bc7",
-   "order": 110,
+   "order": 114,
    "regions": [
     "Canada",
     "US"
@@ -2567,7 +2752,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:347de250-7760-4abd-a7c2-f89f2b261f3c",
-   "order": 112,
+   "order": 115,
    "regions": [
     "US"
    ]
@@ -2601,7 +2786,7 @@
    ],
    "domain": "",
    "job_id": "simplify:ccee3e39-6a88-4c3c-b913-c7af244fc90c",
-   "order": 114,
+   "order": 117,
    "regions": [
     "US"
    ]
@@ -2635,7 +2820,7 @@
    ],
    "domain": "",
    "job_id": "simplify:5c4ff4e4-2ba8-4244-9b38-08135d57623f",
-   "order": 115,
+   "order": 118,
    "regions": [
     "US"
    ]
@@ -2667,7 +2852,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e10b7b7e-5281-479d-a854-b437e0491318",
-   "order": 122,
+   "order": 125,
    "regions": [
     "US"
    ]
@@ -2700,7 +2885,7 @@
    ],
    "domain": "",
    "job_id": "simplify:3b853022-5629-46f0-9410-31a4e4d1518e",
-   "order": 123,
+   "order": 126,
    "regions": [
     "US"
    ]
@@ -2733,7 +2918,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e0b870a8-3315-455a-b57d-f0c00c8a8e8a",
-   "order": 124,
+   "order": 127,
    "regions": [
     "US"
    ]
@@ -2763,7 +2948,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:29b21ac0-b37f-4d26-b196-d238a0c90ce2",
-   "order": 125,
+   "order": 128,
    "regions": [
     "US"
    ]
@@ -2796,7 +2981,7 @@
    ],
    "domain": "",
    "job_id": "simplify:95a334fe-a4fa-4bb9-8388-e02bf718a1d7",
-   "order": 126,
+   "order": 129,
    "regions": [
     "US"
    ]
@@ -2829,7 +3014,7 @@
    ],
    "domain": "",
    "job_id": "simplify:60e1861c-5482-429c-9640-4477f978fa1d",
-   "order": 127,
+   "order": 130,
    "regions": [
     "US"
    ]
@@ -2863,7 +3048,7 @@
    ],
    "domain": "",
    "job_id": "simplify:542449da-e7d7-4289-a17e-c344f121c66a",
-   "order": 130,
+   "order": 133,
    "regions": [
     "US"
    ]
@@ -2897,7 +3082,7 @@
    ],
    "domain": "",
    "job_id": "simplify:4f0a732c-bdd5-450f-85fd-cf6472a424f1",
-   "order": 129,
+   "order": 132,
    "regions": [
     "US"
    ]
@@ -2927,7 +3112,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:16db2d2f-ebe2-4ccb-8526-7d28df513068",
-   "order": 132,
+   "order": 135,
    "regions": [
     "US"
    ]
@@ -2958,7 +3143,7 @@
    ],
    "domain": "qualcomm.com",
    "job_id": "simplify:7b28eca7-bb38-4da1-90a6-5d35e1971877",
-   "order": 133,
+   "order": 136,
    "regions": [
     "UK"
    ]
@@ -2988,7 +3173,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:345f4ca0-e9df-4ce7-8726-b732420f841d",
-   "order": 134,
+   "order": 137,
    "regions": [
     "US"
    ]
@@ -3018,7 +3203,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:64a27bb1-56d9-4534-a69b-3c743cf72633",
-   "order": 135,
+   "order": 138,
    "regions": [
     "US"
    ]
@@ -3046,7 +3231,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:192ba968-3d72-423f-9d1f-cbb260924aec",
-   "order": 136,
+   "order": 139,
    "regions": [
     "UK"
    ]
@@ -3078,7 +3263,7 @@
    ],
    "domain": "",
    "job_id": "simplify:4639a999-7834-40d5-a4ab-f1da249fc026",
-   "order": 139,
+   "order": 142,
    "regions": [
     "US"
    ]
@@ -3110,7 +3295,7 @@
    ],
    "domain": "",
    "job_id": "simplify:3e95bd83-3d96-4d6d-b233-f8ff7fe4738b",
-   "order": 140,
+   "order": 143,
    "regions": [
     "US"
    ]
@@ -3144,7 +3329,7 @@
    ],
    "domain": "",
    "job_id": "simplify:253c8870-0795-4331-816e-75f117e86bc3",
-   "order": 142,
+   "order": 145,
    "regions": [
     "US"
    ]
@@ -3178,7 +3363,7 @@
    ],
    "domain": "",
    "job_id": "simplify:124ea243-efc7-445a-b7b6-93988eab5ec8",
-   "order": 143,
+   "order": 146,
    "regions": [
     "US"
    ]
@@ -3212,7 +3397,7 @@
    ],
    "domain": "",
    "job_id": "simplify:93a4d3cf-da91-437c-adcd-cb807fd35b67",
-   "order": 144,
+   "order": 147,
    "regions": [
     "US"
    ]
@@ -3244,7 +3429,7 @@
    ],
    "domain": "",
    "job_id": "simplify:11ea2e35-1022-4acb-968a-8d8381dcc2f5",
-   "order": 145,
+   "order": 148,
    "regions": [
     "UK"
    ]
@@ -3276,7 +3461,7 @@
    ],
    "domain": "",
    "job_id": "simplify:a26ba5e1-fcdf-4117-bd78-a30336274471",
-   "order": 146,
+   "order": 149,
    "regions": [
     "US"
    ]
@@ -3312,7 +3497,7 @@
    ],
    "domain": "",
    "job_id": "simplify:fe78548c-a1e1-4fcb-a85c-b5c7a51f9274",
-   "order": 147,
+   "order": 150,
    "regions": [
     "US"
    ]
@@ -3345,7 +3530,7 @@
    ],
    "domain": "",
    "job_id": "simplify:30a91fba-b828-4176-a249-7439c077b383",
-   "order": 148,
+   "order": 151,
    "regions": [
     "Canada"
    ]
@@ -3375,7 +3560,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:e0dd6ddb-be26-46c8-90bf-1131ea814357",
-   "order": 149,
+   "order": 152,
    "regions": [
     "Canada"
    ]
@@ -3407,7 +3592,7 @@
    ],
    "domain": "",
    "job_id": "simplify:ae87e9d7-6095-4858-ad45-3e454d66d799",
-   "order": 150,
+   "order": 153,
    "regions": [
     "US"
    ]
@@ -3439,7 +3624,7 @@
    ],
    "domain": "",
    "job_id": "simplify:b80c73b2-8965-4d66-bb3b-ade96bd3a1f3",
-   "order": 151,
+   "order": 154,
    "regions": [
     "US"
    ]
@@ -3471,7 +3656,7 @@
    ],
    "domain": "",
    "job_id": "simplify:c747d4ed-3d3e-4384-891a-5c604173888e",
-   "order": 153,
+   "order": 156,
    "regions": [
     "UK"
    ]
@@ -3503,7 +3688,7 @@
    ],
    "domain": "",
    "job_id": "simplify:84c41723-4e0a-4c06-b67d-04a7c0b9392f",
-   "order": 154,
+   "order": 157,
    "regions": [
     "UK"
    ]
@@ -3536,7 +3721,7 @@
    ],
    "domain": "",
    "job_id": "simplify:4edf0f90-682a-46d8-b1c3-0b640372e7dd",
-   "order": 152,
+   "order": 155,
    "regions": [
     "US"
    ]
@@ -3566,7 +3751,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:a25956ba-3ed6-4f4c-86b1-999dbee31f1e",
-   "order": 155,
+   "order": 158,
    "regions": [
     "US"
    ]
@@ -3596,7 +3781,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:ecdc0b9f-9d54-4907-b060-93493d0650bd",
-   "order": 156,
+   "order": 159,
    "regions": [
     "US"
    ]
@@ -3626,7 +3811,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:b4dd516e-0f31-4c31-a6e3-d5560a9ea552",
-   "order": 157,
+   "order": 160,
    "regions": [
     "US"
    ]
@@ -3654,7 +3839,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:eb47b4bd-478d-4927-b07e-73fddb9c1edd",
-   "order": 159,
+   "order": 162,
    "regions": [
     "US"
    ]
@@ -3682,7 +3867,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:1d7c2362-8833-4c90-9f1d-acd69b406cf7",
-   "order": 160,
+   "order": 163,
    "regions": [
     "US"
    ]
@@ -3716,7 +3901,7 @@
    ],
    "domain": "",
    "job_id": "simplify:8ce53ad1-615a-4bd5-83f3-e14b8358c09c",
-   "order": 161,
+   "order": 164,
    "regions": [
     "US"
    ]
@@ -3748,7 +3933,7 @@
    ],
    "domain": "",
    "job_id": "simplify:46be2a82-673e-48b7-8b08-1d960420d797",
-   "order": 163,
+   "order": 166,
    "regions": [
     "US"
    ]
@@ -3780,7 +3965,7 @@
    ],
    "domain": "",
    "job_id": "simplify:609409a7-5528-4f31-8e68-37da1dc2bd2e",
-   "order": 164,
+   "order": 167,
    "regions": [
     "US"
    ]
@@ -3812,7 +3997,7 @@
    ],
    "domain": "",
    "job_id": "simplify:8e3d3b72-2402-4196-badd-1a8e2e39f38a",
-   "order": 167,
+   "order": 170,
    "regions": [
     "US"
    ]
@@ -3842,7 +4027,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:1f1efbc4-df6d-40b0-b90d-8831e116d0ca",
-   "order": 169,
+   "order": 172,
    "regions": [
     "UK"
    ]
@@ -3870,7 +4055,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:e8bbf313-db80-4a1b-b1fd-6c7cb8eb3583",
-   "order": 170,
+   "order": 173,
    "regions": [
     "US"
    ]
@@ -3902,7 +4087,7 @@
    ],
    "domain": "",
    "job_id": "simplify:b0ce7f24-559f-4b1c-bed2-b832cc9c2944",
-   "order": 171,
+   "order": 174,
    "regions": [
     "US"
    ]
@@ -3936,7 +4121,7 @@
    ],
    "domain": "",
    "job_id": "simplify:0f52b6f8-706e-404f-8ce4-13343631217f",
-   "order": 173,
+   "order": 176,
    "regions": [
     "Asia",
     "US"
@@ -3970,7 +4155,7 @@
    ],
    "domain": "",
    "job_id": "simplify:724d8d28-ef8b-46f7-ba87-c388f6f3c296",
-   "order": 172,
+   "order": 175,
    "regions": [
     "Canada"
    ]
@@ -4000,7 +4185,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:1e9488b1-0c09-42c4-9c5d-c39460d806bc",
-   "order": 174,
+   "order": 177,
    "regions": [
     "Canada"
    ]
@@ -4030,7 +4215,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:ba01acfc-f330-48b0-a332-bdd38db24456",
-   "order": 175,
+   "order": 178,
    "regions": [
     "US"
    ]
@@ -4060,7 +4245,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:eb52e15d-a3e3-4233-8b3c-d5b48aac5b3b",
-   "order": 176,
+   "order": 179,
    "regions": [
     "US"
    ]
@@ -4091,7 +4276,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:d16f4e61-d921-404b-a8b6-2ab3cdad885e",
-   "order": 177,
+   "order": 180,
    "regions": [
     "US"
    ]
@@ -4124,7 +4309,7 @@
    ],
    "domain": "",
    "job_id": "simplify:9471de0a-cf90-4c82-aa36-9f7cad855d2a",
-   "order": 179,
+   "order": 182,
    "regions": [
     "US"
    ]
@@ -4155,7 +4340,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:9a47f7a1-f214-444d-99aa-90af3e2efe5c",
-   "order": 184,
+   "order": 187,
    "regions": [
     "US"
    ]
@@ -4187,7 +4372,7 @@
    ],
    "domain": "",
    "job_id": "simplify:0a6bcf68-1dac-49d0-a6da-1adca0fd22c3",
-   "order": 185,
+   "order": 188,
    "regions": [
     "US"
    ]
@@ -4219,7 +4404,7 @@
    ],
    "domain": "",
    "job_id": "simplify:94d67853-2e95-463b-b69e-6982d75a3c27",
-   "order": 187,
+   "order": 190,
    "regions": [
     "US"
    ]
@@ -4252,7 +4437,7 @@
    ],
    "domain": "",
    "job_id": "simplify:bb489cd8-aad8-428d-a726-8fc2bbbc48a7",
-   "order": 186,
+   "order": 189,
    "regions": [
     "US"
    ]
@@ -4282,7 +4467,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:b0a65ac1-33c7-4ae4-a6e5-f8891c8b8bb2",
-   "order": 188,
+   "order": 191,
    "regions": [
     "US"
    ]
@@ -4315,7 +4500,7 @@
    ],
    "domain": "",
    "job_id": "simplify:dd1c4a71-23ca-46d2-b51f-7336af3b291d",
-   "order": 189,
+   "order": 192,
    "regions": [
     "US"
    ]
@@ -4345,7 +4530,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:35b35e67-616d-4fb4-a15c-c0477b9c5670",
-   "order": 190,
+   "order": 193,
    "regions": [
     "Canada"
    ]
@@ -4375,7 +4560,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:e9dbab50-28ba-4352-8794-b48f5a64b318",
-   "order": 194,
+   "order": 197,
    "regions": [
     "US"
    ]
@@ -4409,7 +4594,7 @@
    ],
    "domain": "",
    "job_id": "simplify:14cf296e-5ae4-4ed9-af34-b633a9f68b7d",
-   "order": 199,
+   "order": 202,
    "regions": [
     "US"
    ]
@@ -4439,7 +4624,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:e2509a51-06e9-4aff-ba48-6910d9982a6f",
-   "order": 198,
+   "order": 201,
    "regions": [
     "UK",
     "US",
@@ -4473,7 +4658,7 @@
    ],
    "domain": "",
    "job_id": "simplify:b2252d03-ef88-4b77-a90b-a1f565ba425b",
-   "order": 197,
+   "order": 200,
    "regions": [
     "US"
    ]
@@ -4506,7 +4691,7 @@
    ],
    "domain": "",
    "job_id": "simplify:4aa872b9-56b3-4c62-a0e4-7c83db952f85",
-   "order": 196,
+   "order": 199,
    "regions": [
     "US"
    ]
@@ -4538,7 +4723,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e8c9bd17-6d98-4238-b9ae-d4a0a0df71ca",
-   "order": 195,
+   "order": 198,
    "regions": [
     "US"
    ]
@@ -4571,7 +4756,7 @@
    ],
    "domain": "",
    "job_id": "simplify:168ba909-6064-4747-bdff-92fe004850cd",
-   "order": 201,
+   "order": 204,
    "regions": [
     "US"
    ]
@@ -4605,7 +4790,7 @@
    ],
    "domain": "",
    "job_id": "simplify:4457a3bc-0ce3-4869-9d13-4e66ef313c3b",
-   "order": 203,
+   "order": 206,
    "regions": [
     "US"
    ]
@@ -4639,7 +4824,7 @@
    ],
    "domain": "",
    "job_id": "simplify:3cbca3ae-aa1c-41b7-81c8-5ecc4d2c1a55",
-   "order": 202,
+   "order": 205,
    "regions": [
     "US"
    ]
@@ -4669,7 +4854,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:2f47adc5-27b6-4476-85f7-6dff444004b3",
-   "order": 204,
+   "order": 207,
    "regions": [
     "US"
    ]
@@ -4697,7 +4882,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:589a7388-e840-4761-93bd-fd0c1df06b38",
-   "order": 205,
+   "order": 208,
    "regions": [
     "US"
    ]
@@ -4725,7 +4910,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:8ce107ef-76f8-4eb0-8088-c8fbdc876812",
-   "order": 206,
+   "order": 209,
    "regions": [
     "US"
    ]
@@ -4755,7 +4940,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:411d0068-e3dc-4f32-ba5d-69e7b4649fb8",
-   "order": 207,
+   "order": 210,
    "regions": [
     "US"
    ]
@@ -4787,7 +4972,7 @@
    ],
    "domain": "",
    "job_id": "simplify:7773a702-7d45-44c7-b86b-0b8ad53a257b",
-   "order": 208,
+   "order": 211,
    "regions": [
     "US"
    ]
@@ -4819,7 +5004,7 @@
    ],
    "domain": "qualcomm.com",
    "job_id": "simplify:9f33eb65-3c19-47fa-b0ca-d0101c113023",
-   "order": 209,
+   "order": 212,
    "regions": [
     "UK"
    ]
@@ -4851,7 +5036,7 @@
    ],
    "domain": "",
    "job_id": "simplify:5d8b5a71-c3cc-4f5f-b6ca-c6784175532c",
-   "order": 210,
+   "order": 213,
    "regions": [
     "US"
    ]
@@ -4883,7 +5068,7 @@
    ],
    "domain": "",
    "job_id": "simplify:76493083-8144-4671-8730-436be1cbd186",
-   "order": 211,
+   "order": 214,
    "regions": [
     "US"
    ]
@@ -4915,7 +5100,7 @@
    ],
    "domain": "",
    "job_id": "simplify:4e6ee5ca-ef2d-48d9-80ec-f86bf547beb9",
-   "order": 214,
+   "order": 217,
    "regions": [
     "US"
    ]
@@ -4949,7 +5134,7 @@
    ],
    "domain": "",
    "job_id": "simplify:5bae4845-5184-45f3-9b22-7b63401aa678",
-   "order": 213,
+   "order": 216,
    "regions": [
     "US"
    ]
@@ -4981,7 +5166,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e58882c1-2408-45c6-b2e5-ba345dc013e3",
-   "order": 212,
+   "order": 215,
    "regions": [
     "US"
    ]
@@ -5014,7 +5199,7 @@
    ],
    "domain": "amazon.com",
    "job_id": "simplify:47e607e8-bfa3-490f-9847-4eec64d1daf3",
-   "order": 215,
+   "order": 218,
    "regions": [
     "US"
    ]
@@ -5042,7 +5227,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:d064d6a0-7525-406b-8cfc-490eca3f6d09",
-   "order": 217,
+   "order": 220,
    "regions": [
     "US"
    ]
@@ -5070,7 +5255,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:1c21b84c-49d3-4c76-93cb-4433ffa3743c",
-   "order": 216,
+   "order": 219,
    "regions": [
     "US"
    ]
@@ -5100,7 +5285,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:6b73a3bf-eeb9-4318-84af-2f7f53519b89",
-   "order": 219,
+   "order": 222,
    "regions": [
     "US"
    ]
@@ -5130,7 +5315,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:c68b88e0-4d45-43f7-b99f-cf02ddad18c3",
-   "order": 218,
+   "order": 221,
    "regions": [
     "US"
    ]
@@ -5162,7 +5347,7 @@
    ],
    "domain": "",
    "job_id": "simplify:0b13fda3-98fa-465a-b8b5-d8c8960a15e1",
-   "order": 220,
+   "order": 223,
    "regions": [
     "US"
    ]
@@ -5192,7 +5377,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:98dc807a-1c66-4aa7-be8a-e92415806904",
-   "order": 224,
+   "order": 227,
    "regions": [
     "US"
    ]
@@ -5226,7 +5411,7 @@
    ],
    "domain": "",
    "job_id": "simplify:07314994-8ce1-406a-91bb-b8b31de49a91",
-   "order": 227,
+   "order": 230,
    "regions": [
     "US"
    ]
@@ -5257,7 +5442,7 @@
    ],
    "domain": "adobe.com",
    "job_id": "simplify:e97730e6-349e-4100-bc8c-7818046c2740",
-   "order": 226,
+   "order": 229,
    "regions": [
     "UK"
    ]
@@ -5289,7 +5474,7 @@
    ],
    "domain": "",
    "job_id": "simplify:b93c8f86-a564-4e72-9fa9-39d5a5329901",
-   "order": 228,
+   "order": 231,
    "regions": [
     "US",
     "Remote"
@@ -5322,7 +5507,7 @@
    ],
    "domain": "",
    "job_id": "simplify:c9cd8a2c-b2a1-4fdc-8da8-ac6280af7873",
-   "order": 229,
+   "order": 232,
    "regions": [
     "US"
    ]
@@ -5350,7 +5535,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:d50c38a9-8cf4-4df0-a9d8-088884b64700",
-   "order": 230,
+   "order": 233,
    "regions": [
     "UK"
    ]
@@ -5378,7 +5563,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:cfdccbd3-a69e-4b33-a025-344e263dac2d",
-   "order": 231,
+   "order": 234,
    "regions": [
     "US"
    ]
@@ -5412,7 +5597,7 @@
    ],
    "domain": "",
    "job_id": "simplify:1f809500-3cd1-4f69-80e4-e30bb1821d8d",
-   "order": 233,
+   "order": 236,
    "regions": [
     "US"
    ]
@@ -5446,7 +5631,7 @@
    ],
    "domain": "",
    "job_id": "simplify:234a1357-b370-4f07-aa8b-2eebcdcd4464",
-   "order": 232,
+   "order": 235,
    "regions": [
     "US"
    ]
@@ -5479,7 +5664,7 @@
    ],
    "domain": "",
    "job_id": "simplify:00e50906-bfe2-482d-b3ef-ed2e9d51a666",
-   "order": 234,
+   "order": 237,
    "regions": [
     "US"
    ]
@@ -5511,7 +5696,7 @@
    ],
    "domain": "",
    "job_id": "simplify:d402dfd1-e483-4849-b8ae-27e0229863c7",
-   "order": 235,
+   "order": 238,
    "regions": [
     "US"
    ]
@@ -5543,7 +5728,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:a6234f78-0b50-4ba3-ba44-1c20ad489c40",
-   "order": 236,
+   "order": 239,
    "regions": [
     "UK"
    ]
@@ -5571,7 +5756,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:36e6d23c-4ded-42d3-b2a4-30e860836348",
-   "order": 237,
+   "order": 240,
    "regions": [
     "US"
    ]
@@ -5603,7 +5788,7 @@
    ],
    "domain": "",
    "job_id": "simplify:c48a8bd9-394e-4903-9aca-c9b457df42a3",
-   "order": 238,
+   "order": 241,
    "regions": [
     "US"
    ]
@@ -5636,7 +5821,7 @@
    ],
    "domain": "",
    "job_id": "simplify:7e6b380e-ef69-43cd-a4de-89c7773ae701",
-   "order": 239,
+   "order": 242,
    "regions": [
     "US",
     "Remote"
@@ -5670,7 +5855,7 @@
    ],
    "domain": "",
    "job_id": "simplify:99989330-4792-411f-8085-e5cbcfcd11b4",
-   "order": 240,
+   "order": 243,
    "regions": [
     "Canada"
    ]
@@ -5698,7 +5883,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:b6640bbb-3cf3-4d86-9a7e-903895a5d6cb",
-   "order": 241,
+   "order": 244,
    "regions": [
     "US"
    ]
@@ -5726,7 +5911,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:68aba6ff-9ce9-41ef-aa64-76db72db0379",
-   "order": 242,
+   "order": 245,
    "regions": [
     "US"
    ]
@@ -5754,7 +5939,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:626d4952-bced-472c-a267-7aaf06e5a54f",
-   "order": 243,
+   "order": 246,
    "regions": [
     "US"
    ]
@@ -5786,7 +5971,7 @@
    ],
    "domain": "apple.com",
    "job_id": "simplify:815dbdf8-22aa-4f2c-ba26-5251075c93a6",
-   "order": 244,
+   "order": 247,
    "regions": [
     "UK"
    ]
@@ -5818,7 +6003,7 @@
    ],
    "domain": "apple.com",
    "job_id": "simplify:f727e49c-2a54-4e9e-a7f9-f214482ed208",
-   "order": 245,
+   "order": 248,
    "regions": [
     "UK"
    ]
@@ -5850,7 +6035,7 @@
    ],
    "domain": "",
    "job_id": "simplify:a33d39bf-29f5-4149-b0f8-c185401a2e9c",
-   "order": 246,
+   "order": 249,
    "regions": [
     "US"
    ]
@@ -5878,7 +6063,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:b3e89ddd-515c-4ce7-84f8-ff431f3da807",
-   "order": 249,
+   "order": 252,
    "regions": [
     "US"
    ]
@@ -5911,7 +6096,7 @@
    ],
    "domain": "",
    "job_id": "simplify:f8f1d3de-c885-4d0f-b2bb-5d806c23fd4d",
-   "order": 250,
+   "order": 253,
    "regions": [
     "US"
    ]
@@ -5941,7 +6126,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:cdd157c9-0e3a-4484-8da7-4b22e771dd2b",
-   "order": 251,
+   "order": 254,
    "regions": [
     "US"
    ]
@@ -5969,7 +6154,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:90b5d92f-64d7-4ce9-a653-023885a5846a",
-   "order": 252,
+   "order": 255,
    "regions": [
     "US"
    ]
@@ -6001,7 +6186,7 @@
    ],
    "domain": "",
    "job_id": "simplify:06bbcede-6149-486b-a3c4-eba5b0a707af",
-   "order": 253,
+   "order": 256,
    "regions": [
     "US"
    ]
@@ -6035,7 +6220,7 @@
    ],
    "domain": "",
    "job_id": "simplify:9ab28903-ae46-4bfe-9491-da387c3a1628",
-   "order": 255,
+   "order": 258,
    "regions": [
     "US"
    ]
@@ -6069,7 +6254,7 @@
    ],
    "domain": "",
    "job_id": "simplify:f5a065b7-d9d0-4883-bfa5-ef1dbbae531e",
-   "order": 256,
+   "order": 259,
    "regions": [
     "UK",
     "Europe"
@@ -6100,7 +6285,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:037bf10a-d9b6-4735-a4b0-9100908f3657",
-   "order": 257,
+   "order": 260,
    "regions": [
     "US"
    ]
@@ -6136,7 +6321,7 @@
    ],
    "domain": "",
    "job_id": "simplify:85e39c78-3214-458c-8c40-cb7cf34d83a1",
-   "order": 262,
+   "order": 265,
    "regions": [
     "US"
    ]
@@ -6167,7 +6352,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:db183b6e-7d41-477f-9b23-f7e8518745e7",
-   "order": 261,
+   "order": 264,
    "regions": [
     "Canada",
     "US"
@@ -6201,7 +6386,7 @@
    ],
    "domain": "",
    "job_id": "simplify:32d9ef54-e889-4b9f-acc8-c5536b9f485d",
-   "order": 260,
+   "order": 263,
    "regions": [
     "US"
    ]
@@ -6233,7 +6418,7 @@
    ],
    "domain": "",
    "job_id": "simplify:956ebdb0-0f9f-4dbf-9e87-cc04a1c35594",
-   "order": 259,
+   "order": 262,
    "regions": [
     "US"
    ]
@@ -6265,7 +6450,7 @@
    ],
    "domain": "",
    "job_id": "simplify:0f508dac-2b10-4bf1-a133-f9e01c873a14",
-   "order": 258,
+   "order": 261,
    "regions": [
     "US"
    ]
@@ -6295,7 +6480,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:269361e6-7489-4a2a-96a6-4cf863538625",
-   "order": 263,
+   "order": 266,
    "regions": [
     "US"
    ]
@@ -6325,35 +6510,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:9c92be34-fc24-4149-8e94-eea572329c07",
-   "order": 264,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Meta",
-   "tier": "bigtech",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "blindspot",
-   "title": "Research Scientist Intern - Synthetic Data for Computer Use Agents",
-   "location": "Menlo Park, CA",
-   "url": "https://www.metacareers.com/jobs/1667187061776108",
-   "posted_at": "2026-11-06T23:28:08+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-research-title"
-   ],
-   "phd": false,
-   "degrees": [],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "meta.com",
-   "job_id": "simplify:87e1f5e6-e654-4a3e-9613-a3d4a907216b",
-   "order": 265,
+   "order": 267,
    "regions": [
     "US"
    ]
@@ -6381,7 +6538,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:96dafcaa-2476-4a84-96ac-a87e54927f0c",
-   "order": 266,
+   "order": 268,
    "regions": [
     "US"
    ]
@@ -6409,7 +6566,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:d4373beb-9b94-4d3e-8145-7efff9fd8b79",
-   "order": 267,
+   "order": 269,
    "regions": [
     "US"
    ]
@@ -6437,7 +6594,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:91f8c203-61ee-41ea-9dfd-cb9d9f2a8e9b",
-   "order": 268,
+   "order": 270,
    "regions": [
     "US"
    ]
@@ -6471,7 +6628,7 @@
    ],
    "domain": "",
    "job_id": "simplify:00ad2123-8026-401f-9d01-279e89a58797",
-   "order": 269,
+   "order": 271,
    "regions": [
     "US"
    ]
@@ -6504,7 +6661,7 @@
    ],
    "domain": "",
    "job_id": "simplify:57d5678c-2a24-4f4e-9fe3-bb69aece1303",
-   "order": 270,
+   "order": 272,
    "regions": [
     "US"
    ]
@@ -6537,7 +6694,7 @@
    ],
    "domain": "",
    "job_id": "simplify:9beb64f3-02c7-4a05-8a39-e0e49c6dec6c",
-   "order": 271,
+   "order": 273,
    "regions": [
     "UK"
    ]
@@ -6569,7 +6726,7 @@
    ],
    "domain": "",
    "job_id": "simplify:4b45ecee-9bc6-4dc2-bb9c-22f6ab97785f",
-   "order": 273,
+   "order": 275,
    "regions": [
     "US"
    ]
@@ -6601,7 +6758,7 @@
    ],
    "domain": "",
    "job_id": "simplify:89aab6f6-0767-46c0-8f86-0a7371d9d180",
-   "order": 274,
+   "order": 276,
    "regions": [
     "US"
    ]
@@ -6633,7 +6790,7 @@
    ],
    "domain": "",
    "job_id": "simplify:963ac073-9990-4dd6-8178-4238f0830d72",
-   "order": 275,
+   "order": 277,
    "regions": [
     "US"
    ]
@@ -6665,7 +6822,7 @@
    ],
    "domain": "",
    "job_id": "simplify:64f0c82b-f660-4b18-87f3-9dcbb33d8a48",
-   "order": 279,
+   "order": 281,
    "regions": [
     "US"
    ]
@@ -6698,7 +6855,7 @@
    ],
    "domain": "",
    "job_id": "simplify:9b71ea4e-4f93-4b31-ab20-fe6e359bba99",
-   "order": 280,
+   "order": 282,
    "regions": [
     "US"
    ]
@@ -6732,7 +6889,7 @@
    ],
    "domain": "",
    "job_id": "simplify:7116355b-7504-4a7e-bd3e-a2309d10544a",
-   "order": 284,
+   "order": 286,
    "regions": [
     "US"
    ]
@@ -6765,7 +6922,7 @@
    ],
    "domain": "",
    "job_id": "simplify:77127d50-fe05-4069-a053-a1d3aed35a10",
-   "order": 285,
+   "order": 287,
    "regions": [
     "US"
    ]
@@ -6798,7 +6955,7 @@
    ],
    "domain": "",
    "job_id": "simplify:07ec6ee0-47ff-44b9-a636-55cb72b9b972",
-   "order": 286,
+   "order": 288,
    "regions": [
     "UK"
    ]
@@ -6831,7 +6988,7 @@
    ],
    "domain": "",
    "job_id": "simplify:c856142a-f394-49c5-b12d-1b6b4aaade29",
-   "order": 287,
+   "order": 289,
    "regions": [
     "US"
    ]
@@ -6863,7 +7020,7 @@
    ],
    "domain": "qualcomm.com",
    "job_id": "simplify:544116be-478d-4efc-831f-4d65a7119a3f",
-   "order": 288,
+   "order": 290,
    "regions": [
     "Canada"
    ]
@@ -6895,7 +7052,7 @@
    ],
    "domain": "",
    "job_id": "simplify:7da3c280-040c-4a6b-bbdc-ccf7e3d9f527",
-   "order": 290,
+   "order": 292,
    "regions": [
     "US"
    ]
@@ -6929,7 +7086,7 @@
    ],
    "domain": "",
    "job_id": "simplify:c83bdc1d-5eb0-41f6-a236-0a2822d82b7b",
-   "order": 291,
+   "order": 293,
    "regions": [
     "US"
    ]
@@ -6962,7 +7119,7 @@
    ],
    "domain": "",
    "job_id": "simplify:adf27a1a-83ec-43d1-9803-5725ebe314bc",
-   "order": 292,
+   "order": 294,
    "regions": [
     "US"
    ]
@@ -6994,7 +7151,7 @@
    ],
    "domain": "",
    "job_id": "simplify:60ae9031-138a-419b-bd54-f4237a95f0ea",
-   "order": 293,
+   "order": 295,
    "regions": [
     "US"
    ]
@@ -7027,7 +7184,7 @@
    ],
    "domain": "",
    "job_id": "simplify:3aceb4c9-14ad-4757-a002-02295684f0ec",
-   "order": 294,
+   "order": 296,
    "regions": [
     "US"
    ]
@@ -7057,7 +7214,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:34d5b977-2661-420f-8b7b-cd912b8eecb7",
-   "order": 295,
+   "order": 297,
    "regions": [
     "US"
    ]
@@ -7089,7 +7246,7 @@
    ],
    "domain": "",
    "job_id": "simplify:29d1ca4c-8aae-42e9-8f47-ad9a51a8afe4",
-   "order": 296,
+   "order": 298,
    "regions": [
     "US"
    ]
@@ -7117,7 +7274,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:929a4211-aa7e-4011-9c18-b021c6b75c2c",
-   "order": 299,
+   "order": 301,
    "regions": [
     "US"
    ]
@@ -7145,7 +7302,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:b18ff132-aa14-44b4-be12-11abaa64b110",
-   "order": 297,
+   "order": 299,
    "regions": [
     "US"
    ]
@@ -7175,7 +7332,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:df8b9abb-bf4b-429e-bea4-1f4446146ba3",
-   "order": 298,
+   "order": 300,
    "regions": [
     "US"
    ]
@@ -7205,7 +7362,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:acc1d10c-9e3b-4cd5-a018-7fba5b2fe664",
-   "order": 300,
+   "order": 302,
    "regions": [
     "US"
    ]
@@ -7233,7 +7390,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:2829786f-ab16-4e99-ae3e-e89a46653381",
-   "order": 301,
+   "order": 303,
    "regions": [
     "US"
    ]
@@ -7263,7 +7420,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:22d552c2-2ca2-491c-bcbd-f6c23cb08d84",
-   "order": 302,
+   "order": 304,
    "regions": [
     "UK",
     "Europe"
@@ -7294,7 +7451,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:769407b8-2e91-43e9-ab04-5f4eab5bf5e3",
-   "order": 303,
+   "order": 305,
    "regions": [
     "US"
    ]
@@ -7327,7 +7484,7 @@
    ],
    "domain": "",
    "job_id": "simplify:06935586-35ad-484e-8bb6-8a1deb7a0c41",
-   "order": 308,
+   "order": 310,
    "regions": [
     "US"
    ]
@@ -7360,7 +7517,7 @@
    ],
    "domain": "",
    "job_id": "simplify:de78a3fa-1e25-4041-a3a6-9ecbcdaac649",
-   "order": 307,
+   "order": 309,
    "regions": [
     "US"
    ]
@@ -7392,7 +7549,7 @@
    ],
    "domain": "",
    "job_id": "simplify:ee578e09-1e96-42a3-a37f-d4edd2f67f02",
-   "order": 306,
+   "order": 308,
    "regions": [
     "US"
    ]
@@ -7423,7 +7580,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:0c7e5252-d2b8-45c7-880c-9923fc29984a",
-   "order": 305,
+   "order": 307,
    "regions": [
     "US"
    ]
@@ -7455,7 +7612,7 @@
    ],
    "domain": "",
    "job_id": "simplify:080013e5-3799-4094-8bd3-80591859bd88",
-   "order": 304,
+   "order": 306,
    "regions": [
     "UK"
    ]
@@ -7487,7 +7644,7 @@
    ],
    "domain": "",
    "job_id": "simplify:20d830b6-40cc-421f-b108-1ab9adf3ef61",
-   "order": 310,
+   "order": 312,
    "regions": [
     "US"
    ]
@@ -7518,7 +7675,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:ebba2264-4c43-465b-b345-797fd47295cd",
-   "order": 318,
+   "order": 320,
    "regions": [
     "Canada",
     "US"
@@ -7550,7 +7707,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:6c1ee26b-247c-49d8-b539-c99c9800e8fa",
-   "order": 317,
+   "order": 319,
    "regions": [
     "Canada",
     "US"
@@ -7584,7 +7741,7 @@
    ],
    "domain": "",
    "job_id": "simplify:3d71ef5f-cb4f-44eb-88bf-4d43eeb0b33c",
-   "order": 316,
+   "order": 318,
    "regions": [
     "US"
    ]
@@ -7617,7 +7774,7 @@
    ],
    "domain": "",
    "job_id": "simplify:4586ddae-13a6-494c-9333-1317cc1772bb",
-   "order": 315,
+   "order": 317,
    "regions": [
     "US"
    ]
@@ -7649,7 +7806,7 @@
    ],
    "domain": "",
    "job_id": "simplify:ea9ed74c-2544-4843-9b30-be909c9c0ca8",
-   "order": 314,
+   "order": 316,
    "regions": [
     "US"
    ]
@@ -7682,7 +7839,7 @@
    ],
    "domain": "",
    "job_id": "simplify:24c0beef-0178-4ee1-9cc0-a0ee2aa50f69",
-   "order": 313,
+   "order": 315,
    "regions": [
     "US"
    ]
@@ -7715,7 +7872,7 @@
    ],
    "domain": "",
    "job_id": "simplify:80ef3947-a6a1-4822-9ae0-b81b9e52347a",
-   "order": 312,
+   "order": 314,
    "regions": [
     "US"
    ]
@@ -7745,7 +7902,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:fb9acb15-3d71-47bf-a454-59041cddff33",
-   "order": 319,
+   "order": 321,
    "regions": [
     "US"
    ]
@@ -7777,7 +7934,7 @@
    ],
    "domain": "",
    "job_id": "simplify:40229e74-e447-4509-b2ec-e081aea6b3ab",
-   "order": 320,
+   "order": 322,
    "regions": [
     "US"
    ]
@@ -7805,7 +7962,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:a871d722-9d14-49a3-83dd-5709c50771fb",
-   "order": 321,
+   "order": 323,
    "regions": [
     "US"
    ]
@@ -7833,7 +7990,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:628318f8-ee8f-45d1-9737-0c3b6ca4a924",
-   "order": 322,
+   "order": 324,
    "regions": [
     "US"
    ]
@@ -7863,7 +8020,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:559f2104-6ca2-4331-8157-be28b1324602",
-   "order": 323,
+   "order": 325,
    "regions": [
     "US"
    ]
@@ -7891,7 +8048,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:e2bae655-ca7c-44a9-9d27-68eb9e0e23c6",
-   "order": 324,
+   "order": 326,
    "regions": [
     "US"
    ]
@@ -7921,7 +8078,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:94f5d650-2aac-40c3-bdbc-886bc1214826",
-   "order": 325,
+   "order": 327,
    "regions": [
     "US"
    ]
@@ -7955,7 +8112,7 @@
    ],
    "domain": "",
    "job_id": "simplify:0fafd493-8e5a-4e86-87ae-617311283122",
-   "order": 326,
+   "order": 328,
    "regions": [
     "US"
    ]
@@ -7983,7 +8140,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:6ec1e81b-4fcc-4f96-8e08-01f231df526c",
-   "order": 327,
+   "order": 329,
    "regions": [
     "US"
    ]
@@ -8013,7 +8170,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:846c4e5a-933d-4167-b1ad-a14e3c158e99",
-   "order": 328,
+   "order": 330,
    "regions": [
     "US"
    ]
@@ -8041,7 +8198,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:5cbbef3c-c5a1-47a0-9772-22bb958a3000",
-   "order": 329,
+   "order": 331,
    "regions": [
     "US"
    ]
@@ -8071,7 +8228,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:d0d38c94-eddc-4343-a7da-74408530f7d4",
-   "order": 330,
+   "order": 332,
    "regions": [
     "US"
    ]
@@ -8103,7 +8260,7 @@
    ],
    "domain": "qualcomm.com",
    "job_id": "simplify:fb3a1722-d295-4e12-998b-a2815107d43c",
-   "order": 331,
+   "order": 333,
    "regions": [
     "Canada"
    ]
@@ -8137,7 +8294,7 @@
    ],
    "domain": "",
    "job_id": "simplify:37fdec6d-3460-4884-9a67-c3563730d3cf",
-   "order": 332,
+   "order": 334,
    "regions": [
     "US"
    ]
@@ -8169,7 +8326,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:a76e7223-bb98-4ed6-af28-3ae42d23856a",
-   "order": 338,
+   "order": 340,
    "regions": [
     "Canada",
     "US"
@@ -8203,7 +8360,7 @@
    ],
    "domain": "",
    "job_id": "simplify:3e3542da-92e1-4fce-8d59-ea40698747be",
-   "order": 336,
+   "order": 338,
    "regions": [
     "US"
    ]
@@ -8236,7 +8393,7 @@
    ],
    "domain": "",
    "job_id": "simplify:796ede1c-0de1-4a97-8960-314076f5c8a0",
-   "order": 337,
+   "order": 339,
    "regions": [
     "US"
    ]
@@ -8264,7 +8421,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:e985983d-927d-468b-9444-57275a4b4f73",
-   "order": 340,
+   "order": 342,
    "regions": [
     "US"
    ]
@@ -8294,7 +8451,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:65c35c20-efcf-4c73-8b69-84bf4f90577b",
-   "order": 341,
+   "order": 343,
    "regions": [
     "US"
    ]
@@ -8324,7 +8481,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:51857daa-a08e-4fc3-b2a7-48385a53d13c",
-   "order": 342,
+   "order": 344,
    "regions": [
     "US"
    ]
@@ -8357,7 +8514,7 @@
    ],
    "domain": "amazon.com",
    "job_id": "simplify:c5138e81-eb36-45f4-8460-5c616a7abbf5",
-   "order": 343,
+   "order": 345,
    "regions": [
     "US"
    ]
@@ -8385,7 +8542,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:7c1d9eb5-415e-482b-9ba1-a227941d3a5c",
-   "order": 344,
+   "order": 346,
    "regions": [
     "US"
    ]
@@ -8413,7 +8570,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:c377db53-8ac8-4722-9d47-25b0df53eac6",
-   "order": 345,
+   "order": 347,
    "regions": [
     "US"
    ]
@@ -8445,7 +8602,7 @@
    ],
    "domain": "",
    "job_id": "simplify:8e564d99-4d4e-4743-9697-bde5213041c9",
-   "order": 346,
+   "order": 348,
    "regions": [
     "US"
    ]
@@ -8478,7 +8635,7 @@
    ],
    "domain": "",
    "job_id": "simplify:7d4dc4d3-409d-4ad7-863d-8f749a65ebf4",
-   "order": 348,
+   "order": 350,
    "regions": [
     "US"
    ]
@@ -8510,7 +8667,7 @@
    ],
    "domain": "",
    "job_id": "simplify:6fc8c909-a182-4271-9fc0-a166d5865190",
-   "order": 350,
+   "order": 352,
    "regions": [
     "US"
    ]
@@ -8542,7 +8699,7 @@
    ],
    "domain": "",
    "job_id": "simplify:12ee0c62-04a5-445f-b5a6-aaac8315102c",
-   "order": 351,
+   "order": 353,
    "regions": [
     "Canada"
    ]
@@ -8570,7 +8727,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:3e1eb658-735d-4768-9b73-ba22a1206ce2",
-   "order": 352,
+   "order": 354,
    "regions": [
     "US"
    ]
@@ -8602,7 +8759,7 @@
    ],
    "domain": "",
    "job_id": "simplify:7f61dfdd-f708-4cc6-9b60-e611d259033f",
-   "order": 353,
+   "order": 355,
    "regions": [
     "US"
    ]
@@ -8634,7 +8791,7 @@
    ],
    "domain": "",
    "job_id": "simplify:40dcbe28-8038-44a9-8c60-1b92462057e6",
-   "order": 354,
+   "order": 356,
    "regions": [
     "US"
    ]
@@ -8666,7 +8823,7 @@
    ],
    "domain": "",
    "job_id": "simplify:69d4a755-90e3-4541-8957-4bc7cf08993c",
-   "order": 355,
+   "order": 357,
    "regions": [
     "US"
    ]
@@ -8698,7 +8855,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e3c3ec07-903b-4d30-ab26-7781d86dbcb9",
-   "order": 357,
+   "order": 359,
    "regions": [
     "US"
    ]
@@ -8731,7 +8888,7 @@
    ],
    "domain": "",
    "job_id": "simplify:6741026d-0ab5-4a2b-aa49-6d94c28deb0d",
-   "order": 356,
+   "order": 358,
    "regions": [
     "US"
    ]
@@ -8763,7 +8920,7 @@
    ],
    "domain": "",
    "job_id": "simplify:58a9812d-8e33-46c1-81a1-e772332c7dc4",
-   "order": 358,
+   "order": 360,
    "regions": [
     "US"
    ]
@@ -8796,7 +8953,7 @@
    ],
    "domain": "",
    "job_id": "simplify:2d934851-c13f-4778-882f-4b5cc2b8026b",
-   "order": 359,
+   "order": 361,
    "regions": [
     "US"
    ]
@@ -8828,7 +8985,7 @@
    ],
    "domain": "",
    "job_id": "simplify:0e52218c-4dba-446d-89a2-b1377acfb004",
-   "order": 360,
+   "order": 362,
    "regions": [
     "US"
    ]
@@ -8858,7 +9015,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:1f1a4ec9-6b11-40b4-9bcd-f8fd1b305d61",
-   "order": 361,
+   "order": 363,
    "regions": [
     "US"
    ]
@@ -8890,7 +9047,7 @@
    ],
    "domain": "qualcomm.com",
    "job_id": "simplify:531fea3a-bf3a-4e79-b5bf-954e65b50b3c",
-   "order": 362,
+   "order": 364,
    "regions": [
     "Canada"
    ]
@@ -8918,7 +9075,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:fde2f2ef-34e2-422a-91ca-564db28be500",
-   "order": 365,
+   "order": 367,
    "regions": [
     "UK",
     "Europe"
@@ -8947,7 +9104,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:2fca6415-3647-4392-83e0-0848058f855b",
-   "order": 363,
+   "order": 365,
    "regions": [
     "UK"
    ]
@@ -8975,7 +9132,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:863aa53a-69a4-4402-8157-d1656030c5bf",
-   "order": 364,
+   "order": 366,
    "regions": [
     "US"
    ]
@@ -9003,7 +9160,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:4d207b94-6c57-4827-a7b2-35c24b64e728",
-   "order": 366,
+   "order": 368,
    "regions": [
     "US"
    ]
@@ -9034,7 +9191,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:6ba1d622-dff1-406f-b2d2-00d66540c3f3",
-   "order": 367,
+   "order": 369,
    "regions": [
     "US"
    ]
@@ -9064,7 +9221,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:b2d678a2-878e-4693-b3c8-b8bdd80450aa",
-   "order": 368,
+   "order": 370,
    "regions": [
     "US"
    ]
@@ -9092,7 +9249,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:cc95f424-ceae-43ca-95ba-0cc276090f2a",
-   "order": 369,
+   "order": 371,
    "regions": [
     "US"
    ]
@@ -9124,7 +9281,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e5c6239c-4f2c-4a51-aa89-0b1bcdfde1d1",
-   "order": 374,
+   "order": 376,
    "regions": [
     "US"
    ]
@@ -9156,7 +9313,7 @@
    ],
    "domain": "",
    "job_id": "simplify:54ebc350-017d-43b1-a766-7a50553bca1e",
-   "order": 376,
+   "order": 378,
    "regions": [
     "US"
    ]
@@ -9189,7 +9346,7 @@
    ],
    "domain": "",
    "job_id": "simplify:a3eba704-ea56-4226-a4d4-f13d668868f0",
-   "order": 377,
+   "order": 379,
    "regions": [
     "US"
    ]
@@ -9217,7 +9374,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:3ca07823-9706-45cc-8542-c0aa2140bda4",
-   "order": 378,
+   "order": 380,
    "regions": [
     "US"
    ]
@@ -9250,7 +9407,7 @@
    ],
    "domain": "bostondynamics.com",
    "job_id": "simplify:7543c6c1-0c66-4d80-8700-6c8fdda69ab7",
-   "order": 379,
+   "order": 381,
    "regions": [
     "US"
    ]
@@ -9278,7 +9435,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:ffe2bdfe-7e77-4c0c-96a6-4bd1cf32cda5",
-   "order": 382,
+   "order": 384,
    "regions": [
     "UK"
    ]
@@ -9306,7 +9463,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:e50fa178-851f-4e56-89df-f9ac78ff23a4",
-   "order": 384,
+   "order": 386,
    "regions": [
     "US"
    ]
@@ -9334,7 +9491,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:5fe56478-a22c-43a2-aed6-425c37548138",
-   "order": 383,
+   "order": 385,
    "regions": [
     "US"
    ]
@@ -9362,7 +9519,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:fb1efed5-e5b8-4edc-9882-521268ea88b5",
-   "order": 385,
+   "order": 387,
    "regions": [
     "US"
    ]
@@ -9390,7 +9547,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:52bb0456-c8fe-4699-804e-064d6345b807",
-   "order": 387,
+   "order": 389,
    "regions": [
     "US"
    ]
@@ -9418,7 +9575,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:f06da939-6e73-41c9-9766-fed55a5b7627",
-   "order": 386,
+   "order": 388,
    "regions": [
     "US"
    ]
@@ -9446,7 +9603,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:f6b2ba47-0f93-4363-9f77-04ac9d5960b0",
-   "order": 388,
+   "order": 390,
    "regions": [
     "US"
    ]
@@ -9479,7 +9636,7 @@
    ],
    "domain": "",
    "job_id": "simplify:28d0195c-1d74-4ea8-af4b-8d6f20cb117c",
-   "order": 389,
+   "order": 391,
    "regions": [
     "US"
    ]
@@ -9511,7 +9668,7 @@
    ],
    "domain": "",
    "job_id": "simplify:aa777b1a-9c23-48b4-8c56-23f0944caa64",
-   "order": 390,
+   "order": 392,
    "regions": [
     "US"
    ]
@@ -9543,7 +9700,7 @@
    ],
    "domain": "",
    "job_id": "simplify:7e1845c8-0856-45a5-92cb-e20daea7e6ca",
-   "order": 391,
+   "order": 393,
    "regions": [
     "US"
    ]
@@ -9571,7 +9728,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:ae277909-103c-4d44-9947-224d2c430997",
-   "order": 392,
+   "order": 394,
    "regions": [
     "US"
    ]
@@ -9605,7 +9762,7 @@
    ],
    "domain": "",
    "job_id": "simplify:a0647259-2f84-43f9-ab8c-0647746c4fe3",
-   "order": 393,
+   "order": 395,
    "regions": [
     "US"
    ]
@@ -9638,7 +9795,7 @@
    ],
    "domain": "",
    "job_id": "simplify:d6943265-b3db-43a3-84ab-48acea19c07d",
-   "order": 394,
+   "order": 396,
    "regions": [
     "US"
    ]
@@ -9670,7 +9827,7 @@
    ],
    "domain": "",
    "job_id": "simplify:06117524-06d7-43ef-9ecc-89fd1e7e9baf",
-   "order": 396,
+   "order": 398,
    "regions": [
     "US"
    ]
@@ -9702,7 +9859,7 @@
    ],
    "domain": "",
    "job_id": "simplify:3b05f3a4-1622-4f61-b297-a8f25863dce7",
-   "order": 395,
+   "order": 397,
    "regions": [
     "US"
    ]
@@ -9730,7 +9887,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:8c576146-a50e-4813-b614-0c79d712f8fe",
-   "order": 397,
+   "order": 399,
    "regions": [
     "US"
    ]
@@ -9758,7 +9915,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:609c95ed-2d34-4a6b-906b-7d3b006d4c2b",
-   "order": 398,
+   "order": 400,
    "regions": [
     "UK"
    ]
@@ -9786,7 +9943,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:92e8fd7c-adad-452b-b860-8c155f7b905d",
-   "order": 400,
+   "order": 402,
    "regions": [
     "US"
    ]
@@ -9814,7 +9971,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:69f26bd4-eb39-4c53-9e7b-4d9600cd9f82",
-   "order": 399,
+   "order": 401,
    "regions": [
     "US"
    ]
@@ -9846,7 +10003,7 @@
    ],
    "domain": "amazon.com",
    "job_id": "simplify:fb97ec2d-5b56-499f-b781-fb46ccff68a6",
-   "order": 401,
+   "order": 403,
    "regions": [
     "UK"
    ]
@@ -9879,7 +10036,7 @@
    ],
    "domain": "",
    "job_id": "simplify:3dd830c0-913c-4f37-b36a-2299cf7df06b",
-   "order": 402,
+   "order": 404,
    "regions": [
     "US"
    ]
@@ -9913,7 +10070,7 @@
    ],
    "domain": "",
    "job_id": "simplify:634443fc-4a58-4ac7-8515-ba7138c1a4d6",
-   "order": 406,
+   "order": 408,
    "regions": [
     "US"
    ]
@@ -9946,7 +10103,7 @@
    ],
    "domain": "",
    "job_id": "simplify:47844ec4-47df-4eab-b49c-c2dabea703ec",
-   "order": 405,
+   "order": 407,
    "regions": [
     "US"
    ]
@@ -9980,7 +10137,7 @@
    ],
    "domain": "",
    "job_id": "simplify:f4b511b1-6685-48f6-b83f-a24aa441a213",
-   "order": 407,
+   "order": 409,
    "regions": [
     "US"
    ]
@@ -10014,7 +10171,7 @@
    ],
    "domain": "",
    "job_id": "simplify:b1897deb-37b0-4282-a948-8d6248118a62",
-   "order": 408,
+   "order": 410,
    "regions": [
     "US"
    ]
@@ -10042,7 +10199,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:9ee09be0-74d4-4f17-be8c-6ee90eefdb45",
-   "order": 409,
+   "order": 411,
    "regions": [
     "US"
    ]
@@ -10070,7 +10227,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:d8a2bb53-0733-45f9-96f0-7ef095d82520",
-   "order": 410,
+   "order": 412,
    "regions": [
     "US"
    ]
@@ -10098,7 +10255,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:7d4bf842-2fbf-45b5-b64b-b5a0bd04af70",
-   "order": 411,
+   "order": 413,
    "regions": [
     "US"
    ]
@@ -10131,7 +10288,7 @@
    ],
    "domain": "",
    "job_id": "simplify:167db85e-f882-442a-a140-67ddb1c5b800",
-   "order": 415,
+   "order": 417,
    "regions": [
     "US"
    ]
@@ -10161,7 +10318,7 @@
    ],
    "domain": "amazon.com",
    "job_id": "simplify:861bd1a8-4df0-4259-85d2-0630849ece34",
-   "order": 416,
+   "order": 418,
    "regions": [
     "US"
    ]
@@ -10191,7 +10348,7 @@
    ],
    "domain": "amazon.com",
    "job_id": "simplify:1f204319-dfd9-4b7a-b098-c48f8a6c1435",
-   "order": 418,
+   "order": 420,
    "regions": [
     "US"
    ]
@@ -10221,7 +10378,7 @@
    ],
    "domain": "amazon.com",
    "job_id": "simplify:31aa4212-6234-46f9-beb5-ae44f354acb6",
-   "order": 417,
+   "order": 419,
    "regions": [
     "US"
    ]
@@ -10251,7 +10408,7 @@
    ],
    "domain": "amazon.com",
    "job_id": "simplify:e4a79815-958c-4117-8e82-e122ebd1c81f",
-   "order": 419,
+   "order": 421,
    "regions": [
     "US"
    ]
@@ -10281,7 +10438,7 @@
    ],
    "domain": "amazon.com",
    "job_id": "simplify:8b14ceed-aff9-4840-8149-5dae56d4d11d",
-   "order": 423,
+   "order": 425,
    "regions": [
     "US"
    ]
@@ -10312,7 +10469,7 @@
    ],
    "domain": "amazon.com",
    "job_id": "simplify:f1608d09-987a-492d-8dc1-3007fd0b3f0e",
-   "order": 420,
+   "order": 422,
    "regions": [
     "US"
    ]
@@ -10342,7 +10499,7 @@
    ],
    "domain": "amazon.com",
    "job_id": "simplify:58d142d9-2c57-4ca0-8836-120968205a60",
-   "order": 421,
+   "order": 423,
    "regions": [
     "US"
    ]
@@ -10372,7 +10529,7 @@
    ],
    "domain": "amazon.com",
    "job_id": "simplify:079ae62e-911c-4128-8407-7612d33d9eb5",
-   "order": 422,
+   "order": 424,
    "regions": [
     "Canada"
    ]
@@ -10402,7 +10559,7 @@
    ],
    "domain": "amazon.com",
    "job_id": "simplify:69c078e8-a7a7-4519-9d6f-fd315814d6bb",
-   "order": 424,
+   "order": 426,
    "regions": [
     "UK"
    ]
@@ -10437,7 +10594,7 @@
    ],
    "domain": "amazon.com",
    "job_id": "simplify:180099af-2203-4310-be0d-11ae56d10f78",
-   "order": 425,
+   "order": 427,
    "regions": [
     "US"
    ]
@@ -10465,7 +10622,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:209aa727-6bcb-42b1-9742-62a7ae3e1466",
-   "order": 426,
+   "order": 428,
    "regions": [
     "US"
    ]
@@ -10498,7 +10655,7 @@
    ],
    "domain": "",
    "job_id": "simplify:75e2d8ff-e779-4a74-b766-5ae4aac4ebb0",
-   "order": 428,
+   "order": 430,
    "regions": [
     "US"
    ]
@@ -10532,7 +10689,7 @@
    ],
    "domain": "",
    "job_id": "simplify:2bb1d6b4-5603-48ba-8da8-17884b8142f7",
-   "order": 429,
+   "order": 431,
    "regions": [
     "US"
    ]
@@ -10566,7 +10723,7 @@
    ],
    "domain": "",
    "job_id": "simplify:82185a0f-af48-47f8-a2bc-af676ba67dc3",
-   "order": 427,
+   "order": 429,
    "regions": [
     "US"
    ]
@@ -10598,7 +10755,7 @@
    ],
    "domain": "",
    "job_id": "simplify:a74692a7-dea9-40ba-855f-836ad85b566b",
-   "order": 430,
+   "order": 432,
    "regions": [
     "US"
    ]
@@ -10630,7 +10787,7 @@
    ],
    "domain": "",
    "job_id": "simplify:dcfec9cd-3dbd-45dc-bff5-52ab399de04a",
-   "order": 431,
+   "order": 433,
    "regions": [
     "US"
    ]
@@ -10658,7 +10815,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:30ef7e36-6232-4c97-a0a2-f1e7acec8ee7",
-   "order": 432,
+   "order": 434,
    "regions": [
     "US"
    ]
@@ -10686,7 +10843,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:8b599158-a049-4b75-ae8c-b77507baaa9a",
-   "order": 433,
+   "order": 435,
    "regions": [
     "US"
    ]
@@ -10714,7 +10871,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:e890215c-7b5f-43f6-8251-c07fdd2c0345",
-   "order": 436,
+   "order": 438,
    "regions": [
     "US"
    ]
@@ -10742,7 +10899,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:dca7d97a-dc6c-49b6-b8b0-d3f9d677edd3",
-   "order": 434,
+   "order": 436,
    "regions": [
     "US"
    ]
@@ -10770,7 +10927,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:b98975bd-f371-4245-ab31-468762e056c6",
-   "order": 435,
+   "order": 437,
    "regions": [
     "US"
    ]
@@ -10798,7 +10955,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:98a4f1e7-ff51-4d1a-9395-cf93c25f6f14",
-   "order": 437,
+   "order": 439,
    "regions": [
     "US"
    ]
@@ -10826,7 +10983,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:1d987e0c-f34d-40f3-9d6b-aac26b690333",
-   "order": 438,
+   "order": 440,
    "regions": [
     "US"
    ]
@@ -10856,7 +11013,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:6fd97bab-5b56-4ecc-bdb4-b88b61b70ede",
-   "order": 439,
+   "order": 441,
    "regions": [
     "US"
    ]
@@ -10884,7 +11041,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:770d0c2e-5cd5-4716-b307-3db3d3f8e1ce",
-   "order": 444,
+   "order": 446,
    "regions": [
     "US"
    ]
@@ -10912,7 +11069,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:250b02be-a1c4-4629-937c-bcba947df550",
-   "order": 445,
+   "order": 447,
    "regions": [
     "US"
    ]
@@ -10940,7 +11097,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:b63c4110-277f-4996-b55f-2ae481bcaac2",
-   "order": 446,
+   "order": 448,
    "regions": [
     "US"
    ]
@@ -10968,7 +11125,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:2649142c-09b6-4a9e-84cd-10f97d29c2c1",
-   "order": 447,
+   "order": 449,
    "regions": [
     "UK"
    ]
@@ -10999,7 +11156,7 @@
    ],
    "domain": "apple.com",
    "job_id": "simplify:fc7e57ed-e4b3-4658-b094-842e4a64636a",
-   "order": 448,
+   "order": 450,
    "regions": [
     "UK"
    ]
@@ -11031,7 +11188,7 @@
    ],
    "domain": "",
    "job_id": "simplify:b4a65dff-0eb6-425c-9886-f9ee7a0f70ea",
-   "order": 449,
+   "order": 451,
    "regions": [
     "US"
    ]
@@ -11059,7 +11216,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:3faacf4c-c5be-4b5e-80fc-22e6a10c8888",
-   "order": 450,
+   "order": 452,
    "regions": [
     "UK"
    ]
@@ -11093,7 +11250,7 @@
    ],
    "domain": "",
    "job_id": "simplify:b3c0d835-cfc4-48e9-8841-d656e80fb21c",
-   "order": 451,
+   "order": 453,
    "regions": [
     "US"
    ]
@@ -11121,7 +11278,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:ee44b333-d82d-4c69-8df1-fb3bb9a942ba",
-   "order": 452,
+   "order": 454,
    "regions": [
     "US"
    ]
@@ -11154,7 +11311,7 @@
    ],
    "domain": "",
    "job_id": "simplify:1d865eec-b857-4988-911b-f70dacd13ca6",
-   "order": 457,
+   "order": 459,
    "regions": [
     "UK"
    ]
@@ -11184,7 +11341,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:70557434-b7bd-444b-9ab3-93a161ec0253",
-   "order": 456,
+   "order": 458,
    "regions": [
     "US"
    ]
@@ -11214,7 +11371,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:a9c9cf9c-258b-4ff1-aef0-78b8aad48de7",
-   "order": 455,
+   "order": 457,
    "regions": [
     "Canada",
     "US"
@@ -11249,7 +11406,7 @@
    ],
    "domain": "",
    "job_id": "simplify:64ae06b6-64fe-47e8-bae2-98b8c700c590",
-   "order": 454,
+   "order": 456,
    "regions": [
     "US"
    ]
@@ -11281,7 +11438,7 @@
    ],
    "domain": "",
    "job_id": "simplify:a99e2f5f-e8a1-4b4f-9c09-643e09df2f89",
-   "order": 453,
+   "order": 455,
    "regions": [
     "UK"
    ]
@@ -11309,7 +11466,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:34236390-94e2-432d-b29d-47f812faf22f",
-   "order": 458,
+   "order": 460,
    "regions": [
     "UK"
    ]
@@ -11339,7 +11496,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:623c1200-4c4d-442b-9cbb-d063a413ba1b",
-   "order": 459,
+   "order": 461,
    "regions": [
     "US"
    ]
@@ -11367,7 +11524,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:35a618f9-3e92-414f-9b23-8d8d2130672d",
-   "order": 460,
+   "order": 462,
    "regions": [
     "US"
    ]
@@ -11400,7 +11557,7 @@
    ],
    "domain": "",
    "job_id": "simplify:7cbcd7b6-0d36-4f4e-b474-5a37bdb49090",
-   "order": 461,
+   "order": 463,
    "regions": [
     "US"
    ]
@@ -11432,7 +11589,7 @@
    ],
    "domain": "",
    "job_id": "simplify:3c8c3856-7047-4705-ade0-3ea8d8c50c86",
-   "order": 462,
+   "order": 464,
    "regions": [
     "US"
    ]
@@ -11465,7 +11622,7 @@
    ],
    "domain": "",
    "job_id": "simplify:f9299641-0cec-447d-8ed6-26445441d4ec",
-   "order": 463,
+   "order": 465,
    "regions": [
     "US"
    ]
@@ -11497,7 +11654,7 @@
    ],
    "domain": "",
    "job_id": "simplify:cdf32eb8-9cf1-4a82-9118-d6ce6021c24e",
-   "order": 468,
+   "order": 470,
    "regions": [
     "US"
    ]
@@ -11529,7 +11686,7 @@
    ],
    "domain": "",
    "job_id": "simplify:a2729249-c032-4091-80a0-735f36f2f36f",
-   "order": 465,
+   "order": 467,
    "regions": [
     "US"
    ]
@@ -11561,7 +11718,7 @@
    ],
    "domain": "",
    "job_id": "simplify:c35dec3f-647c-48ee-a530-295e802ae4b9",
-   "order": 466,
+   "order": 468,
    "regions": [
     "US"
    ]
@@ -11593,7 +11750,7 @@
    ],
    "domain": "",
    "job_id": "simplify:3a9db7a0-7d9e-4ab8-bf19-e02a354de08f",
-   "order": 467,
+   "order": 469,
    "regions": [
     "US"
    ]
@@ -11624,7 +11781,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:9a83a82e-0789-4e56-8944-40f3428f8630",
-   "order": 469,
+   "order": 471,
    "regions": [
     "US"
    ]
@@ -11654,7 +11811,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:a6a45fbf-b6a2-4f6b-8387-744c60b29d18",
-   "order": 470,
+   "order": 472,
    "regions": [
     "US"
    ]
@@ -11682,7 +11839,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:a889da3c-0293-4e84-82f0-2a1461d9ef61",
-   "order": 471,
+   "order": 473,
    "regions": [
     "US"
    ]
@@ -11710,7 +11867,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:f6f20555-4a84-437d-b1a6-7fd9a56e0046",
-   "order": 473,
+   "order": 475,
    "regions": [
     "US"
    ]
@@ -11738,7 +11895,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:25f07d22-2f89-46ac-9f25-c3134e08b023",
-   "order": 472,
+   "order": 474,
    "regions": [
     "US"
    ]
@@ -11768,7 +11925,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:abd48bad-7181-4021-98c1-4b911cecfb7c",
-   "order": 474,
+   "order": 476,
    "regions": [
     "US"
    ]
@@ -11800,7 +11957,7 @@
    ],
    "domain": "",
    "job_id": "simplify:25a0bc4d-35ce-4db2-af18-aa18a221d10c",
-   "order": 475,
+   "order": 477,
    "regions": [
     "US"
    ]
@@ -11833,7 +11990,7 @@
    ],
    "domain": "",
    "job_id": "simplify:230b2e34-559a-447a-a712-6fe2661159c2",
-   "order": 477,
+   "order": 479,
    "regions": [
     "US"
    ]
@@ -11865,7 +12022,7 @@
    ],
    "domain": "",
    "job_id": "simplify:9b088f98-7e90-40d5-bb05-abaea98b3759",
-   "order": 476,
+   "order": 478,
    "regions": [
     "US"
    ]
@@ -11898,7 +12055,7 @@
    ],
    "domain": "",
    "job_id": "simplify:ad12d14f-fd8d-4560-a8bb-97f556cdad85",
-   "order": 492,
+   "order": 494,
    "regions": [
     "US"
    ]
@@ -11928,7 +12085,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:5771f38d-2069-4503-b8b4-3e17a6228ede",
-   "order": 494,
+   "order": 496,
    "regions": [
     "US"
    ]
@@ -11958,7 +12115,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:f33e2c12-8c3e-48b4-9cb5-8e6a6b1a22ff",
-   "order": 495,
+   "order": 497,
    "regions": [
     "US"
    ]
@@ -11986,7 +12143,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:d406eb27-7b16-48d4-a6b9-5dc91655644c",
-   "order": 496,
+   "order": 498,
    "regions": [
     "US"
    ]
@@ -12022,7 +12179,7 @@
    ],
    "domain": "amazon.com",
    "job_id": "simplify:1962fda2-9358-4d0b-a814-d0e55e225392",
-   "order": 500,
+   "order": 502,
    "regions": [
     "UK"
    ]
@@ -12052,7 +12209,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:07e0bf88-e6fa-4fba-b37a-bcd7c39532ea",
-   "order": 501,
+   "order": 503,
    "regions": [
     "US"
    ]
@@ -12084,7 +12241,7 @@
    ],
    "domain": "",
    "job_id": "simplify:50b3ec02-ca2b-49f4-9192-5699b1f14158",
-   "order": 502,
+   "order": 504,
    "regions": [
     "US"
    ]
@@ -12116,7 +12273,7 @@
    ],
    "domain": "",
    "job_id": "simplify:ff059d9c-66eb-461f-8f3f-dce895cbbcff",
-   "order": 504,
+   "order": 506,
    "regions": [
     "US"
    ]
@@ -12150,7 +12307,7 @@
    ],
    "domain": "",
    "job_id": "simplify:9d5c24d2-d38e-446d-adc3-1ec433cda69c",
-   "order": 505,
+   "order": 507,
    "regions": [
     "Canada"
    ]
@@ -12182,7 +12339,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e0342af1-eea3-48b6-b948-78d5f3ec62bd",
-   "order": 506,
+   "order": 508,
    "regions": [
     "US"
    ]
@@ -12214,7 +12371,7 @@
    ],
    "domain": "",
    "job_id": "simplify:880d606f-ddcd-46d5-afb3-f856298f18f6",
-   "order": 507,
+   "order": 509,
    "regions": [
     "US"
    ]
@@ -12248,7 +12405,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e32e272c-9c49-42b3-a5f8-28c2581acf78",
-   "order": 508,
+   "order": 510,
    "regions": [
     "Canada"
    ]
@@ -12280,7 +12437,7 @@
    ],
    "domain": "",
    "job_id": "simplify:c7140eb5-2f19-4542-98fb-6bc55aa74e46",
-   "order": 510,
+   "order": 513,
    "regions": [
     "UK"
    ]
@@ -12310,7 +12467,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:2f809092-b7fc-460f-a4e3-0bb90bdac60b",
-   "order": 511,
+   "order": 514,
    "regions": [
     "US"
    ]
@@ -12340,7 +12497,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:9425b93f-c2dd-40f3-8335-c8ee684f4bf8",
-   "order": 512,
+   "order": 515,
    "regions": [
     "US"
    ]
@@ -12374,7 +12531,7 @@
    ],
    "domain": "",
    "job_id": "simplify:b07a5da6-2c9f-4bf1-bf90-18ffff8232ae",
-   "order": 513,
+   "order": 516,
    "regions": [
     "US"
    ]
@@ -12406,7 +12563,7 @@
    ],
    "domain": "",
    "job_id": "simplify:84eb1168-149a-453b-85cf-15bb35be414e",
-   "order": 514,
+   "order": 517,
    "regions": [
     "US"
    ]
@@ -12436,7 +12593,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:a2e8ff34-66d7-49a5-95c4-a4df19b9c46f",
-   "order": 515,
+   "order": 518,
    "regions": [
     "Canada"
    ]
@@ -12466,7 +12623,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:92c6c447-d7fb-4cd9-9aa9-9cfbf26ab161",
-   "order": 516,
+   "order": 519,
    "regions": [
     "US"
    ]
@@ -12499,7 +12656,7 @@
    ],
    "domain": "",
    "job_id": "simplify:1471d571-8c78-4a1d-8de2-247bdee89637",
-   "order": 517,
+   "order": 520,
    "regions": [
     "US"
    ]
@@ -12532,7 +12689,7 @@
    ],
    "domain": "",
    "job_id": "simplify:07d9a5af-4f9d-4e8b-bd5b-609ba7e2a32e",
-   "order": 519,
+   "order": 522,
    "regions": [
     "US"
    ]
@@ -12562,7 +12719,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:a1c55b73-73c9-45c2-955d-be598673876c",
-   "order": 520,
+   "order": 523,
    "regions": [
     "US"
    ]
@@ -12597,7 +12754,7 @@
    ],
    "domain": "",
    "job_id": "simplify:9e2e7d36-c343-4fed-b4da-67a7639a8fc0",
-   "order": 521,
+   "order": 524,
    "regions": [
     "US"
    ]
@@ -12630,7 +12787,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e7524d34-3342-448c-83e8-2de9a3502b9b",
-   "order": 522,
+   "order": 525,
    "regions": [
     "US"
    ]
@@ -12663,7 +12820,7 @@
    ],
    "domain": "",
    "job_id": "simplify:77d6016a-c39e-4d1c-8e5a-1ff56302a8eb",
-   "order": 529,
+   "order": 532,
    "regions": [
     "UK"
    ]
@@ -12696,7 +12853,7 @@
    ],
    "domain": "",
    "job_id": "simplify:f5457527-7b38-4075-a2c5-86d4b5dd0795",
-   "order": 530,
+   "order": 533,
    "regions": [
     "UK"
    ]
@@ -12727,7 +12884,7 @@
    ],
    "domain": "snap.com",
    "job_id": "simplify:f04054a0-44e5-4124-8d75-b21d9ccaed4b",
-   "order": 528,
+   "order": 531,
    "regions": [
     "Other"
    ]
@@ -12760,7 +12917,7 @@
    ],
    "domain": "",
    "job_id": "simplify:f7a343c9-18df-466d-8819-4a97f323bf5c",
-   "order": 525,
+   "order": 528,
    "regions": [
     "US"
    ]
@@ -12794,7 +12951,7 @@
    ],
    "domain": "",
    "job_id": "simplify:43017a06-b9f9-4532-8b07-8be259177470",
-   "order": 527,
+   "order": 530,
    "regions": [
     "US"
    ]
@@ -12828,7 +12985,7 @@
    ],
    "domain": "",
    "job_id": "simplify:68b27a72-5fd2-41d6-8e9d-28b39dcb8ec0",
-   "order": 524,
+   "order": 527,
    "regions": [
     "US"
    ]
@@ -12862,7 +13019,7 @@
    ],
    "domain": "",
    "job_id": "simplify:1d82f46c-320d-4eeb-96d2-61189afaa8f6",
-   "order": 526,
+   "order": 529,
    "regions": [
     "US"
    ]
@@ -12895,7 +13052,7 @@
    ],
    "domain": "",
    "job_id": "simplify:040797ca-19c6-40f3-ac53-c8aec60aa433",
-   "order": 523,
+   "order": 526,
    "regions": [
     "US"
    ]
@@ -12925,7 +13082,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:aa14d682-dee4-485b-afd9-989398c047be",
-   "order": 532,
+   "order": 535,
    "regions": [
     "US"
    ]
@@ -12955,7 +13112,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:88c5a395-c548-42ca-a91a-698827c2c32c",
-   "order": 533,
+   "order": 536,
    "regions": [
     "US"
    ]
@@ -12983,7 +13140,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:d6a59007-c376-4c64-b058-0ba8d130fb04",
-   "order": 534,
+   "order": 537,
    "regions": [
     "US"
    ]
@@ -13011,7 +13168,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:7084a49e-3850-40ca-983c-00543e76c91a",
-   "order": 536,
+   "order": 539,
    "regions": [
     "US"
    ]
@@ -13039,7 +13196,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:16f3944c-2006-402c-b670-5e04679732c3",
-   "order": 535,
+   "order": 538,
    "regions": [
     "US"
    ]
@@ -13067,7 +13224,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:f2895a6a-273a-415c-b0e0-977de7af90e6",
-   "order": 538,
+   "order": 541,
    "regions": [
     "US"
    ]
@@ -13095,7 +13252,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:f891cd20-6938-4a8d-8079-4f5f42c0048e",
-   "order": 537,
+   "order": 540,
    "regions": [
     "US"
    ]
@@ -13123,7 +13280,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:074d9b09-f0c7-418f-b609-8f4b443a2fea",
-   "order": 539,
+   "order": 542,
    "regions": [
     "US"
    ]
@@ -13151,7 +13308,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:4f41f3de-17ab-49df-b857-cb501dbde8e5",
-   "order": 543,
+   "order": 546,
    "regions": [
     "US"
    ]
@@ -13181,7 +13338,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:3bd2d84e-91bd-4fff-98d3-0336ba44f6d0",
-   "order": 544,
+   "order": 547,
    "regions": [
     "US"
    ]
@@ -13212,7 +13369,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:41449f01-bdeb-458c-9422-d62de8a1f245",
-   "order": 547,
+   "order": 550,
    "regions": [
     "US"
    ]
@@ -13245,7 +13402,7 @@
    ],
    "domain": "",
    "job_id": "simplify:0409c750-f9d4-4b63-ae69-f095bd0c95ee",
-   "order": 545,
+   "order": 548,
    "regions": [
     "US"
    ]
@@ -13278,7 +13435,7 @@
    ],
    "domain": "",
    "job_id": "simplify:a5e8aab7-69ef-48be-84cd-47e7f6fc6357",
-   "order": 546,
+   "order": 549,
    "regions": [
     "US"
    ]
@@ -13306,7 +13463,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:64637111-fb7f-4295-8b83-7b7151491131",
-   "order": 548,
+   "order": 551,
    "regions": [
     "US"
    ]
@@ -13336,7 +13493,7 @@
    ],
    "domain": "deepmind.google",
    "job_id": "simplify:3c660071-514f-4ae0-933a-05082c35f633",
-   "order": 550,
+   "order": 553,
    "regions": [
     "US"
    ]
@@ -13369,7 +13526,7 @@
    ],
    "domain": "",
    "job_id": "simplify:ba7ed36a-7da0-4b9e-bed8-8f369041684d",
-   "order": 551,
+   "order": 554,
    "regions": [
     "US"
    ]
@@ -13402,7 +13559,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e99b784e-8115-4c4d-a6d5-084115592c66",
-   "order": 553,
+   "order": 556,
    "regions": [
     "US"
    ]
@@ -13435,7 +13592,7 @@
    ],
    "domain": "",
    "job_id": "simplify:39bae66b-6dad-496c-bd59-19b0d064eac5",
-   "order": 554,
+   "order": 557,
    "regions": [
     "US"
    ]
@@ -13467,7 +13624,7 @@
    ],
    "domain": "",
    "job_id": "simplify:b4f29a88-6c81-4e77-b066-260acc9ce202",
-   "order": 552,
+   "order": 555,
    "regions": [
     "US"
    ]
@@ -13497,7 +13654,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:f9331c57-9f2e-4121-826e-ffb2283c7dac",
-   "order": 555,
+   "order": 558,
    "regions": [
     "US"
    ]
@@ -13527,7 +13684,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:2388f5c0-f4ed-4f97-a130-7d2b82020b8f",
-   "order": 556,
+   "order": 559,
    "regions": [
     "US"
    ]
@@ -13555,7 +13712,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:87c12d78-b4ea-404f-bbdb-ed520fbd0363",
-   "order": 557,
+   "order": 560,
    "regions": [
     "US"
    ]
@@ -13588,7 +13745,7 @@
    ],
    "domain": "",
    "job_id": "simplify:16b61d0f-fc3f-4be6-91dc-7dbdb0ba1a21",
-   "order": 558,
+   "order": 561,
    "regions": [
     "US"
    ]
@@ -13616,7 +13773,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:babf8103-ce88-446d-ae83-d600bf03ebdc",
-   "order": 562,
+   "order": 565,
    "regions": [
     "US"
    ]
@@ -13646,7 +13803,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:c9025af2-3ad6-4507-b412-99016466963d",
-   "order": 563,
+   "order": 566,
    "regions": [
     "US"
    ]
@@ -13676,7 +13833,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:ed1c0343-bea1-414d-b994-5f703129ea75",
-   "order": 564,
+   "order": 567,
    "regions": [
     "US"
    ]
@@ -13707,7 +13864,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:dcc47656-238c-4190-a9a0-2dba499a3a07",
-   "order": 570,
+   "order": 573,
    "regions": [
     "US"
    ]
@@ -13739,7 +13896,7 @@
    ],
    "domain": "",
    "job_id": "simplify:250628e8-9e7f-4ed2-a31f-d09775e435cb",
-   "order": 569,
+   "order": 572,
    "regions": [
     "US"
    ]
@@ -13771,7 +13928,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e41412f4-5392-4dee-bf68-676610efe34c",
-   "order": 565,
+   "order": 568,
    "regions": [
     "US"
    ]
@@ -13804,7 +13961,7 @@
    ],
    "domain": "",
    "job_id": "simplify:dc5c3700-b9be-4f68-91f9-b1dc509c147b",
-   "order": 568,
+   "order": 571,
    "regions": [
     "US"
    ]
@@ -13837,7 +13994,7 @@
    ],
    "domain": "",
    "job_id": "simplify:91251409-4b30-4f80-a849-57426b7a2c9c",
-   "order": 566,
+   "order": 569,
    "regions": [
     "US"
    ]
@@ -13870,7 +14027,7 @@
    ],
    "domain": "",
    "job_id": "simplify:1b619bab-8ca8-46a3-8e31-c92637db8a6a",
-   "order": 567,
+   "order": 570,
    "regions": [
     "US"
    ]
@@ -13903,7 +14060,7 @@
    ],
    "domain": "",
    "job_id": "simplify:dbf01b2f-d897-4bab-ab27-783e4710eb4e",
-   "order": 571,
+   "order": 574,
    "regions": [
     "US"
    ]
@@ -13937,7 +14094,7 @@
    ],
    "domain": "",
    "job_id": "simplify:f9a6c34d-a556-4b50-ab55-359deb3c6275",
-   "order": 572,
+   "order": 575,
    "regions": [
     "US"
    ]
@@ -13969,7 +14126,7 @@
    ],
    "domain": "",
    "job_id": "simplify:2921c9a4-d2a8-42ac-8c12-d9dcfbb5a063",
-   "order": 573,
+   "order": 576,
    "regions": [
     "US"
    ]
@@ -13999,7 +14156,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:b217e2af-9105-4579-b5e6-4e5e7a8bd904",
-   "order": 575,
+   "order": 578,
    "regions": [
     "US"
    ]
@@ -14029,7 +14186,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:73991760-c68e-4b47-874e-ec12e4f7e356",
-   "order": 574,
+   "order": 577,
    "regions": [
     "US"
    ]
@@ -14059,7 +14216,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:8b0296b6-e7e6-41b4-a423-68e926dd861f",
-   "order": 582,
+   "order": 585,
    "regions": [
     "US"
    ]
@@ -14089,7 +14246,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:64732c79-a702-40f1-a8ab-16cc6ee8fda4",
-   "order": 583,
+   "order": 586,
    "regions": [
     "US"
    ]
@@ -14119,7 +14276,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:f5c083c4-8c51-47e5-b0b9-9e74ab87ed5f",
-   "order": 584,
+   "order": 587,
    "regions": [
     "US"
    ]
@@ -14149,7 +14306,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:c86990e8-5906-48ea-8deb-30f4e1e7d069",
-   "order": 585,
+   "order": 588,
    "regions": [
     "US"
    ]
@@ -14179,7 +14336,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:168a65f0-560f-4f1d-bdb8-105eaa141d0f",
-   "order": 586,
+   "order": 589,
    "regions": [
     "US"
    ]
@@ -14209,7 +14366,40 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:64766283-73d2-41e5-a7ca-3183a0b9677c",
-   "order": 587,
+   "order": 590,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Symbotic",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Machine Learning Operations Intern",
+   "location": "Wilmington, MA",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202",
+   "posted_at": "2026-10-08T00:00:00+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2026"
+   ],
+   "domain": "",
+   "job_id": "simplify:9513d076-0116-4b22-94c4-85a429e7e9de",
+   "order": 593,
    "regions": [
     "US"
    ]
@@ -14239,7 +14429,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:453db16f-11ff-4cf7-85fb-5f41453a4483",
-   "order": 589,
+   "order": 592,
    "regions": [
     "US"
    ]
@@ -14271,7 +14461,7 @@
    ],
    "domain": "",
    "job_id": "simplify:61dda24d-33f5-4c50-9d90-8d7de6ea82a6",
-   "order": 588,
+   "order": 591,
    "regions": [
     "US"
    ]
@@ -14303,7 +14493,7 @@
    ],
    "domain": "",
    "job_id": "simplify:6173399c-5581-4c15-9b5b-8f08d3e0bfc4",
-   "order": 590,
+   "order": 594,
    "regions": [
     "US"
    ]
@@ -14335,7 +14525,7 @@
    ],
    "domain": "",
    "job_id": "simplify:c63e2992-9d5c-413d-b83d-c3e7ac272cb1",
-   "order": 591,
+   "order": 595,
    "regions": [
     "US"
    ]
@@ -14365,7 +14555,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:03d5a8d4-9286-47ee-8f02-5ab44a800d4e",
-   "order": 593,
+   "order": 597,
    "regions": [
     "US"
    ]
@@ -14397,7 +14587,7 @@
    ],
    "domain": "",
    "job_id": "simplify:4df173b6-3228-4a6b-a3eb-3b7769e8f380",
-   "order": 594,
+   "order": 598,
    "regions": [
     "US"
    ]
@@ -14427,7 +14617,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:0b668c4d-84e2-4e02-9e89-88d8fb0cc46e",
-   "order": 595,
+   "order": 599,
    "regions": [
     "US"
    ]
@@ -14460,7 +14650,7 @@
    ],
    "domain": "",
    "job_id": "simplify:168a9b2f-3f11-497a-a04f-62c40059bff5",
-   "order": 596,
+   "order": 600,
    "regions": [
     "US"
    ]
@@ -14494,7 +14684,7 @@
    ],
    "domain": "",
    "job_id": "simplify:0ad37279-28ce-48aa-b70d-05e648b432ea",
-   "order": 597,
+   "order": 601,
    "regions": [
     "US"
    ]
@@ -14526,7 +14716,7 @@
    ],
    "domain": "deepmind.google",
    "job_id": "simplify:a7afcfbb-bdfc-4af2-ac90-b2603e5cafb7",
-   "order": 599,
+   "order": 603,
    "regions": [
     "UK",
     "Europe"
@@ -14557,7 +14747,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:eaae45a5-af50-478c-8625-bd6b63b17181",
-   "order": 601,
+   "order": 605,
    "regions": [
     "US",
     "Remote"
@@ -14589,7 +14779,7 @@
    ],
    "domain": "adobe.com",
    "job_id": "simplify:f9901050-1d31-45ee-b404-d04b7838e9c6",
-   "order": 600,
+   "order": 604,
    "regions": [
     "US"
    ]
@@ -14623,7 +14813,7 @@
    ],
    "domain": "",
    "job_id": "simplify:39440a28-111a-4535-887b-1a683c23ef54",
-   "order": 602,
+   "order": 606,
    "regions": [
     "US"
    ]
@@ -14655,7 +14845,7 @@
    ],
    "domain": "",
    "job_id": "simplify:0cdfc48a-76e9-4e43-87a1-e9872b66e532",
-   "order": 603,
+   "order": 607,
    "regions": [
     "US"
    ]
@@ -14689,7 +14879,7 @@
    ],
    "domain": "",
    "job_id": "simplify:2a2027ea-3805-4463-8106-17eb9c36472c",
-   "order": 604,
+   "order": 608,
    "regions": [
     "US"
    ]
@@ -14719,7 +14909,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:0c8d5691-6532-406a-8a25-f4032b51809e",
-   "order": 606,
+   "order": 610,
    "regions": [
     "US"
    ]
@@ -14747,7 +14937,7 @@
    ],
    "domain": "meta.com",
    "job_id": "simplify:d08c50c3-35d4-45a8-b1ab-041d0b5a5a3a",
-   "order": 607,
+   "order": 611,
    "regions": [
     "US"
    ]
@@ -14779,7 +14969,7 @@
    ],
    "domain": "",
    "job_id": "simplify:c8b772fa-9433-4ff4-8516-2c6249a464dd",
-   "order": 608,
+   "order": 612,
    "regions": [
     "US"
    ]
@@ -14811,7 +15001,7 @@
    ],
    "domain": "",
    "job_id": "simplify:d9bb2856-f02d-4539-b7c0-81e9ade1a86b",
-   "order": 609,
+   "order": 613,
    "regions": [
     "Canada"
    ]
@@ -14843,42 +15033,9 @@
    ],
    "domain": "",
    "job_id": "simplify:a9d3547a-9704-4e62-9ee4-a04616e64d34",
-   "order": 610,
+   "order": 614,
    "regions": [
     "US"
-   ]
-  },
-  {
-   "company": "Pinterest",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "Machine Learning Intern",
-   "location": "Toronto, ON, Canada",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080",
-   "posted_at": "2026-10-01T22:19:18+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "domain": "",
-   "job_id": "simplify:c3ead52d-fb95-4b7d-acf2-d1d88814aa89",
-   "order": 611,
-   "regions": [
-    "Canada"
    ]
   },
   {
@@ -14908,7 +15065,7 @@
    ],
    "domain": "",
    "job_id": "simplify:40cdb642-48b5-49a4-98d3-2f3a48e4fa31",
-   "order": 613,
+   "order": 616,
    "regions": [
     "UK"
    ]
@@ -14938,7 +15095,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:d7ab1759-a0d7-497e-a48c-0a4d84524626",
-   "order": 615,
+   "order": 618,
    "regions": [
     "US"
    ]
@@ -14970,39 +15127,7 @@
    ],
    "domain": "",
    "job_id": "simplify:7747e648-90c3-47bb-a0ae-b1c7f3ebb5e5",
-   "order": 617,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Dandy",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "PhD Research Intern",
-   "location": "NYC",
-   "url": "https://jobs.ashbyhq.com/dandy/52bcfe21-dfa6-4669-8b58-b995c6e97b31/application?embed=true",
-   "posted_at": "2026-09-30T22:24:32+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-strong"
-   ],
-   "phd": true,
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "domain": "",
-   "job_id": "simplify:bd15f88f-f59c-49a4-915c-8c54dc3c8adc",
-   "order": 618,
+   "order": 620,
    "regions": [
     "US"
    ]
@@ -15036,7 +15161,7 @@
    ],
    "domain": "",
    "job_id": "simplify:af84853a-a797-499a-ae18-410f2991f5bb",
-   "order": 619,
+   "order": 621,
    "regions": [
     "US"
    ]
@@ -15070,7 +15195,7 @@
    ],
    "domain": "",
    "job_id": "simplify:0ff85d31-6c19-40f4-ad7a-e27a92172e0f",
-   "order": 620,
+   "order": 622,
    "regions": [
     "US"
    ]
@@ -15100,7 +15225,7 @@
    ],
    "domain": "amazon.com",
    "job_id": "simplify:f80bbf2f-72fe-4eb7-9000-0aa582a04390",
-   "order": 622,
+   "order": 624,
    "regions": [
     "US"
    ]
@@ -15130,7 +15255,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:6eed7061-5a5f-4b68-98e6-bdfe0e5d31c2",
-   "order": 624,
+   "order": 626,
    "regions": [
     "US"
    ]
@@ -15162,7 +15287,7 @@
    ],
    "domain": "",
    "job_id": "simplify:8d699dd6-89fb-4c17-8319-47d01a7f9bf3",
-   "order": 623,
+   "order": 625,
    "regions": [
     "US",
     "Remote"
@@ -15199,7 +15324,7 @@
    ],
    "domain": "",
    "job_id": "simplify:832f0b01-5885-457c-a203-369c9da9818e",
-   "order": 625,
+   "order": 627,
    "regions": [
     "US"
    ]
@@ -15231,7 +15356,7 @@
    ],
    "domain": "",
    "job_id": "simplify:d67c968b-8ef6-4c00-a980-42d4de678d22",
-   "order": 627,
+   "order": 629,
    "regions": [
     "US"
    ]
@@ -15261,7 +15386,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:b2b7e2a7-9e82-4ddc-a910-d256f40be96a",
-   "order": 628,
+   "order": 630,
    "regions": [
     "US"
    ]
@@ -15293,7 +15418,7 @@
    ],
    "domain": "",
    "job_id": "simplify:c7c17455-a74b-4c94-b5fd-3e46dc9867de",
-   "order": 629,
+   "order": 631,
    "regions": [
     "US"
    ]
@@ -15325,7 +15450,7 @@
    ],
    "domain": "",
    "job_id": "simplify:a6ea1f06-40f9-4167-8638-181b9566e94c",
-   "order": 631,
+   "order": 633,
    "regions": [
     "US"
    ]
@@ -15357,7 +15482,7 @@
    ],
    "domain": "",
    "job_id": "simplify:1abf7df4-7622-4bf1-b71b-07a13b1d6b76",
-   "order": 632,
+   "order": 634,
    "regions": [
     "US"
    ]
@@ -15389,7 +15514,7 @@
    ],
    "domain": "",
    "job_id": "simplify:63cec9b4-0da4-49ee-8d07-81155e4ddf1e",
-   "order": 633,
+   "order": 635,
    "regions": [
     "US"
    ]
@@ -15419,7 +15544,7 @@
    ],
    "domain": "microsoft.com",
    "job_id": "simplify:63fae893-cd8b-4a05-b724-2e6878fb2308",
-   "order": 634,
+   "order": 636,
    "regions": [
     "US"
    ]
@@ -15451,7 +15576,7 @@
    ],
    "domain": "",
    "job_id": "simplify:2754a943-ac4e-4940-841c-4e8fe8a96365",
-   "order": 635,
+   "order": 637,
    "regions": [
     "US"
    ]
@@ -15482,7 +15607,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:ea9475c0-e1a5-49fd-aa4c-d3989ac5c9b7",
-   "order": 641,
+   "order": 643,
    "regions": [
     "US"
    ]
@@ -15516,40 +15641,7 @@
    ],
    "domain": "",
    "job_id": "simplify:b60dd607-5a1b-423f-a318-f333734e8063",
-   "order": 642,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Symbotic",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "Robot Perception Co-op",
-   "location": "Wilmington, MA",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-op---Robot-Perception_R8113-1",
-   "posted_at": "2026-09-23T00:00:00+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "Spring 2027"
-   ],
-   "domain": "",
-   "job_id": "simplify:c59a1b99-17f3-442e-99fa-80e233cb39fb",
-   "order": 645,
+   "order": 644,
    "regions": [
     "US"
    ]
@@ -15579,7 +15671,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:3260a093-278c-48cc-90a4-1e13d6c9d177",
-   "order": 644,
+   "order": 646,
    "regions": [
     "US"
    ]
@@ -15612,7 +15704,7 @@
    ],
    "domain": "",
    "job_id": "simplify:93ae3a0d-e1e0-4d7a-ad67-4adba9311b49",
-   "order": 646,
+   "order": 647,
    "regions": [
     "US"
    ]
@@ -15644,7 +15736,7 @@
    ],
    "domain": "tesla.com",
    "job_id": "simplify:2c9cd3f5-cf0f-4b19-9457-6cebd01bd0d4",
-   "order": 649,
+   "order": 650,
    "regions": [
     "US"
    ]
@@ -15676,7 +15768,7 @@
    ],
    "domain": "",
    "job_id": "simplify:2b59526d-a2ea-44bf-bbe9-0d26e2273475",
-   "order": 651,
+   "order": 652,
    "regions": [
     "US"
    ]
@@ -15708,7 +15800,7 @@
    ],
    "domain": "",
    "job_id": "simplify:6e2407ba-f462-4baa-ac0f-a0c48ac50816",
-   "order": 650,
+   "order": 651,
    "regions": [
     "US"
    ]
@@ -15742,7 +15834,7 @@
    ],
    "domain": "",
    "job_id": "simplify:37964531-f7ed-49ac-a7b8-25685cbe73ac",
-   "order": 654,
+   "order": 655,
    "regions": [
     "Asia",
     "US"
@@ -15776,7 +15868,7 @@
    ],
    "domain": "",
    "job_id": "simplify:6a8df327-be36-4d08-802c-d5a2793c0b67",
-   "order": 658,
+   "order": 659,
    "regions": [
     "US"
    ]
@@ -15808,7 +15900,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e614b55c-223c-440a-b20b-681a639c6008",
-   "order": 657,
+   "order": 658,
    "regions": [
     "US"
    ]
@@ -15838,7 +15930,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:876c3f6f-84b9-4e5d-a61c-3f403eeed9bb",
-   "order": 656,
+   "order": 657,
    "regions": [
     "US"
    ]
@@ -15868,7 +15960,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:1563ef12-a5a1-4ab1-ad3f-d08d9b9a46f1",
-   "order": 655,
+   "order": 656,
    "regions": [
     "US"
    ]
@@ -15901,7 +15993,7 @@
    ],
    "domain": "",
    "job_id": "simplify:1e080067-6ebc-4e83-be3e-6231a1a8ff1d",
-   "order": 660,
+   "order": 661,
    "regions": [
     "US",
     "Remote"
@@ -15936,7 +16028,7 @@
    ],
    "domain": "",
    "job_id": "simplify:b0499e19-6c89-4fd0-bfe4-a99d188b71f1",
-   "order": 663,
+   "order": 664,
    "regions": [
     "US",
     "Remote"
@@ -15969,7 +16061,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e2411783-af3b-47bd-b838-8448c3dd37b9",
-   "order": 667,
+   "order": 668,
    "regions": [
     "US"
    ]
@@ -15999,7 +16091,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:7c51e306-a24c-4fac-b188-b36e0bc3f128",
-   "order": 668,
+   "order": 669,
    "regions": [
     "US"
    ]
@@ -16031,7 +16123,7 @@
    ],
    "domain": "",
    "job_id": "simplify:bc20048b-8487-4494-bbf4-4471e014be8c",
-   "order": 669,
+   "order": 670,
    "regions": [
     "US"
    ]
@@ -16061,7 +16153,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:ea5ee9d4-b9cf-4ed2-b1ab-93db2d16e7bc",
-   "order": 673,
+   "order": 674,
    "regions": [
     "US"
    ]
@@ -16091,7 +16183,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:e3878d12-f4a0-4e39-b2e8-322da6bb1115",
-   "order": 671,
+   "order": 672,
    "regions": [
     "US"
    ]
@@ -16121,7 +16213,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:55a28a09-e8b9-4af7-bec5-c02f4642f6f2",
-   "order": 672,
+   "order": 673,
    "regions": [
     "US",
     "Remote"
@@ -16154,7 +16246,7 @@
    ],
    "domain": "",
    "job_id": "simplify:ba58b179-0e30-4af3-a502-6d0438336a3f",
-   "order": 670,
+   "order": 671,
    "regions": [
     "US"
    ]
@@ -16186,7 +16278,7 @@
    ],
    "domain": "",
    "job_id": "simplify:c5ee8357-17ae-4b7a-92ed-187f1d3bdb76",
-   "order": 674,
+   "order": 675,
    "regions": [
     "US"
    ]
@@ -16220,7 +16312,7 @@
    ],
    "domain": "",
    "job_id": "simplify:cdf19c98-c74e-4082-9b37-51fcaaae298d",
-   "order": 675,
+   "order": 676,
    "regions": [
     "US"
    ]
@@ -16250,7 +16342,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:4491adcd-bda4-4c6d-89e8-f5df9b5a197a",
-   "order": 677,
+   "order": 678,
    "regions": [
     "Canada"
    ]
@@ -16283,7 +16375,7 @@
    ],
    "domain": "",
    "job_id": "simplify:2249cbfe-fec4-4532-8b07-dda5c7f600a6",
-   "order": 676,
+   "order": 677,
    "regions": [
     "US",
     "Remote"
@@ -16318,7 +16410,7 @@
    ],
    "domain": "",
    "job_id": "simplify:02ebb866-b1d7-41a3-9547-177c4e83565c",
-   "order": 678,
+   "order": 679,
    "regions": [
     "US"
    ]
@@ -16350,7 +16442,7 @@
    ],
    "domain": "",
    "job_id": "simplify:04b1e892-8703-44cd-88d5-a80c40662e3d",
-   "order": 679,
+   "order": 680,
    "regions": [
     "US"
    ]
@@ -16383,7 +16475,7 @@
    ],
    "domain": "",
    "job_id": "simplify:9ba8a150-c15e-4995-a5d1-3cc11163c254",
-   "order": 680,
+   "order": 681,
    "regions": [
     "US"
    ]
@@ -16413,7 +16505,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:e4d72b3b-b6d8-46ec-a879-a0f2664ed75d",
-   "order": 684,
+   "order": 685,
    "regions": [
     "US"
    ]
@@ -16443,7 +16535,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:647e0b46-cfaa-46bc-8d91-9aa2103d57d6",
-   "order": 683,
+   "order": 684,
    "regions": [
     "US"
    ]
@@ -16476,7 +16568,7 @@
    ],
    "domain": "",
    "job_id": "simplify:a4f155d6-42c5-4340-8b45-953fbb332d21",
-   "order": 682,
+   "order": 683,
    "regions": [
     "US"
    ]
@@ -16510,7 +16602,7 @@
    ],
    "domain": "",
    "job_id": "simplify:fefe3900-bf9a-4fe1-8ede-259288aed3e1",
-   "order": 685,
+   "order": 686,
    "regions": [
     "US"
    ]
@@ -16542,7 +16634,7 @@
    ],
    "domain": "",
    "job_id": "simplify:5dd56415-18be-4d9a-9af3-671669a58563",
-   "order": 686,
+   "order": 687,
    "regions": [
     "US"
    ]
@@ -16572,7 +16664,7 @@
    ],
    "domain": "deepmind.google",
    "job_id": "simplify:ec5c4c16-d094-43ba-bd78-5d3ad61ff729",
-   "order": 687,
+   "order": 688,
    "regions": [
     "US"
    ]
@@ -16602,7 +16694,7 @@
    ],
    "domain": "deepmind.google",
    "job_id": "simplify:05b3642e-a1c8-4a0a-b252-24530e109900",
-   "order": 688,
+   "order": 689,
    "regions": [
     "US"
    ]
@@ -16632,7 +16724,7 @@
    ],
    "domain": "deepmind.google",
    "job_id": "simplify:9850b5dd-6e6b-4fb0-81b2-240f12f59dd7",
-   "order": 689,
+   "order": 690,
    "regions": [
     "US"
    ]
@@ -16664,7 +16756,7 @@
    ],
    "domain": "deepmind.google",
    "job_id": "simplify:36eda7d6-d1c3-433b-a403-7b764e131176",
-   "order": 690,
+   "order": 691,
    "regions": [
     "Canada"
    ]
@@ -16694,7 +16786,7 @@
    ],
    "domain": "deepmind.google",
    "job_id": "simplify:747b784e-260a-408e-9aaa-b44aae10b4e9",
-   "order": 691,
+   "order": 692,
    "regions": [
     "US"
    ]
@@ -16724,7 +16816,7 @@
    ],
    "domain": "deepmind.google",
    "job_id": "simplify:ad149766-cd57-45bf-a6e5-bb9090b1527a",
-   "order": 692,
+   "order": 693,
    "regions": [
     "Canada"
    ]
@@ -16754,7 +16846,7 @@
    ],
    "domain": "deepmind.google",
    "job_id": "simplify:0bd3b5e2-7522-4160-93d9-aa94c49da2cd",
-   "order": 693,
+   "order": 694,
    "regions": [
     "US"
    ]
@@ -16784,7 +16876,7 @@
    ],
    "domain": "deepmind.google",
    "job_id": "simplify:0a3f57fc-708c-4b77-9a27-a3fcff485267",
-   "order": 694,
+   "order": 695,
    "regions": [
     "US"
    ]
@@ -16818,7 +16910,7 @@
    ],
    "domain": "",
    "job_id": "simplify:7f72ef87-208f-40f9-9375-4c3aa13839b1",
-   "order": 696,
+   "order": 697,
    "regions": [
     "US"
    ]
@@ -16848,7 +16940,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:13c20210-b9de-4f8c-93a7-96ce7766afc3",
-   "order": 698,
+   "order": 699,
    "regions": [
     "US"
    ]
@@ -16878,7 +16970,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:d58843db-952c-4753-94fe-da3da6efaa9d",
-   "order": 697,
+   "order": 698,
    "regions": [
     "US"
    ]
@@ -16910,7 +17002,7 @@
    ],
    "domain": "",
    "job_id": "simplify:b8b44917-e950-4ffd-96b3-06c801348283",
-   "order": 699,
+   "order": 700,
    "regions": [
     "US"
    ]
@@ -16943,7 +17035,7 @@
    ],
    "domain": "",
    "job_id": "simplify:7b2cb969-df39-4029-8cdf-b12669432319",
-   "order": 700,
+   "order": 701,
    "regions": [
     "US"
    ]
@@ -16977,7 +17069,7 @@
    ],
    "domain": "",
    "job_id": "simplify:81859a79-5a01-4005-8fa7-de6b7c14d4cf",
-   "order": 701,
+   "order": 702,
    "regions": [
     "Canada"
    ]
@@ -17010,7 +17102,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e6b8584d-74df-48c0-a475-8fe11a90c9a9",
-   "order": 702,
+   "order": 703,
    "regions": [
     "US"
    ]
@@ -17043,7 +17135,7 @@
    ],
    "domain": "",
    "job_id": "simplify:267a6347-2627-4027-b5a0-8fc2dce16acf",
-   "order": 703,
+   "order": 704,
    "regions": [
     "US"
    ]
@@ -17076,7 +17168,7 @@
    ],
    "domain": "",
    "job_id": "simplify:c66b6cc2-a45f-46b5-b66a-8a96899a61ff",
-   "order": 704,
+   "order": 705,
    "regions": [
     "Canada"
    ]
@@ -17110,7 +17202,7 @@
    ],
    "domain": "",
    "job_id": "simplify:7530c688-5657-4159-baad-6d34c53ff482",
-   "order": 705,
+   "order": 706,
    "regions": [
     "US"
    ]
@@ -17144,7 +17236,7 @@
    ],
    "domain": "",
    "job_id": "simplify:66b1fe7b-a6c1-4da5-a7f1-d4789239afce",
-   "order": 706,
+   "order": 707,
    "regions": [
     "US"
    ]
@@ -17178,7 +17270,7 @@
    ],
    "domain": "",
    "job_id": "simplify:98ea5788-0156-42e7-a01a-2e72217c974c",
-   "order": 707,
+   "order": 708,
    "regions": [
     "US"
    ]
@@ -17210,7 +17302,7 @@
    ],
    "domain": "",
    "job_id": "simplify:9c3c759c-4a1c-4b6f-8f1c-51e5c4fdb90d",
-   "order": 708,
+   "order": 709,
    "regions": [
     "US"
    ]
@@ -17242,7 +17334,7 @@
    ],
    "domain": "",
    "job_id": "simplify:8c38dae4-969d-4c95-83c5-685fd048d556",
-   "order": 709,
+   "order": 710,
    "regions": [
     "US"
    ]
@@ -17274,7 +17366,7 @@
    ],
    "domain": "",
    "job_id": "simplify:d6cc7924-5545-46c3-8847-89f485a17231",
-   "order": 710,
+   "order": 711,
    "regions": [
     "US"
    ]
@@ -17306,39 +17398,6 @@
    ],
    "domain": "",
    "job_id": "simplify:4019895f-e7c7-4964-a342-a6f9694f5a67",
-   "order": 711,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Shure",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "Applied Research Science Intern",
-   "location": "Niles, IL",
-   "url": "https://careersus-shure.icims.com/jobs/4967/job?mobile=true&needsRedirect=false",
-   "posted_at": "2026-09-03T02:05:20+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "domain": "",
-   "job_id": "simplify:d677575f-4784-434b-855b-91bd6c615a7c",
    "order": 712,
    "regions": [
     "US"
@@ -18188,7 +18247,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:79ddabd2-cd14-4fd6-8aec-f82858b2190e",
-   "order": 742,
+   "order": 741,
    "regions": [
     "US"
    ]
@@ -18218,7 +18277,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:a908b011-3049-4c5c-831e-b0a4e17ddebf",
-   "order": 743,
+   "order": 742,
    "regions": [
     "US"
    ]
@@ -18248,7 +18307,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:19652a32-abb6-4c77-8971-0c6514ed8034",
-   "order": 745,
+   "order": 744,
    "regions": [
     "US"
    ]
@@ -18278,7 +18337,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:20db6da0-8e69-4119-8287-080208c765ec",
-   "order": 746,
+   "order": 745,
    "regions": [
     "US"
    ]
@@ -18310,7 +18369,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:ea8c5ebd-a6c4-49ff-9dac-f3532c41737a",
-   "order": 756,
+   "order": 755,
    "regions": [
     "US"
    ]
@@ -18342,7 +18401,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:832f302a-8bc2-45f2-8ada-37a23bf080a7",
-   "order": 751,
+   "order": 750,
    "regions": [
     "US"
    ]
@@ -18374,7 +18433,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:bb48b7b8-29e9-4f8f-8817-54e325180735",
-   "order": 749,
+   "order": 748,
    "regions": [
     "US"
    ]
@@ -18406,7 +18465,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:26db23e0-d70f-49b8-ab98-f6c54330d92b",
-   "order": 752,
+   "order": 751,
    "regions": [
     "US"
    ]
@@ -18438,7 +18497,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:60fd19b0-17cd-4cb7-8cf0-99bd3743c1c9",
-   "order": 753,
+   "order": 752,
    "regions": [
     "US"
    ]
@@ -18470,7 +18529,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:be628885-fde3-4b73-bb0a-58e11856e97b",
-   "order": 755,
+   "order": 754,
    "regions": [
     "Canada",
     "US"
@@ -18503,7 +18562,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:3affcaac-d7f9-45d1-8139-19defc762e13",
-   "order": 748,
+   "order": 747,
    "regions": [
     "US"
    ]
@@ -18534,7 +18593,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:c61cdf4f-3d6a-41b3-90d6-c83ad103fffd",
-   "order": 750,
+   "order": 749,
    "regions": [
     "US"
    ]
@@ -18566,7 +18625,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:78faf2f2-9391-4542-b593-468ce69a67b5",
-   "order": 754,
+   "order": 753,
    "regions": [
     "US"
    ]
@@ -18598,7 +18657,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:a0cb4ae7-f3b0-46e6-837b-2e442908bf9b",
-   "order": 747,
+   "order": 746,
    "regions": [
     "US"
    ]
@@ -18628,7 +18687,7 @@
    ],
    "domain": "deepmind.google",
    "job_id": "simplify:7e2511aa-764b-4960-9904-c05775bf9bce",
-   "order": 758,
+   "order": 757,
    "regions": [
     "UK"
    ]
@@ -18658,7 +18717,7 @@
    ],
    "domain": "deepmind.google",
    "job_id": "simplify:98b66b52-3f02-4bcb-8687-eca76f3ecd9f",
-   "order": 759,
+   "order": 758,
    "regions": [
     "UK"
    ]
@@ -18688,7 +18747,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:154ae79b-60c6-40a6-9be2-a48637bb96ff",
-   "order": 760,
+   "order": 759,
    "regions": [
     "US"
    ]
@@ -18720,7 +18779,7 @@
    ],
    "domain": "",
    "job_id": "simplify:581f5af8-7fed-4e27-ae5c-5068ec83d4a6",
-   "order": 761,
+   "order": 760,
    "regions": [
     "US"
    ]
@@ -18753,7 +18812,7 @@
    ],
    "domain": "",
    "job_id": "simplify:35ea42df-d69b-4926-b15d-6c676e955727",
-   "order": 762,
+   "order": 761,
    "regions": [
     "US"
    ]
@@ -18786,7 +18845,7 @@
    ],
    "domain": "",
    "job_id": "simplify:35dd8e24-1c88-4e4b-8ba3-f9b9be169b31",
-   "order": 763,
+   "order": 762,
    "regions": [
     "Other"
    ]
@@ -18816,7 +18875,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:5c3d16dc-fd92-4496-aeb5-c3bead9bdd18",
-   "order": 764,
+   "order": 763,
    "regions": [
     "US"
    ]
@@ -18846,7 +18905,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:70115b81-b4c5-4a64-8a6c-5b644608f906",
-   "order": 765,
+   "order": 764,
    "regions": [
     "US"
    ]
@@ -18876,7 +18935,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:fab6a94b-bce1-404c-bb49-443ecf37e5e8",
-   "order": 766,
+   "order": 765,
    "regions": [
     "US"
    ]
@@ -18906,7 +18965,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:37258bf6-9a8c-4245-bc45-0fb8e73fecca",
-   "order": 767,
+   "order": 766,
    "regions": [
     "US"
    ]
@@ -18936,7 +18995,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:0d1a5d14-2cc4-4c85-a1a6-aa02ecc2b4f8",
-   "order": 768,
+   "order": 767,
    "regions": [
     "US"
    ]
@@ -18966,7 +19025,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:baeedb05-7415-43b1-a352-ff0efdc23b6b",
-   "order": 769,
+   "order": 768,
    "regions": [
     "US"
    ]
@@ -19003,7 +19062,7 @@
    ],
    "domain": "",
    "job_id": "simplify:31ab487e-bda7-4337-94b7-bda1786f13f2",
-   "order": 770,
+   "order": 769,
    "regions": [
     "Canada"
    ]
@@ -19033,7 +19092,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:768f4b89-5b54-45bb-9e39-72e0b86c8110",
-   "order": 771,
+   "order": 770,
    "regions": [
     "US"
    ]
@@ -19065,7 +19124,7 @@
    ],
    "domain": "",
    "job_id": "simplify:7db50e65-0053-42be-8c35-aacdbe477410",
-   "order": 772,
+   "order": 771,
    "regions": [
     "US"
    ]
@@ -19095,7 +19154,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:d22b9a28-466e-4bdc-aa6e-bb61ca96a1e7",
-   "order": 773,
+   "order": 772,
    "regions": [
     "US"
    ]
@@ -19125,7 +19184,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:76291290-bef0-475b-8a78-7859ffb4fd99",
-   "order": 775,
+   "order": 774,
    "regions": [
     "US"
    ]
@@ -19155,7 +19214,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:023ddd9a-be5d-40ae-9e52-080a1b833c8e",
-   "order": 774,
+   "order": 773,
    "regions": [
     "US"
    ]
@@ -19185,7 +19244,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:93816b55-fc41-43b1-b058-ac47d00ba49b",
-   "order": 777,
+   "order": 776,
    "regions": [
     "US"
    ]
@@ -19215,7 +19274,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:a65116f6-aec6-435e-99a0-2a17b28b8a2e",
-   "order": 776,
+   "order": 775,
    "regions": [
     "US"
    ]
@@ -19245,7 +19304,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:6f26ea4e-9081-475e-a1fa-ab0a978643f5",
-   "order": 778,
+   "order": 777,
    "regions": [
     "US"
    ]
@@ -19275,7 +19334,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:50940dc5-4b2f-4f49-983e-f589769f3848",
-   "order": 779,
+   "order": 778,
    "regions": [
     "US"
    ]
@@ -19306,7 +19365,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:fe93fbfa-cba0-4f3c-8f20-9cbc4828ef01",
-   "order": 780,
+   "order": 779,
    "regions": [
     "US"
    ]
@@ -19336,7 +19395,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:cdf9395b-da0f-432f-9723-65b649252bd5",
-   "order": 781,
+   "order": 780,
    "regions": [
     "US"
    ]
@@ -19366,7 +19425,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:d9969d97-e4d1-467c-94b9-aeb9a75fda17",
-   "order": 782,
+   "order": 781,
    "regions": [
     "US"
    ]
@@ -19396,7 +19455,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:ee6577e4-306e-47ad-8c9e-bcbbd0b17ab1",
-   "order": 784,
+   "order": 783,
    "regions": [
     "US"
    ]
@@ -19426,7 +19485,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:5033a3e5-8ceb-4617-8848-e12baa6486b4",
-   "order": 783,
+   "order": 782,
    "regions": [
     "US"
    ]
@@ -19456,7 +19515,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:2c2db121-8cc0-42be-a379-525e93f06a6b",
-   "order": 785,
+   "order": 784,
    "regions": [
     "US"
    ]
@@ -19486,7 +19545,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:0391c602-59f2-4230-93cc-3619a0a86272",
-   "order": 786,
+   "order": 785,
    "regions": [
     "US"
    ]
@@ -19517,7 +19576,7 @@
    ],
    "domain": "qualcomm.com",
    "job_id": "simplify:d51738a7-c696-4490-8b3f-37c15f392347",
-   "order": 787,
+   "order": 786,
    "regions": [
     "US"
    ]
@@ -19547,7 +19606,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:e6bcc44f-fd6b-462f-a897-a31abbb56be7",
-   "order": 788,
+   "order": 787,
    "regions": [
     "US"
    ]
@@ -19578,7 +19637,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:5b7f08a3-2a1a-4cc9-9c45-1c1354b90913",
-   "order": 789,
+   "order": 788,
    "regions": [
     "US"
    ]
@@ -19609,7 +19668,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:1077cb58-5992-4ad8-acb0-7980b9360baa",
-   "order": 790,
+   "order": 789,
    "regions": [
     "US"
    ]
@@ -19639,7 +19698,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:f2aef99d-5325-4d85-b025-b5d38d673a4a",
-   "order": 791,
+   "order": 790,
    "regions": [
     "US"
    ]
@@ -19672,7 +19731,7 @@
    ],
    "domain": "",
    "job_id": "simplify:479646d1-48e1-47d1-9c04-1e57036052b1",
-   "order": 792,
+   "order": 791,
    "regions": [
     "US"
    ]
@@ -19702,7 +19761,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:a355430e-bb97-47ee-9229-434cec3e3a6c",
-   "order": 793,
+   "order": 792,
    "regions": [
     "US"
    ]
@@ -19735,7 +19794,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:6c0be2d1-eac9-429a-b900-df719577d679",
-   "order": 794,
+   "order": 793,
    "regions": [
     "US"
    ]
@@ -19765,7 +19824,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:f3e5daf4-604e-43d1-9fbc-8dc1c33b4ec5",
-   "order": 795,
+   "order": 794,
    "regions": [
     "US"
    ]
@@ -19795,7 +19854,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:14e4b536-7764-4b98-b518-83d0feea8ec0",
-   "order": 796,
+   "order": 795,
    "regions": [
     "US"
    ]
@@ -19825,7 +19884,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:208a259f-86eb-4abe-9157-64f5a84a17ca",
-   "order": 797,
+   "order": 796,
    "regions": [
     "US"
    ]
@@ -19855,7 +19914,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:f51e897f-3776-452b-9c35-46c88e0185ae",
-   "order": 798,
+   "order": 797,
    "regions": [
     "US"
    ]
@@ -19886,7 +19945,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:14e4cecc-8df0-4784-b302-5fa8e96fae39",
-   "order": 799,
+   "order": 798,
    "regions": [
     "US"
    ]
@@ -19917,7 +19976,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:aa3ae48a-c50e-4ccf-ad24-b0dee7dbdabc",
-   "order": 800,
+   "order": 799,
    "regions": [
     "US"
    ]
@@ -19947,7 +20006,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:42c0c70a-f3aa-4aab-b737-a65c498589b7",
-   "order": 801,
+   "order": 800,
    "regions": [
     "US"
    ]
@@ -19977,7 +20036,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:04b480ff-ebb0-42e4-b8b2-91fc9a145fe2",
-   "order": 802,
+   "order": 801,
    "regions": [
     "US"
    ]
@@ -20007,7 +20066,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:09941b8a-df5a-4b38-83d0-d44aca79128c",
-   "order": 803,
+   "order": 802,
    "regions": [
     "US"
    ]
@@ -20037,7 +20096,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:254d1c36-2e43-4f3a-86fc-ec06b7e8a725",
-   "order": 804,
+   "order": 803,
    "regions": [
     "US"
    ]
@@ -20067,7 +20126,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:92df8e09-9c84-4019-9087-e8a497375754",
-   "order": 805,
+   "order": 804,
    "regions": [
     "US"
    ]
@@ -20097,7 +20156,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:b9b419b0-d028-4baf-bd91-fc550d093bae",
-   "order": 806,
+   "order": 805,
    "regions": [
     "US"
    ]
@@ -20127,7 +20186,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:f85329a1-e142-4cd0-addc-48436e7b29be",
-   "order": 807,
+   "order": 806,
    "regions": [
     "US"
    ]
@@ -20157,7 +20216,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:7125ebf4-f7ce-4863-8495-30a7f8d59f7d",
-   "order": 808,
+   "order": 807,
    "regions": [
     "US"
    ]
@@ -20187,7 +20246,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:e3086785-c94b-4a66-82a8-52a73cc4b994",
-   "order": 809,
+   "order": 808,
    "regions": [
     "US"
    ]
@@ -20217,7 +20276,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:aa8461e0-479c-42e8-b21c-4489e4881002",
-   "order": 814,
+   "order": 813,
    "regions": [
     "US"
    ]
@@ -20247,7 +20306,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:a0f6cef3-bbc6-4223-9b6a-33ff06368b58",
-   "order": 812,
+   "order": 811,
    "regions": [
     "US"
    ]
@@ -20277,7 +20336,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:ff726677-73d4-416f-9342-25617fee706e",
-   "order": 813,
+   "order": 812,
    "regions": [
     "US"
    ]
@@ -20307,7 +20366,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:c61645da-785b-4921-a413-a019a2fd8b4e",
-   "order": 811,
+   "order": 810,
    "regions": [
     "US"
    ]
@@ -20337,7 +20396,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:54936466-1738-4f96-99aa-7dca5c1c5fb1",
-   "order": 810,
+   "order": 809,
    "regions": [
     "US"
    ]
@@ -20367,7 +20426,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:f5390082-331a-4384-ba8f-6385c2291080",
-   "order": 815,
+   "order": 814,
    "regions": [
     "US"
    ]
@@ -20397,7 +20456,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:475c6e64-fc16-434f-a3fc-59634cda73e3",
-   "order": 816,
+   "order": 815,
    "regions": [
     "US"
    ]
@@ -20429,7 +20488,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:c03b7a2c-d1b6-4e44-bfc8-e638eeb45dac",
-   "order": 817,
+   "order": 816,
    "regions": [
     "US"
    ]
@@ -20459,7 +20518,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:7488c664-80c5-4270-8dba-8eeb45c1397a",
-   "order": 819,
+   "order": 818,
    "regions": [
     "US"
    ]
@@ -20489,7 +20548,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:df848f9e-ca3e-4ea9-ac5c-e1e9596730ba",
-   "order": 818,
+   "order": 817,
    "regions": [
     "US"
    ]
@@ -20520,7 +20579,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:ac3e3883-21b0-4ad1-8011-bf5060c01aab",
-   "order": 820,
+   "order": 819,
    "regions": [
     "US"
    ]
@@ -20550,7 +20609,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:0311ac29-d2ee-4cf9-ae1e-28a3abdb428c",
-   "order": 821,
+   "order": 820,
    "regions": [
     "US"
    ]
@@ -20580,7 +20639,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:4e30bd9b-ebf0-4353-86db-38408f6b37c3",
-   "order": 822,
+   "order": 821,
    "regions": [
     "US"
    ]
@@ -20610,7 +20669,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:b84f454b-25b1-4def-a3c5-0182400b2cc9",
-   "order": 823,
+   "order": 822,
    "regions": [
     "US"
    ]
@@ -20640,7 +20699,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:d7b543a2-bef9-431a-a9cb-81bf06aa067b",
-   "order": 824,
+   "order": 823,
    "regions": [
     "US"
    ]
@@ -20670,7 +20729,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:ddf32c68-191e-4c33-a7b3-7b2db5f7e5a1",
-   "order": 825,
+   "order": 824,
    "regions": [
     "US"
    ]
@@ -20704,7 +20763,7 @@
    ],
    "domain": "",
    "job_id": "simplify:48c4cfa3-389b-4a66-abd7-a1d6cb9708a5",
-   "order": 826,
+   "order": 825,
    "regions": [
     "Canada",
     "US",
@@ -20740,7 +20799,7 @@
    ],
    "domain": "",
    "job_id": "simplify:6bb2553b-f9bc-4c0b-ae90-ae4d6dabeeee",
-   "order": 827,
+   "order": 826,
    "regions": [
     "US"
    ]
@@ -20772,7 +20831,7 @@
    ],
    "domain": "",
    "job_id": "simplify:d8dde7da-b9cd-456f-8810-481073996ee1",
-   "order": 828,
+   "order": 827,
    "regions": [
     "UK",
     "Europe"
@@ -20807,7 +20866,7 @@
    ],
    "domain": "",
    "job_id": "simplify:3d47d098-864b-4807-8862-799cd08354db",
-   "order": 832,
+   "order": 831,
    "regions": [
     "US"
    ]
@@ -20837,7 +20896,7 @@
    ],
    "domain": "amazon.com",
    "job_id": "simplify:58856b41-819a-46fe-b1b3-cb5b18811424",
-   "order": 834,
+   "order": 833,
    "regions": [
     "US"
    ]
@@ -20870,7 +20929,7 @@
    ],
    "domain": "",
    "job_id": "simplify:ff38f8af-bafd-4a27-b65d-e65d625efe50",
-   "order": 835,
+   "order": 834,
    "regions": [
     "UK"
    ]
@@ -20904,7 +20963,7 @@
    ],
    "domain": "",
    "job_id": "simplify:78b03927-c204-476c-947a-99cb2714c3ee",
-   "order": 836,
+   "order": 835,
    "regions": [
     "UK"
    ]
@@ -20936,7 +20995,7 @@
    ],
    "domain": "",
    "job_id": "simplify:05ffbfcd-fa0b-4650-baa4-19048fcad9d7",
-   "order": 837,
+   "order": 836,
    "regions": [
     "US"
    ]
@@ -20969,7 +21028,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e82820b4-2e75-4801-98c5-fd73b5bcc48f",
-   "order": 838,
+   "order": 837,
    "regions": [
     "Canada"
    ]
@@ -21003,7 +21062,7 @@
    ],
    "domain": "",
    "job_id": "simplify:6c0ab4e5-360b-4ac9-870b-63679e2b79d0",
-   "order": 839,
+   "order": 838,
    "regions": [
     "US"
    ]
@@ -21037,7 +21096,7 @@
    ],
    "domain": "",
    "job_id": "simplify:d420dac2-093d-43dd-9e1c-8bf39bdbbb26",
-   "order": 840,
+   "order": 839,
    "regions": [
     "US"
    ]
@@ -21069,7 +21128,7 @@
    ],
    "domain": "",
    "job_id": "simplify:479c73d2-b816-4d2e-815c-e11f66aaaccc",
-   "order": 841,
+   "order": 840,
    "regions": [
     "US"
    ]
@@ -21102,7 +21161,7 @@
    ],
    "domain": "",
    "job_id": "simplify:4ec11476-287c-4a59-a61a-cc467a670557",
-   "order": 842,
+   "order": 841,
    "regions": [
     "US"
    ]
@@ -21134,7 +21193,7 @@
    ],
    "domain": "",
    "job_id": "simplify:5f76de18-3bc1-48e2-9d35-24e631bfd2a3",
-   "order": 843,
+   "order": 842,
    "regions": [
     "US"
    ]
@@ -21167,7 +21226,7 @@
    ],
    "domain": "",
    "job_id": "simplify:7387a1fc-9d17-4ccb-9dac-9de2c1006f0a",
-   "order": 844,
+   "order": 843,
    "regions": [
     "US"
    ]
@@ -21200,7 +21259,7 @@
    ],
    "domain": "",
    "job_id": "simplify:1cf14ab5-bc9d-4842-9fb3-7f423c965a86",
-   "order": 847,
+   "order": 846,
    "regions": [
     "US",
     "Remote"
@@ -21234,7 +21293,7 @@
    ],
    "domain": "",
    "job_id": "simplify:7a155542-8f46-4f7b-8366-966fcea9c221",
-   "order": 848,
+   "order": 847,
    "regions": [
     "US"
    ]
@@ -21266,7 +21325,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e7b8ba38-13c5-4926-9962-f314ca280f9d",
-   "order": 850,
+   "order": 849,
    "regions": [
     "US"
    ]
@@ -21300,7 +21359,7 @@
    ],
    "domain": "",
    "job_id": "simplify:eb14174f-2e4d-4c27-90c6-67df2ddef557",
-   "order": 851,
+   "order": 850,
    "regions": [
     "US"
    ]
@@ -21333,7 +21392,7 @@
    ],
    "domain": "",
    "job_id": "simplify:1294efe4-9bb6-417c-83bc-7da76b87978c",
-   "order": 853,
+   "order": 852,
    "regions": [
     "US"
    ]
@@ -21366,7 +21425,7 @@
    ],
    "domain": "",
    "job_id": "simplify:5e4572a4-e876-4056-a421-eab41b69f824",
-   "order": 854,
+   "order": 853,
    "regions": [
     "US"
    ]
@@ -21398,7 +21457,7 @@
    ],
    "domain": "",
    "job_id": "simplify:1d7827d1-14f5-4597-b49c-7b91bb07cb0c",
-   "order": 856,
+   "order": 855,
    "regions": [
     "US"
    ]
@@ -21430,7 +21489,7 @@
    ],
    "domain": "",
    "job_id": "simplify:e1fc4e73-902b-46f8-a226-2051c83aaee7",
-   "order": 857,
+   "order": 856,
    "regions": [
     "US"
    ]
@@ -21460,7 +21519,7 @@
    ],
    "domain": "netflix.com",
    "job_id": "simplify:dee128c9-ea09-43a7-b1c8-6ab36d14287e",
-   "order": 860,
+   "order": 858,
    "regions": [
     "US"
    ]
@@ -21490,7 +21549,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:959910b0-58e2-40fa-be1a-bb91cbb1a2e9",
-   "order": 862,
+   "order": 860,
    "regions": [
     "US"
    ]
@@ -21520,7 +21579,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:e005d131-f00a-4669-a7e7-1c5f705a7a91",
-   "order": 863,
+   "order": 861,
    "regions": [
     "US"
    ]
@@ -21553,7 +21612,7 @@
    ],
    "domain": "",
    "job_id": "simplify:128e7ee0-9110-45e1-992d-270f1fa2be3d",
-   "order": 864,
+   "order": 862,
    "regions": [
     "UK"
    ]
@@ -21587,7 +21646,7 @@
    ],
    "domain": "",
    "job_id": "simplify:275b40b6-35f1-4ef6-9c1b-741a35b72c1f",
-   "order": 865,
+   "order": 863,
    "regions": [
     "US"
    ]
@@ -21619,7 +21678,7 @@
    ],
    "domain": "",
    "job_id": "simplify:61c905e5-2281-4abd-afcc-83089ab79869",
-   "order": 866,
+   "order": 864,
    "regions": [
     "UK"
    ]
@@ -21652,7 +21711,7 @@
    ],
    "domain": "",
    "job_id": "simplify:22d00642-f6f4-4b29-8f19-16686852eeb5",
-   "order": 867,
+   "order": 865,
    "regions": [
     "US"
    ]
@@ -21686,7 +21745,7 @@
    ],
    "domain": "",
    "job_id": "simplify:d61f0f42-99b5-4c9d-a8bf-5561238b3014",
-   "order": 868,
+   "order": 866,
    "regions": [
     "US"
    ]
@@ -21720,7 +21779,7 @@
    ],
    "domain": "",
    "job_id": "simplify:11aaf289-dda4-4297-8b78-8998a2d45e2f",
-   "order": 869,
+   "order": 867,
    "regions": [
     "Canada"
    ]
@@ -21753,7 +21812,7 @@
    ],
    "domain": "",
    "job_id": "simplify:80d17130-e8af-42ec-9d13-451a3db46199",
-   "order": 870,
+   "order": 868,
    "regions": [
     "US"
    ]
@@ -21786,7 +21845,7 @@
    ],
    "domain": "",
    "job_id": "simplify:0271dfee-afcf-4a95-ad39-156710edc8ce",
-   "order": 871,
+   "order": 869,
    "regions": [
     "US"
    ]
@@ -21816,7 +21875,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:f3007eae-7ae6-48d3-8e58-2c2ab54559dd",
-   "order": 872,
+   "order": 870,
    "regions": [
     "US"
    ]
@@ -21846,7 +21905,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:021c42ed-56c5-498d-9c09-5301ad13605f",
-   "order": 873,
+   "order": 871,
    "regions": [
     "US"
    ]
@@ -21876,7 +21935,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:d964cbb0-851e-48b9-97f4-66e970586e9a",
-   "order": 874,
+   "order": 872,
    "regions": [
     "US"
    ]
@@ -21906,7 +21965,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:de007634-b2f3-4545-b253-5c6127f8cb92",
-   "order": 875,
+   "order": 873,
    "regions": [
     "US"
    ]
@@ -21939,7 +21998,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:c1a54af5-b3ee-4cc0-875e-1ac1cb6f9fcc",
-   "order": 876,
+   "order": 874,
    "regions": [
     "US"
    ]
@@ -21967,7 +22026,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:77ff658e-cabb-48be-9248-a271f5f898ff",
-   "order": 879,
+   "order": 877,
    "regions": [
     "US"
    ]
@@ -21998,7 +22057,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:38db92f9-6338-4caa-b797-e738cda127b9",
-   "order": 877,
+   "order": 875,
    "regions": [
     "US"
    ]
@@ -22028,7 +22087,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:12c61451-8c62-417c-b97a-6b13f42bc584",
-   "order": 878,
+   "order": 876,
    "regions": [
     "US"
    ]
@@ -22058,7 +22117,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:079a44ae-b213-4f4c-9088-cc2c48d346b1",
-   "order": 880,
+   "order": 878,
    "regions": [
     "US"
    ]
@@ -22089,7 +22148,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:5ee0c221-6808-401f-9d4e-a8e71f60785b",
-   "order": 881,
+   "order": 879,
    "regions": [
     "US"
    ]
@@ -22119,7 +22178,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:6cf0985b-9f4b-4fbb-9dee-114a376730a2",
-   "order": 882,
+   "order": 880,
    "regions": [
     "US"
    ]
@@ -22149,7 +22208,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:aceb262a-5ebb-4f68-92f5-9b786cdb7fe1",
-   "order": 883,
+   "order": 881,
    "regions": [
     "US"
    ]
@@ -22179,7 +22238,7 @@
    ],
    "domain": "nvidia.com",
    "job_id": "simplify:b32acaf4-dae5-4de6-976f-d8efb876afe7",
-   "order": 885,
+   "order": 883,
    "regions": [
     "US"
    ]
@@ -22211,7 +22270,7 @@
    ],
    "domain": "",
    "job_id": "simplify:0065f072-c487-4769-b10d-6993af68f633",
-   "order": 886,
+   "order": 884,
    "regions": [
     "US"
    ]
@@ -22241,7 +22300,7 @@
    ],
    "domain": "apple.com",
    "job_id": "simplify:da7a12e5-701f-463f-9b1d-1a62bb743dfa",
-   "order": 887,
+   "order": 885,
    "regions": [
     "US"
    ]
@@ -22271,7 +22330,7 @@
    ],
    "domain": "apple.com",
    "job_id": "simplify:621d21ef-e93e-4eb7-a221-17879b967819",
-   "order": 888,
+   "order": 886,
    "regions": [
     "US"
    ]
@@ -22301,7 +22360,7 @@
    ],
    "domain": "apple.com",
    "job_id": "simplify:6def9049-74e8-421a-8971-f231e638e844",
-   "order": 889,
+   "order": 887,
    "regions": [
     "US"
    ]
@@ -22331,7 +22390,7 @@
    ],
    "domain": "apple.com",
    "job_id": "simplify:4c7a8eb9-496a-49b7-aacf-d00ae8653c6e",
-   "order": 890,
+   "order": 888,
    "regions": [
     "US"
    ]
@@ -22363,7 +22422,7 @@
    ],
    "domain": "",
    "job_id": "simplify:613a2888-c390-4091-8224-fdb5a56af12b",
-   "order": 891,
+   "order": 889,
    "regions": [
     "US"
    ]
@@ -22396,7 +22455,7 @@
    ],
    "domain": "",
    "job_id": "simplify:ea8ff237-6cb5-424b-917e-9ce08abf23a1",
-   "order": 892,
+   "order": 890,
    "regions": [
     "US"
    ]
@@ -22430,7 +22489,7 @@
    ],
    "domain": "",
    "job_id": "simplify:07de287a-60cf-4318-9941-284ab79b4148",
-   "order": 893,
+   "order": 891,
    "regions": [
     "US"
    ]
@@ -22462,7 +22521,7 @@
    ],
    "domain": "",
    "job_id": "simplify:1184bddc-5d14-4805-8849-f08c3efbfd74",
-   "order": 894,
+   "order": 892,
    "regions": [
     "US"
    ]
@@ -22492,7 +22551,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:810e50c9-00ba-458d-bdb0-89ae72adc9f9",
-   "order": 897,
+   "order": 895,
    "regions": [
     "US"
    ]
@@ -22522,7 +22581,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:03b14945-e476-4afb-92ea-e05ca0993e9a",
-   "order": 896,
+   "order": 894,
    "regions": [
     "US"
    ]
@@ -22552,7 +22611,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:4d6f0e26-8466-48bb-bb61-829dede5babb",
-   "order": 900,
+   "order": 898,
    "regions": [
     "US"
    ]
@@ -22582,7 +22641,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:13994ae1-e484-4b8d-857a-36fdc5cddde3",
-   "order": 901,
+   "order": 899,
    "regions": [
     "US"
    ]
@@ -22612,7 +22671,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:f5a9931b-496d-472a-b3d6-3701df506088",
-   "order": 902,
+   "order": 900,
    "regions": [
     "US"
    ]
@@ -22642,7 +22701,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:74c89fde-4677-4b10-b706-43f45065e8e4",
-   "order": 903,
+   "order": 901,
    "regions": [
     "US"
    ]
@@ -22672,7 +22731,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:55c29391-7472-4e4d-a26f-2f38c7efc55e",
-   "order": 904,
+   "order": 902,
    "regions": [
     "US"
    ]
@@ -22702,7 +22761,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:0774f31a-26bd-433d-bc51-3d4bbb820b0d",
-   "order": 905,
+   "order": 903,
    "regions": [
     "US"
    ]
@@ -22732,7 +22791,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:88cb681d-481d-4dfd-b2b1-e0f3f2cc4b48",
-   "order": 906,
+   "order": 904,
    "regions": [
     "US"
    ]
@@ -22766,7 +22825,7 @@
    ],
    "domain": "",
    "job_id": "simplify:5d7f71ac-5019-4377-9a96-d95b20a6befe",
-   "order": 907,
+   "order": 905,
    "regions": [
     "US"
    ]
@@ -22796,7 +22855,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:1b59e09e-ab8d-40f0-ab29-f6a0a5ad3ade",
-   "order": 908,
+   "order": 906,
    "regions": [
     "US"
    ]
@@ -22826,7 +22885,7 @@
    ],
    "domain": "bytedance.com",
    "job_id": "simplify:1ec0a2b6-2cc9-4667-b452-854d4f0c6865",
-   "order": 909,
+   "order": 907,
    "regions": [
     "US"
    ]
@@ -22858,7 +22917,7 @@
    ],
    "domain": "",
    "job_id": "simplify:1497c112-6957-44c5-8912-4b7a454cc4ff",
-   "order": 910,
+   "order": 908,
    "regions": [
     "US",
     "Remote"
@@ -22892,7 +22951,7 @@
    ],
    "domain": "",
    "job_id": "simplify:96ffbc65-720f-4b45-965f-6ddc2b4a4207",
-   "order": 911,
+   "order": 909,
    "regions": [
     "US",
     "Remote"
