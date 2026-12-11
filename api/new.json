@@ -1,18 +1,229 @@
 {
- "generated_at": "2026-12-09T12:15:07.133918+00:00",
+ "generated_at": "2026-12-10T14:58:11.771813+00:00",
  "first_run": false,
- "count": 11,
+ "count": 17,
  "jobs": [
+  {
+   "company": "Microsoft",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Research Intern - Quantum Error Correction",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557132215",
+   "posted_at": "2026-12-10T02:16:38+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "microsoft.com",
+   "job_id": "simplify:eebe6729-f113-46e2-9fef-3bef819df55d",
+   "order": 0,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Qualcomm",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "GPU Formal Engineer Intern - 6 months",
+   "location": "Cambridge, UK",
+   "url": "https://qualcomm.eightfold.ai/careers/job/446722595202",
+   "posted_at": "2026-12-09T23:12:30+00:00",
+   "department": "Hardware",
+   "confidence": "medium",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "qualcomm.com",
+   "job_id": "simplify:63fc484e-86ea-4f66-8c1c-8d0bc35a2367",
+   "order": 1,
+   "regions": [
+    "UK"
+   ]
+  },
+  {
+   "company": "Qualcomm",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "GPU Emulation Engineer Intern",
+   "location": "Cambridge, UK",
+   "url": "https://qualcomm.eightfold.ai/careers/job/446722594015",
+   "posted_at": "2026-12-09T23:12:29+00:00",
+   "department": "Hardware",
+   "confidence": "medium",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "qualcomm.com",
+   "job_id": "simplify:9ec9e140-65cb-43c4-9659-3104bcc247c2",
+   "order": 2,
+   "regions": [
+    "UK"
+   ]
+  },
+  {
+   "company": "Meta",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Research Scientist Intern - Display Optics & Photonics",
+   "location": "Redmond, WA",
+   "url": "https://www.metacareers.com/jobs/1816476056131136",
+   "posted_at": "2026-12-09T23:06:12+00:00",
+   "department": "Hardware",
+   "confidence": "medium",
+   "match": [
+    "simplify-research-title"
+   ],
+   "phd": false,
+   "degrees": [],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "meta.com",
+   "job_id": "simplify:332118b6-4ccc-4c36-b28b-8465c86b49d2",
+   "order": 3,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Meta",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Research Scientist Intern - Image Sensor Design and Characterization",
+   "location": "Redmond, WA",
+   "url": "https://www.metacareers.com/jobs/2317716962106354",
+   "posted_at": "2026-12-09T23:06:11+00:00",
+   "department": "Hardware",
+   "confidence": "medium",
+   "match": [
+    "simplify-research-title"
+   ],
+   "phd": false,
+   "degrees": [],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "meta.com",
+   "job_id": "simplify:c855c088-a2d1-473c-9f10-18d9a6f70537",
+   "order": 4,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Meta",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Research Scientist Intern - Optical System Researcher",
+   "location": "Redmond, WA",
+   "url": "https://www.metacareers.com/jobs/1837238490757659",
+   "posted_at": "2026-12-09T23:06:08+00:00",
+   "department": "Hardware",
+   "confidence": "medium",
+   "match": [
+    "simplify-research-title"
+   ],
+   "phd": false,
+   "degrees": [],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "meta.com",
+   "job_id": "simplify:5e6cafd3-a1a2-4f1c-9f06-7c62395d6fd5",
+   "order": 5,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Keysight Technologies",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Machine Learning Engineer Intern",
+   "location": "Loveland, CO, Santa Rosa, CA",
+   "url": "https://jobs.keysight.com/jobs/60402?icims=1&lang=en-us",
+   "posted_at": "2026-12-09T19:55:00+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:52f72a48-3ed6-45c7-8159-03f48bdb619c",
+   "order": 6,
+   "regions": [
+    "US"
+   ]
+  },
   {
    "company": "Samsung Research America",
    "tier": "other",
    "ats": "simplify",
    "source": "simplify",
    "kind": "discovery",
-   "title": "Machine Learning Research Engineer Intern - AI Agent Security",
-   "location": "Mountain View, CA",
-   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
-   "posted_at": "2026-12-09T00:32:28+00:00",
+   "title": "Wireless Connectivity & AI Incubation Research Intern",
+   "location": "Plano, TX",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002",
+   "posted_at": "2026-12-09T19:34:17+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
@@ -22,7 +233,6 @@
    ],
    "phd": true,
    "degrees": [
-    "Master's",
     "PhD"
    ],
    "sponsorship": "Other",
@@ -30,216 +240,8 @@
     "Summer 2027"
    ],
    "domain": "",
-   "job_id": "simplify:8383d2e6-d632-42ce-a63a-7b25c42295fd",
-   "order": 0,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "TikTok",
-   "tier": "bigtech",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "blindspot",
-   "title": "Data Scientist Intern - PhD",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7714184011961010437",
-   "posted_at": "2026-12-09T00:11:23+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd"
-   ],
-   "phd": true,
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "bytedance.com",
-   "job_id": "simplify:f01e3af2-afc9-4015-a06e-876e5f8cf4bb",
-   "order": 1,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Meta",
-   "tier": "bigtech",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "blindspot",
-   "title": "Research Scientist Intern - Eye Tracking and Health - PhD",
-   "location": "Redmond, WA",
-   "url": "https://www.metacareers.com/jobs/2406739783423460",
-   "posted_at": "2026-12-09T00:04:36+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-research-title"
-   ],
-   "phd": false,
-   "degrees": [],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "meta.com",
-   "job_id": "simplify:712a5c64-601f-478b-ad71-6f88d2efce3b",
-   "order": 2,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Meta",
-   "tier": "bigtech",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "blindspot",
-   "title": "Research Scientist Intern - Exocentric-to-Egocentric Video Generation - PhD",
-   "location": "Burlingame, CA",
-   "url": "https://www.metacareers.com/jobs/1700962954937243",
-   "posted_at": "2026-12-09T00:04:35+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-research-title"
-   ],
-   "phd": false,
-   "degrees": [],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "meta.com",
-   "job_id": "simplify:b0e87a85-6902-4d73-a900-815642d8b331",
-   "order": 3,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Waymo",
-   "tier": "bigtech",
-   "ats": "greenhouse",
-   "domain": "waymo.com",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
-   "location": "Mountain View, California; Mountain View (US-MTV-EMF680)",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
-   "posted_at": "2026-12-08T15:02:42-05:00",
-   "department": "Pipeline (N/A)",
-   "confidence": "medium",
-   "match": [
-    "title-research"
-   ],
-   "phd": false,
-   "job_id": "greenhouse:waymo:8464008",
-   "order": 4,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Innovative Defense Technologies",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "AI Software Engineer Intern",
-   "location": "Mt Laurel Township, NJ, Arlington County, Arlington, VA",
-   "url": "https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq",
-   "posted_at": "2026-12-08T14:35:34+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "",
-   "job_id": "simplify:9c3d3213-3eba-47c4-9000-37fafadf40b9",
-   "order": 5,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Innovative Defense Technologies",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "AI Software Engineer Intern",
-   "location": "Mt Laurel Township, NJ, Arlington County, Arlington, VA",
-   "url": "https://idtus.pinpointhq.com/en/postings/f2e5c34f-0544-477e-9424-ba1f6062a6c0?ats=pinpointhq",
-   "posted_at": "2026-12-08T14:29:47+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "",
-   "job_id": "simplify:f251118b-b435-4771-8b8d-36e6a60e6b39",
-   "order": 6,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "NVIDIA",
-   "tier": "bigtech",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "blindspot",
-   "title": "Research Intern - Monai-Physio",
-   "location": "Durham, NC",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436",
-   "posted_at": "2026-12-08T00:00:00+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd"
-   ],
-   "phd": true,
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "domain": "nvidia.com",
-   "job_id": "simplify:baff9cfe-e20f-4d09-a6fd-3ae6f3e514e3",
-   "order": 10,
+   "job_id": "simplify:f7a37784-1d09-4a99-a4df-7ab1f0614aff",
+   "order": 7,
    "regions": [
     "US"
    ]
@@ -251,56 +253,32 @@
    "domain": "microsoft.com",
    "source": "ats",
    "kind": "tracked",
-   "title": "AV Producer INTERN",
-   "location": "India, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114754",
-   "posted_at": "2026-12-04T06:39:19+00:00",
-   "department": "HR Group",
-   "confidence": "medium",
-   "match": [
-    "body-research-role"
-   ],
-   "phd": false,
-   "job_id": "eightfold:microsoft.com:1970393557114754",
-   "order": 24,
-   "regions": [
-    "Asia"
-   ]
-  },
-  {
-   "company": "Wayve",
-   "tier": "startup",
-   "ats": "ashby",
-   "domain": "wayve.ai",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "Research Scientist Intern - Reward Models & Reinforcement Learning",
-   "location": "London, United Kingdom",
-   "url": "https://jobs.ashbyhq.com/wayve/05c6e89d-7e3f-4674-a0ba-ba3e151441fc",
-   "posted_at": "2026-10-15T12:12:51.085+00:00",
-   "department": "Simulation, Evaluation, Validation",
+   "title": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557132052",
+   "posted_at": "2026-12-09T19:16:21+00:00",
+   "department": "Cloud + AI",
    "confidence": "high",
    "match": [
-    "ats-intern-flag",
     "title-strong"
    ],
    "phd": true,
-   "job_id": "ashby:wayve:05c6e89d-7e3f-4674-a0ba-ba3e151441fc",
-   "order": 512,
+   "job_id": "eightfold:microsoft.com:1970393557132052",
+   "order": 8,
    "regions": [
-    "UK"
+    "US"
    ]
   },
   {
-   "company": "Symbotic",
+   "company": "Rivian",
    "tier": "other",
    "ats": "simplify",
    "source": "simplify",
    "kind": "discovery",
-   "title": "Machine Learning Operations Intern",
-   "location": "Wilmington, MA",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202",
-   "posted_at": "2026-10-08T00:00:00+00:00",
+   "title": "Research Park Intern - ML AI Motor Controls Algorithm",
+   "location": "Champaign, IL",
+   "url": "https://careers.rivian.com/jobs/40046?icims=1&lang=en-us",
+   "posted_at": "2026-12-09T15:49:00+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
@@ -315,11 +293,246 @@
    ],
    "sponsorship": "Other",
    "terms": [
-    "Summer 2026"
+    "Spring 2027"
    ],
    "domain": "",
-   "job_id": "simplify:9513d076-0116-4b22-94c4-85a429e7e9de",
-   "order": 593,
+   "job_id": "simplify:e41ca93a-e981-4dcc-8989-ab38c30d3d53",
+   "order": 9,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Multiverse Computing",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Machine Learning Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "url": "https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern?ats=teamtailor",
+   "posted_at": "2026-12-09T13:14:44+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:9ac7ca06-45e2-4824-b7c8-08492cba8146",
+   "order": 10,
+   "regions": [
+    "Canada"
+   ]
+  },
+  {
+   "company": "ASML",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Algorithm/Deep Learning Intern",
+   "location": "San Jose, CA",
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297",
+   "posted_at": "2026-12-09T00:00:00+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:509a5b70-21c3-4e5a-b201-8d49361382bb",
+   "order": 15,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "General Motors",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Summer Intern - Research and Development - Connected Experience and Agentic Systems Research",
+   "location": "Warren, MI",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575",
+   "posted_at": "2026-12-09T00:00:00+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:8f7a152e-df8a-4c50-b1b2-54907d40b0ee",
+   "order": 16,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Goaly",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "AI Research Scientist Intern",
+   "location": "Palo Alto, CA",
+   "url": "https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application?embed=true",
+   "posted_at": "2026-12-09T00:00:00+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:533ac937-f6eb-4331-9a4f-0831a3f73f57",
+   "order": 17,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Persona AI",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Perception Engineer Intern",
+   "location": "Houston, TX, Pensacola, FL",
+   "url": "https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true",
+   "posted_at": "2026-12-09T00:00:00+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Spring 2027",
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:c4a06386-3bb3-43fb-9952-3b64ef117cc6",
+   "order": 18,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "The Aerospace Corporation",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Machine Learning Engineering Intern",
+   "location": "Colorado Springs, CO, El Segundo, CA",
+   "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Machine-Learning-Engineering-Graduate-Intern_R016432",
+   "posted_at": "2026-09-09T00:00:00+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:d4635072-e119-4baf-b36e-a727b1f20c52",
+   "order": 718,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Persona AI",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Machine Learning Intern - Manipulation",
+   "location": "Houston, TX",
+   "url": "https://jobs.ashbyhq.com/persona.ai/ed9a7425-9798-471e-b46a-fefd59570630/application?embed=true",
+   "posted_at": "2026-07-31T22:26:19+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:24255193-3808-4715-852f-52963f5a98c1",
+   "order": 835,
    "regions": [
     "US"
    ]
