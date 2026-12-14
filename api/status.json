@@ -1,48 +1,48 @@
 {
- "generated_at": "2026-12-12T15:16:14.033760+00:00",
+ "generated_at": "2026-12-13T14:02:42.770450+00:00",
  "scanned_labs": 110,
- "scanned_jobs": 8482,
+ "scanned_jobs": 8473,
  "by_kind": {
-  "blindspot": 384,
-  "discovery": 359,
-  "tracked": 179,
+  "blindspot": 383,
+  "discovery": 355,
+  "tracked": 178,
   "evergreen": 26
  },
- "total_listings": 948,
- "matched": 179,
+ "total_listings": 942,
+ "matched": 178,
  "off_board_file": 6,
  "evergreen": 26,
  "xposts": 21,
- "discover": 743,
+ "discover": 738,
  "simplify": {
   "season": "Summer2027",
   "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
   "tried": [
-   "Summer2027: 5044 live",
+   "Summer2027: 5041 live",
    "Summer2028: HTTP 404",
-   "Summer2026: 5044 live"
+   "Summer2026: 5041 live"
   ],
   "newest_entry_age_days": 0,
   "stale": false,
-  "total": 18050,
-  "active": 5044,
-  "phd": 1341,
-  "blindspot": 384,
-  "discovery": 474,
-  "dropped_tracked": 78,
-  "dropped_category": 390,
+  "total": 17987,
+  "active": 5041,
+  "phd": 1336,
+  "blindspot": 383,
+  "discovery": 470,
+  "dropped_tracked": 77,
+  "dropped_category": 391,
   "dropped_excluded": 15,
   "by_title": 109,
-  "discovery_after_title_filter": 359
+  "discovery_after_title_filter": 355
  },
- "new": 10,
+ "new": 0,
  "by_lab": [
   {
    "lab": "Microsoft / MSR",
    "ats": "eightfold",
    "slug": "apply.careers.microsoft.com/microsoft.com",
-   "postings": 97,
-   "matched": 74,
+   "postings": 96,
+   "matched": 73,
    "evergreen": 0,
    "error": null
   },
@@ -50,7 +50,7 @@
    "lab": "Waymo",
    "ats": "greenhouse",
    "slug": "waymo",
-   "postings": 332,
+   "postings": 333,
    "matched": 36,
    "evergreen": 0,
    "error": null
@@ -410,7 +410,7 @@
    "lab": "OpenAI",
    "ats": "ashby",
    "slug": "openai",
-   "postings": 905,
+   "postings": 904,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -428,7 +428,7 @@
    "lab": "CoreWeave",
    "ats": "greenhouse",
    "slug": "coreweave",
-   "postings": 331,
+   "postings": 330,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -446,7 +446,7 @@
    "lab": "Cohere",
    "ats": "ashby",
    "slug": "cohere",
-   "postings": 116,
+   "postings": 117,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -527,7 +527,7 @@
    "lab": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "postings": 84,
+   "postings": 83,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -731,15 +731,6 @@
    "error": null
   },
   {
-   "lab": "Dexterity",
-   "ats": "lever",
-   "slug": "dexterity",
-   "postings": 10,
-   "matched": 0,
-   "evergreen": 0,
-   "error": null
-  },
-  {
    "lab": "Twelve Labs",
    "ats": "ashby",
    "slug": "twelve-labs",
@@ -851,6 +842,15 @@
    "lab": "Reka AI",
    "ats": "ashby",
    "slug": "reka",
+   "postings": 3,
+   "matched": 0,
+   "evergreen": 0,
+   "error": null
+  },
+  {
+   "lab": "Dexterity",
+   "ats": "lever",
+   "slug": "dexterity",
    "postings": 3,
    "matched": 0,
    "evergreen": 0,
@@ -974,7 +974,7 @@
    "postings": null,
    "matched": 0,
    "evergreen": 0,
-   "error": "ValueError: http 429 on 'research residency'",
+   "error": "ValueError: http 429 on 'research intern'",
    "carried": 0
   },
   {
@@ -1073,7 +1073,6 @@
   "Nous Research",
   "PolyAI",
   "Apollo Research",
-  "Dexterity",
   "Twelve Labs",
   "Pinecone",
   "Nabla",
@@ -1087,6 +1086,7 @@
   "Inflection AI",
   "Poolside",
   "Reka AI",
+  "Dexterity",
   "deepset",
   "Imbue",
   "Liquid AI",
@@ -1117,7 +1117,7 @@
    "lab": "NVIDIA",
    "ats": "workday",
    "slug": "nvidia.wd5.myworkdayjobs.com/nvidia/NVIDIAExternalCareerSite",
-   "error": "ValueError: http 429 on 'research residency'"
+   "error": "ValueError: http 429 on 'research intern'"
   },
   {
    "lab": "Adobe",
