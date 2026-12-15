@@ -5,7 +5,14 @@
   <link rel="alternate" href="https://phd-intern-board.github.io/"/>
   <link rel="self" href="https://phd-intern-board.github.io/feed.xml"/>
   <id>https://phd-intern-board.github.io/</id>
-  <updated>2026-12-11T23:47:14+00:00</updated>
+  <updated>2026-12-14T00:00:00+00:00</updated>
+  <entry>
+    <title>HoYoverse &#8212; Pretraining Infrastructure Researcher Intern</title>
+    <link rel="alternate" href="https://jobs.ashbyhq.com/hoyoverse/1d684f49-4b83-4b89-8c4e-64ae3e972694/application?embed=true"/>
+    <id>urn:phd-intern-board:simplify:3fb26f07-010e-4bee-a7c3-f7ffe02b8fe3</id>
+    <updated>2026-12-14T00:00:00+00:00</updated>
+    <summary>Mountain View, CA · Other · PhD</summary>
+  </entry>
   <entry>
     <title>Meta &#8212; Research Scientist Intern - Machine Perception for Input and Interaction</title>
     <link rel="alternate" href="https://www.metacareers.com/jobs/1129574636745960"/>
@@ -294,13 +301,6 @@
     <summary>Palo Alto, CA · Other · PhD</summary>
   </entry>
   <entry>
-    <title>Persona AI &#8212; Perception Engineer Intern</title>
-    <link rel="alternate" href="https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true"/>
-    <id>urn:phd-intern-board:simplify:c4a06386-3bb3-43fb-9952-3b64ef117cc6</id>
-    <updated>2026-12-09T00:00:00+00:00</updated>
-    <summary>Houston, TX, Pensacola, FL · Other · PhD</summary>
-  </entry>
-  <entry>
     <title>Waymo &#8212; 2027 Summer Intern, BS/MS, Machine Learning Engineer</title>
     <link rel="alternate" href="https://careers.withwaymo.com/jobs?gh_jid=8464008"/>
     <id>urn:phd-intern-board:greenhouse:waymo:8464008</id>
@@ -341,13 +341,6 @@
     <id>urn:phd-intern-board:lever:woven-by-toyota:11749443-9b77-4ab9-8f88-3a60a73fcbcd</id>
     <updated>2026-12-08T00:07:08.235000+00:00</updated>
     <summary>Palo Alto, CA · Big tech</summary>
-  </entry>
-  <entry>
-    <title>NVIDIA &#8212; Research Intern - Monai-Physio</title>
-    <link rel="alternate" href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436"/>
-    <id>urn:phd-intern-board:simplify:baff9cfe-e20f-4d09-a6fd-3ae6f3e514e3</id>
-    <updated>2026-12-08T00:00:00+00:00</updated>
-    <summary>Durham, NC · Big tech · PhD</summary>
   </entry>
   <entry>
     <title>XPENG Motors &#8212; Research Scientist Intern - Multiple Teams</title>
@@ -425,5 +418,12 @@
     <id>urn:phd-intern-board:simplify:a6f10414-dfbf-4fec-8640-f1df227b5458</id>
     <updated>2026-12-05T10:50:32+00:00</updated>
     <summary>NYC · Other · PhD</summary>
+  </entry>
+  <entry>
+    <title>Microsoft &#8212; Research Intern - AI System Architecture Modeling and Performance</title>
+    <link rel="alternate" href="https://apply.careers.microsoft.com/careers/job/1970393557115280"/>
+    <id>urn:phd-intern-board:simplify:ef8a61f9-888f-4e90-8516-8ee777851b21</id>
+    <updated>2026-12-04T23:21:02+00:00</updated>
+    <summary>Redmond, WA, Hillsboro, OR · Big tech · PhD</summary>
   </entry>
 </feed>

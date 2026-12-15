@@ -1,6 +1,74 @@
 {
- "generated_at": "2026-12-13T14:02:42.770450+00:00",
+ "generated_at": "2026-12-14T15:09:04.188550+00:00",
  "first_run": false,
- "count": 0,
- "jobs": []
+ "count": 2,
+ "jobs": [
+  {
+   "company": "HoYoverse",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Pretraining Infrastructure Researcher Intern",
+   "location": "Mountain View, CA",
+   "url": "https://jobs.ashbyhq.com/hoyoverse/1d684f49-4b83-4b89-8c4e-64ae3e972694/application?embed=true",
+   "posted_at": "2026-12-14T00:00:00+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:3fb26f07-010e-4bee-a7c3-f7ffe02b8fe3",
+   "order": 0,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "KLA",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
+   "location": "Ann Arbor, MI",
+   "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1",
+   "posted_at": "2026-12-03T00:00:00+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:e7f13c8a-30d0-4e52-be93-affb13d42604",
+   "order": 79,
+   "regions": [
+    "US"
+   ]
+  }
+ ]
 }
