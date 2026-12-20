@@ -1,48 +1,48 @@
 {
- "generated_at": "2026-12-19T05:53:11.198019+00:00",
+ "generated_at": "2026-12-20T05:49:40.072040+00:00",
  "scanned_labs": 110,
- "scanned_jobs": 8392,
+ "scanned_jobs": 8385,
  "by_kind": {
-  "discovery": 388,
-  "blindspot": 393,
-  "tracked": 186,
+  "discovery": 391,
+  "blindspot": 391,
+  "tracked": 184,
   "evergreen": 26
  },
- "total_listings": 993,
- "matched": 186,
+ "total_listings": 992,
+ "matched": 184,
  "off_board_file": 6,
  "evergreen": 26,
  "xposts": 21,
- "discover": 781,
+ "discover": 782,
  "simplify": {
   "season": "Summer2027",
   "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
   "tried": [
-   "Summer2027: 5155 live",
+   "Summer2027: 5154 live",
    "Summer2028: HTTP 404",
-   "Summer2026: 5155 live"
+   "Summer2026: 5154 live"
   ],
   "newest_entry_age_days": 0,
   "stale": false,
-  "total": 18365,
-  "active": 5155,
-  "phd": 1379,
-  "blindspot": 393,
-  "discovery": 513,
+  "total": 18311,
+  "active": 5154,
+  "phd": 1381,
+  "blindspot": 391,
+  "discovery": 515,
   "dropped_tracked": 64,
-  "dropped_category": 394,
-  "dropped_excluded": 15,
+  "dropped_category": 395,
+  "dropped_excluded": 16,
   "by_title": 109,
-  "discovery_after_title_filter": 388
+  "discovery_after_title_filter": 391
  },
- "new": 14,
+ "new": 4,
  "by_lab": [
   {
    "lab": "Microsoft / MSR",
    "ats": "eightfold",
    "slug": "apply.careers.microsoft.com/microsoft.com",
-   "postings": 106,
-   "matched": 83,
+   "postings": 104,
+   "matched": 81,
    "evergreen": 0,
    "error": null
   },
@@ -50,7 +50,7 @@
    "lab": "Waymo",
    "ats": "greenhouse",
    "slug": "waymo",
-   "postings": 314,
+   "postings": 312,
    "matched": 31,
    "evergreen": 0,
    "error": null
@@ -209,19 +209,19 @@
    "error": null
   },
   {
-   "lab": "Tenstorrent",
-   "ats": "greenhouse",
-   "slug": "tenstorrent",
+   "lab": "1X",
+   "ats": "ashby",
+   "slug": "1x",
    "postings": 141,
    "matched": 1,
    "evergreen": 0,
    "error": null
   },
   {
-   "lab": "1X",
-   "ats": "ashby",
-   "slug": "1x",
-   "postings": 140,
+   "lab": "Tenstorrent",
+   "ats": "greenhouse",
+   "slug": "tenstorrent",
+   "postings": 141,
    "matched": 1,
    "evergreen": 0,
    "error": null
@@ -401,7 +401,7 @@
    "lab": "OpenAI",
    "ats": "ashby",
    "slug": "openai",
-   "postings": 908,
+   "postings": 906,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -443,15 +443,6 @@
    "error": null
   },
   {
-   "lab": "Lambda",
-   "ats": "ashby",
-   "slug": "lambda",
-   "postings": 117,
-   "matched": 0,
-   "evergreen": 0,
-   "error": null
-  },
-  {
    "lab": "Figure AI",
    "ats": "greenhouse",
    "slug": "figureai",
@@ -461,10 +452,19 @@
    "error": null
   },
   {
+   "lab": "Lambda",
+   "ats": "ashby",
+   "slug": "lambda",
+   "postings": 116,
+   "matched": 0,
+   "evergreen": 0,
+   "error": null
+  },
+  {
    "lab": "Cerebras",
    "ats": "ashby",
    "slug": "cerebras",
-   "postings": 107,
+   "postings": 109,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -509,7 +509,7 @@
    "lab": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "postings": 88,
+   "postings": 87,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -563,7 +563,7 @@
    "lab": "Thinking Machines Lab",
    "ats": "ashby",
    "slug": "thinkingmachines",
-   "postings": 54,
+   "postings": 53,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -635,7 +635,7 @@
    "lab": "Dust",
    "ats": "ashby",
    "slug": "dust",
-   "postings": 30,
+   "postings": 29,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -1042,8 +1042,8 @@
   "Harvey",
   "Applied Intuition",
   "Cohere",
-  "Lambda",
   "Figure AI",
+  "Lambda",
   "Cerebras",
   "Faculty",
   "Fireworks AI",

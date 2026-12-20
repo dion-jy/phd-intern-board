@@ -1,48 +1,18 @@
 {
- "generated_at": "2026-12-19T05:53:11.198019+00:00",
+ "generated_at": "2026-12-20T05:49:40.072040+00:00",
  "first_run": false,
- "count": 14,
+ "count": 4,
  "jobs": [
   {
-   "company": "Redwood Research",
-   "tier": "research-org",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "Empirical Research Intern",
-   "location": "Berkeley, CA",
-   "url": "https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24/application?embed=true",
-   "posted_at": "2026-12-19T00:00:00+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-research-title",
-    "ats-intern-flag",
-    "title-strong"
-   ],
-   "phd": false,
-   "degrees": [],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "redwoodresearch.org",
-   "job_id": "simplify:860eb396-9db2-4e40-bdff-8096c0e54d00",
-   "order": 0,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Amii",
+   "company": "Tencent",
    "tier": "other",
    "ats": "simplify",
    "source": "simplify",
    "kind": "discovery",
-   "title": "Machine Learning Resident",
-   "location": "Edmonton, AB, Canada",
-   "url": "https://amii.bamboohr.com/careers/260/",
-   "posted_at": "2026-12-18T23:52:33+00:00",
+   "title": "Game Research & Development Intern - Engine Research",
+   "location": "LA",
+   "url": "https://tencent.wd1.myworkdayjobs.com/Lightspeed/job/US-California-Los-Angeles/Game-Research---Development-Intern--Engine-Research_R107344",
+   "posted_at": "2026-07-04T12:10:05+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
@@ -60,267 +30,22 @@
     "N/A"
    ],
    "domain": "",
-   "job_id": "simplify:d8f44911-141b-45df-a041-66f2a9f45c8c",
-   "order": 1,
+   "job_id": "simplify:ba133a6e-7d68-423a-a0ab-6235909272c2",
+   "order": 902,
    "regions": [
-    "Canada"
+    "Other"
    ]
   },
   {
-   "company": "Microsoft",
-   "tier": "bigtech",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "blindspot",
-   "title": "Research Intern - AI Systems Architecture & Codesign",
-   "location": "Redmond, WA, Mountain View, CA, United States",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
-   "posted_at": "2026-12-18T23:08:05+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd"
-   ],
-   "phd": true,
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "domain": "microsoft.com",
-   "job_id": "simplify:22c02111-66d4-4c24-be22-fafb2a54702d",
-   "order": 2,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Microsoft / MSR",
-   "tier": "bigtech",
-   "ats": "eightfold",
-   "domain": "microsoft.com",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "Research Intern - AI Systems Architecture & Codesign",
-   "location": "United States, California, Mountain View; United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
-   "posted_at": "2026-12-18T21:38:17+00:00",
-   "department": "Cloud + AI",
-   "confidence": "high",
-   "match": [
-    "title-strong"
-   ],
-   "phd": true,
-   "job_id": "eightfold:microsoft.com:1970393557140508",
-   "order": 3,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Meta",
-   "tier": "bigtech",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "blindspot",
-   "title": "Research Scientist Intern - AI & Compute Foundation, MTIA Software",
-   "location": "London, UK",
-   "url": "https://www.metacareers.com/jobs/2700681457060166",
-   "posted_at": "2026-12-18T20:04:53+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-research-title"
-   ],
-   "phd": false,
-   "degrees": [],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "meta.com",
-   "job_id": "simplify:2f6f127b-87d3-4adf-b690-05c5073c044b",
-   "order": 4,
-   "regions": [
-    "UK"
-   ]
-  },
-  {
-   "company": "Apple",
-   "tier": "bigtech",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "blindspot",
-   "title": "Data Science Intern - Data Science and Evaluation Methods, Siri Agentic Evaluation",
-   "location": "Cambridge, UK",
-   "url": "https://jobs.apple.com/en-us/details/200701681",
-   "posted_at": "2026-12-18T19:43:39+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd"
-   ],
-   "phd": true,
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "apple.com",
-   "job_id": "simplify:0a71cee1-35ea-4696-92a7-8b1c89978336",
-   "order": 5,
-   "regions": [
-    "UK"
-   ]
-  },
-  {
-   "company": "Tanium",
+   "company": "Tencent",
    "tier": "other",
    "ats": "simplify",
    "source": "simplify",
    "kind": "discovery",
-   "title": "AI Data Scientist Intern",
-   "location": "Emeryville, CA, Durham, NC",
-   "url": "https://job-boards.greenhouse.io/tanium/jobs/8176472",
-   "posted_at": "2026-12-18T18:31:14+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "domain": "",
-   "job_id": "simplify:f60e2f00-5b07-427a-8810-4ffc0b4eaade",
-   "order": 6,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Corsair",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "Data Scientist Intern",
-   "location": "Milpitas, CA",
-   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9079",
-   "posted_at": "2026-12-18T10:13:58+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD",
-    "Associate's"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "domain": "",
-   "job_id": "simplify:9e8602fa-8c9f-4878-bc04-c061f5c164b7",
-   "order": 7,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Corsair",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "Data Scientist Intern",
-   "location": "Milpitas, CA",
-   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9062",
-   "posted_at": "2026-12-18T10:13:58+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD",
-    "Associate's"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "domain": "",
-   "job_id": "simplify:6e8e85a9-629d-4383-a967-a5e3b0a49d18",
-   "order": 8,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Netflix",
-   "tier": "bigtech",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "blindspot",
-   "title": "Internet Measurement Research Intern - Openconnect Edge & Traffic Control",
-   "location": "LA, Los Gatos, CA",
-   "url": "https://explore.jobs.netflix.net/careers/job/790320171999",
-   "posted_at": "2026-12-18T00:06:44+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd"
-   ],
-   "phd": true,
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "domain": "netflix.com",
-   "job_id": "simplify:5b8f718b-3ea3-4d5e-ab10-cbb4d63bb461",
-   "order": 11,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Accenture",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "AI/ML Computational Scientist Intern",
-   "location": "Boston, MA, Seattle, WA, Orlando, FL, Houston, TX, Nashville, TN, SF, Austin, TX, Detroit, MI, Cleveland, OH, LA, Miami, FL, Morristown, NJ, Dallas, TX, Raleigh, NC, Redmond, WA, Philadelphia, PA, Chicago, IL, Charlotte, NC, Arlington County, Arlington, VA, St. Louis, MO, Milwaukee, WI, Carmel, IN, Pittsburgh, PA, Sacramento, CA, Walnut Creek, CA, Kirkland, WA, Albany, NY, Scottsdale, AZ, Columbus, OH, Hartford, CT, Oklahoma City, OK, NYC, Minneapolis, MN, Denver, CO, Mountain View, CA, Atlanta, GA, San Diego, CA, St. Petersburg, FL, Cincinnati, OH, Overland Park, KS",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863",
-   "posted_at": "2026-12-18T00:00:00+00:00",
+   "title": "Game Research & Development Intern - Engine Research",
+   "location": "Bellevue, WA",
+   "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/Game-Research---Development-Intern--Engine-Research_R107363-1",
+   "posted_at": "2026-07-04T11:52:06+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
@@ -338,86 +63,22 @@
     "N/A"
    ],
    "domain": "",
-   "job_id": "simplify:f34f90af-3f20-47ef-9534-ab43010de95f",
-   "order": 12,
+   "job_id": "simplify:ebfbd4aa-1575-4433-ae61-19d71eac1f5d",
+   "order": 903,
    "regions": [
     "US"
    ]
   },
   {
-   "company": "Genentech",
+   "company": "Tencent",
    "tier": "other",
    "ats": "simplify",
    "source": "simplify",
    "kind": "discovery",
-   "title": "Summer Intern: AI for Biology and Translation",
-   "location": "SF",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770",
-   "posted_at": "2026-12-18T00:00:00+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "domain": "",
-   "job_id": "simplify:c0cbdd1a-a4c0-4ad9-8772-81c627e30e06",
-   "order": 13,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "General Motors",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "Machine Learning Intern - Autonomous Vehicles - Software Validation",
-   "location": "Sunnyvale, CA",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649",
-   "posted_at": "2026-10-05T00:00:00+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "domain": "",
-   "job_id": "simplify:a251a7a4-2be2-4567-8c27-fe56f705f40e",
-   "order": 677,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Epic Games",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "Machine Learning Intern - Special Projects - Epic Research Group",
-   "location": "London, UK",
-   "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
-   "posted_at": "2026-08-07T22:28:03+00:00",
+   "title": "Game Research & Development Intern - Engine Research",
+   "location": "Bellevue, WA",
+   "url": "https://tencent.wd1.myworkdayjobs.com/Lightspeed/job/US-Washington-Bellevue/Game-Research---Development-Intern--Engine-Research_R107363",
+   "posted_at": "2026-07-04T11:38:01+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
@@ -432,14 +93,46 @@
    ],
    "sponsorship": "Other",
    "terms": [
-    "Summer 2026",
-    "Summer 2027"
+    "N/A"
    ],
    "domain": "",
-   "job_id": "simplify:8d32ce9d-b2f0-4126-8727-69bbd17e3c2e",
-   "order": 827,
+   "job_id": "simplify:f975268a-bc73-4167-8e73-024443cbc1f2",
+   "order": 904,
    "regions": [
-    "UK"
+    "US"
+   ]
+  },
+  {
+   "company": "Tencent",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Game Research & Development Intern - Engine Research",
+   "location": "LA",
+   "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Los-Angeles/Game-Research---Development-Intern--Engine-Research_R107344-1",
+   "posted_at": "2026-06-27T11:00:22+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:6e53b9de-07c4-4545-b612-707fca641b88",
+   "order": 913,
+   "regions": [
+    "Other"
    ]
   }
  ]
