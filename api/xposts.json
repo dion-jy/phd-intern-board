@@ -1,13 +1,24 @@
 {
- "generated_at": "2026-12-23T06:49:24.615879+00:00",
- "count": 21,
+ "generated_at": "2026-12-24T06:57:26.388355+00:00",
+ "count": 22,
  "stats": {
-  "listed": 21,
+  "listed": 22,
   "fetched": 0,
-  "from_cache": 21,
+  "from_cache": 22,
   "failed": 0
  },
  "posts": [
+  {
+   "id": "2135774942180630568",
+   "author": "chenyangqi1",
+   "author_name": "chenyangqi",
+   "posted": "2026-12-23",
+   "text": "We are looking for Student Researchers to join our team at Google (Mountain View) this Spring/Summer 2027!\n\nOur team works on multimedia generative models, agentic vision and multimodal frameworks, and vision-language model adaptation. \nWe are specifically looking for PhD…",
+   "links": [],
+   "post_url": "https://x.com/chenyangqi1/status/2135774942180630568",
+   "avatar": "",
+   "note": "On the board below as Student Researcher (Google)"
+  },
   {
    "id": "2131021363666374711",
    "author": "maxhkw",
