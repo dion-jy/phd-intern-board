@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-24T06:57:26.388355+00:00",
+ "generated_at": "2026-12-25T07:18:28.104649+00:00",
  "first_run": false,
- "count": 13,
+ "count": 10,
  "jobs": [
   {
-   "company": "Intuitive Surgical",
+   "company": "Amii",
    "tier": "other",
    "ats": "simplify",
    "source": "simplify",
    "kind": "discovery",
-   "title": "AI Research Intern",
-   "location": "Sunnyvale, CA",
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000168821019",
-   "posted_at": "2026-12-24T00:34:05+00:00",
+   "title": "Machine Learning Resident",
+   "location": "Calgary, AB, Canada",
+   "url": "https://amii.bamboohr.com/careers/266/",
+   "posted_at": "2026-12-25T00:08:34+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
     "simplify-degrees-phd",
     "ats-intern-flag",
-    "title-strong"
+    "title-research"
    ],
    "phd": true,
    "degrees": [
@@ -27,13 +27,43 @@
    ],
    "sponsorship": "Other",
    "terms": [
-    "Winter 2026"
+    "N/A"
    ],
    "domain": "",
-   "job_id": "simplify:f5b6cbde-1abe-48fc-8fb5-fdd79f029471",
+   "job_id": "simplify:a1672279-5f9a-41c8-baeb-07835fc3980d",
    "order": 0,
    "regions": [
-    "US"
+    "Canada"
+   ]
+  },
+  {
+   "company": "Microsoft",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Research Intern - Robotics and Control",
+   "location": "Cambridge, UK",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988",
+   "posted_at": "2026-12-24T15:53:25+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "microsoft.com",
+   "job_id": "simplify:015c2257-09f3-4cd6-89dc-95d8e1572df8",
+   "order": 1,
+   "regions": [
+    "UK"
    ]
   },
   {
@@ -42,10 +72,10 @@
    "ats": "simplify",
    "source": "simplify",
    "kind": "discovery",
-   "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
+   "title": "Applied Scientist Intern - CV & Sensor Fusion",
    "location": "Waltham, MA",
-   "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
-   "posted_at": "2026-12-23T23:17:23+00:00",
+   "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
+   "posted_at": "2026-12-24T15:31:16+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
@@ -64,86 +94,60 @@
     "Summer 2027"
    ],
    "domain": "",
-   "job_id": "simplify:356b3ff2-59b5-4d06-a6c4-be249e8c1f65",
-   "order": 1,
+   "job_id": "simplify:8a941886-758f-4606-838c-624e65db1f94",
+   "order": 2,
    "regions": [
     "US"
    ]
   },
   {
-   "company": "Mistral AI",
-   "tier": "frontier",
-   "ats": "ashby",
-   "domain": "mistral.ai",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "Applied Scientist (Internship), EMEA",
-   "location": "Paris; London",
-   "url": "https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c",
-   "posted_at": "2026-12-23T21:20:48.682+00:00",
-   "department": "Solutions",
-   "confidence": "high",
-   "match": [
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "job_id": "ashby:mistral.ai:c8beaf12-675c-4b63-a07c-8bad9260c08c",
-   "order": 2,
-   "regions": [
-    "UK",
-    "Europe"
-   ]
-  },
-  {
-   "company": "Amii",
+   "company": "GSMA",
    "tier": "other",
    "ats": "simplify",
    "source": "simplify",
    "kind": "discovery",
-   "title": "Machine Learning Resident",
-   "location": "Calgary, AB, Canada",
-   "url": "https://amii.bamboohr.com/careers/263/",
-   "posted_at": "2026-12-23T19:40:11+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "",
-   "job_id": "simplify:b50f4d26-841a-476a-98d8-75cb0a0627d4",
-   "order": 3,
-   "regions": [
-    "Canada"
-   ]
-  },
-  {
-   "company": "Samsung Research America",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "Research Intern - Agentic Browser Research Engineer",
-   "location": "Mountain View, CA",
-   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002",
-   "posted_at": "2026-12-23T17:14:30+00:00",
+   "title": "Research Associate Intern - 6G & AI Systems",
+   "location": "London, UK",
+   "url": "https://gsma.wd3.myworkdayjobs.com/External_Careers/job/London/Research-Associate---6G---AI-Systems_R-03437",
+   "posted_at": "2026-12-24T00:00:00+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
     "simplify-degrees-phd",
     "ats-intern-flag",
     "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Fall 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:6e22fce7-1aab-443d-bd28-3843b4941234",
+   "order": 4,
+   "regions": [
+    "UK"
+   ]
+  },
+  {
+   "company": "Guardant Health",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Machine Learning Intern",
+   "location": "Palo Alto, CA",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1",
+   "posted_at": "2026-12-24T00:00:00+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
    ],
    "phd": true,
    "degrees": [
@@ -155,234 +159,133 @@
     "Summer 2027"
    ],
    "domain": "",
-   "job_id": "simplify:6e72cc56-34bb-49b8-ba79-ce2c25358c1e",
-   "order": 4,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "H Company",
-   "tier": "frontier",
-   "ats": "ashby",
-   "domain": "hcompany.ai",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "Research Intern (PhD), Reinforcement Learning Team",
-   "location": "Hybrid London",
-   "url": "https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f",
-   "posted_at": "2026-12-23T13:32:28.126+00:00",
-   "department": "Research",
-   "confidence": "high",
-   "match": [
-    "title-strong"
-   ],
-   "phd": true,
-   "job_id": "ashby:hcompany:68f79328-6531-4b87-aafa-bb0b860b344f",
+   "job_id": "simplify:639b2689-416a-4683-8570-abcadc6c7cee",
    "order": 5,
    "regions": [
-    "UK",
-    "Remote"
+    "US"
    ]
   },
   {
-   "company": "H Company",
-   "tier": "frontier",
-   "ats": "ashby",
-   "domain": "hcompany.ai",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "Research Intern (PhD)",
-   "location": "Hybrid London",
-   "url": "https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1",
-   "posted_at": "2026-12-23T13:32:23.084+00:00",
-   "department": "Research",
+   "company": "Guardant Health",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Machine Learning Intern",
+   "location": "Palo Alto, CA",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1",
+   "posted_at": "2026-12-24T00:00:00+00:00",
+   "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
-    "title-strong"
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
    ],
    "phd": true,
-   "job_id": "ashby:hcompany:117be4d8-f8d9-4483-915d-55482f2280f1",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:53883556-0b11-4354-ab2f-0e548e2f9806",
    "order": 6,
    "regions": [
-    "UK",
-    "Remote"
+    "US"
    ]
   },
   {
-   "company": "H Company",
-   "tier": "frontier",
-   "ats": "ashby",
-   "domain": "hcompany.ai",
+   "company": "Microsoft / MSR",
+   "tier": "bigtech",
+   "ats": "eightfold",
+   "domain": "microsoft.com",
    "source": "ats",
    "kind": "tracked",
-   "title": "Graduation Internship, Research Team (MSc, PhD)",
-   "location": "Hybrid Paris",
-   "url": "https://jobs.ashbyhq.com/hcompany/b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1",
-   "posted_at": "2026-12-23T13:31:56.727+00:00",
-   "department": "Research",
-   "confidence": "medium",
-   "match": [
-    "title-research"
-   ],
-   "phd": true,
-   "job_id": "ashby:hcompany:b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1",
-   "order": 7,
-   "regions": [
-    "Europe",
-    "Remote"
-   ]
-  },
-  {
-   "company": "Analog Devices",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "AI and Agentic Engineering Intern",
-   "location": "San Jose, CA, Canada, United States",
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126",
-   "posted_at": "2026-12-23T00:00:00+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "",
-   "job_id": "simplify:f88fd2aa-d165-4fbc-99a7-c2dc6c89ed1a",
-   "order": 9,
-   "regions": [
-    "Canada",
-    "US"
-   ]
-  },
-  {
-   "company": "Analog Devices",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "AI and Agentic Engineering Intern",
-   "location": "Boston, MA",
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/AI-and-Agentic-Engineering-Intern--PhD-_R2610128",
-   "posted_at": "2026-12-23T00:00:00+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "",
-   "job_id": "simplify:443430dd-8708-40a0-916c-0651732a5b79",
-   "order": 10,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Tencent",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "Researcher Intern",
-   "location": "Palo Alto, CA",
-   "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Researcher-Intern_R108545",
-   "posted_at": "2026-12-22T00:00:00+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "",
-   "job_id": "simplify:2a67fd79-f2d6-4631-b700-19f70e2cba65",
-   "order": 19,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Tencent",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "Researcher Intern",
-   "location": "Palo Alto, CA",
-   "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Researcher-Intern_R108545-1",
-   "posted_at": "2026-12-22T00:00:00+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "N/A"
-   ],
-   "domain": "",
-   "job_id": "simplify:7054a4f7-debc-4bd9-90c1-4aa94588b98f",
-   "order": 20,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Abridge",
-   "tier": "startup",
-   "ats": "ashby",
-   "domain": "abridge.com",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "Research Scientist Intern",
-   "location": "NYC Office",
-   "url": "https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6",
-   "posted_at": "2026-12-08T04:12:41.610+00:00",
-   "department": "Builder",
+   "title": "Research Internship - Robotics and Control",
+   "location": "United Kingdom, Cambridgeshire, Cambridge",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988",
+   "posted_at": "2026-12-23T14:42:30+00:00",
+   "department": "HR Group",
    "confidence": "high",
    "match": [
     "title-strong"
    ],
-   "phd": false,
-   "job_id": "ashby:abridge:6c83323b-1d45-4da2-aa14-962dfaab5ce6",
-   "order": 168,
+   "phd": true,
+   "job_id": "eightfold:microsoft.com:1970393557158988",
+   "order": 11,
+   "regions": [
+    "UK"
+   ]
+  },
+  {
+   "company": "Microsoft / MSR",
+   "tier": "bigtech",
+   "ats": "eightfold",
+   "domain": "microsoft.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "Research Intern - Office of Applied Research",
+   "location": "United States, Washington, Redmond; United States, New York, New York",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
+   "posted_at": "2026-10-30T21:13:00+00:00",
+   "department": "Cloud + AI",
+   "confidence": "high",
+   "match": [
+    "title-strong"
+   ],
+   "phd": true,
+   "job_id": "eightfold:microsoft.com:1970393557051409",
+   "order": 475,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Microsoft / MSR",
+   "tier": "bigtech",
+   "ats": "eightfold",
+   "domain": "microsoft.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "Research Intern - Gray Systems Lab (GSL)",
+   "location": "United States, Washington, Redmond; United States, California, Mountain View",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
+   "posted_at": "2026-10-22T20:15:08+00:00",
+   "department": "Cloud + AI",
+   "confidence": "high",
+   "match": [
+    "title-strong"
+   ],
+   "phd": true,
+   "job_id": "eightfold:microsoft.com:1970393557045445",
+   "order": 552,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Microsoft / MSR",
+   "tier": "bigtech",
+   "ats": "eightfold",
+   "domain": "microsoft.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "Research Intern - Brain-Computer Interfaces",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
+   "posted_at": "2026-10-08T17:31:32+00:00",
+   "department": "Cloud + AI",
+   "confidence": "high",
+   "match": [
+    "title-strong"
+   ],
+   "phd": true,
+   "job_id": "eightfold:microsoft.com:1970393557027378",
+   "order": 668,
    "regions": [
     "US"
    ]
