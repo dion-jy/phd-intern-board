@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-25T07:18:28.104649+00:00",
+ "generated_at": "2026-12-26T06:55:21.530367+00:00",
  "scanned_labs": 110,
- "scanned_jobs": 8341,
+ "scanned_jobs": 8334,
  "by_kind": {
-  "discovery": 401,
-  "blindspot": 385,
-  "tracked": 190,
+  "discovery": 404,
+  "blindspot": 391,
+  "tracked": 189,
   "evergreen": 26
  },
- "total_listings": 1002,
- "matched": 190,
+ "total_listings": 1010,
+ "matched": 189,
  "off_board_file": 6,
  "evergreen": 26,
  "xposts": 22,
- "discover": 786,
+ "discover": 795,
  "simplify": {
   "season": "Summer2027",
   "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
   "tried": [
-   "Summer2027: 5163 live",
+   "Summer2027: 5343 live",
    "Summer2028: HTTP 404",
-   "Summer2026: 5163 live"
+   "Summer2026: 5343 live"
   ],
   "newest_entry_age_days": 0,
   "stale": false,
-  "total": 18438,
-  "active": 5163,
-  "phd": 1399,
-  "blindspot": 385,
-  "discovery": 528,
-  "dropped_tracked": 66,
-  "dropped_category": 404,
+  "total": 18552,
+  "active": 5343,
+  "phd": 1413,
+  "blindspot": 391,
+  "discovery": 531,
+  "dropped_tracked": 65,
+  "dropped_category": 410,
   "dropped_excluded": 16,
-  "by_title": 105,
-  "discovery_after_title_filter": 401
+  "by_title": 109,
+  "discovery_after_title_filter": 404
  },
- "new": 10,
+ "new": 20,
  "by_lab": [
   {
    "lab": "Microsoft / MSR",
    "ats": "eightfold",
    "slug": "apply.careers.microsoft.com/microsoft.com",
-   "postings": 101,
+   "postings": 100,
    "matched": 83,
    "evergreen": 0,
    "error": null
@@ -50,8 +50,8 @@
    "lab": "Waymo",
    "ats": "greenhouse",
    "slug": "waymo",
-   "postings": 304,
-   "matched": 30,
+   "postings": 303,
+   "matched": 29,
    "evergreen": 0,
    "error": null
   },
@@ -59,7 +59,7 @@
    "lab": "Woven by Toyota",
    "ats": "lever",
    "slug": "woven-by-toyota",
-   "postings": 184,
+   "postings": 183,
    "matched": 12,
    "evergreen": 0,
    "error": null
@@ -428,7 +428,7 @@
    "lab": "CoreWeave",
    "ats": "greenhouse",
    "slug": "coreweave",
-   "postings": 333,
+   "postings": 332,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -461,18 +461,18 @@
    "error": null
   },
   {
-   "lab": "Lambda",
-   "ats": "ashby",
-   "slug": "lambda",
-   "postings": 117,
+   "lab": "Figure AI",
+   "ats": "greenhouse",
+   "slug": "figureai",
+   "postings": 116,
    "matched": 0,
    "evergreen": 0,
    "error": null
   },
   {
-   "lab": "Figure AI",
-   "ats": "greenhouse",
-   "slug": "figureai",
+   "lab": "Lambda",
+   "ats": "ashby",
+   "slug": "lambda",
    "postings": 116,
    "matched": 0,
    "evergreen": 0,
@@ -545,7 +545,7 @@
    "lab": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "postings": 68,
+   "postings": 66,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -965,7 +965,7 @@
    "postings": null,
    "matched": 0,
    "evergreen": 0,
-   "error": "ValueError: http 429 on 'phd intern'",
+   "error": "ValueError: http 429 on 'research intern'",
    "carried": 0
   },
   {
@@ -1042,8 +1042,8 @@
   "Harvey",
   "Applied Intuition",
   "Cohere",
-  "Lambda",
   "Figure AI",
+  "Lambda",
   "Cerebras",
   "Faculty",
   "Fireworks AI",
@@ -1113,7 +1113,7 @@
    "lab": "NVIDIA",
    "ats": "workday",
    "slug": "nvidia.wd5.myworkdayjobs.com/nvidia/NVIDIAExternalCareerSite",
-   "error": "ValueError: http 429 on 'phd intern'"
+   "error": "ValueError: http 429 on 'research intern'"
   },
   {
    "lab": "Adobe",

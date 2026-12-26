@@ -1,18 +1,246 @@
 {
- "generated_at": "2026-12-25T07:18:28.104649+00:00",
+ "generated_at": "2026-12-26T06:55:21.530367+00:00",
  "first_run": false,
- "count": 10,
+ "count": 20,
  "jobs": [
   {
-   "company": "Amii",
+   "company": "Siemens",
    "tier": "other",
    "ats": "simplify",
    "source": "simplify",
    "kind": "discovery",
-   "title": "Machine Learning Resident",
-   "location": "Calgary, AB, Canada",
-   "url": "https://amii.bamboohr.com/careers/266/",
-   "posted_at": "2026-12-25T00:08:34+00:00",
+   "title": "Research Intern - Scientific Machine Learning for Physics and Simulation",
+   "location": "Remote in USA",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530519",
+   "posted_at": "2026-12-25T20:36:49+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Spring 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:e9c4766f-fc38-4d8c-a2b2-592d61be0ae9",
+   "order": 0,
+   "regions": [
+    "US",
+    "Remote"
+   ]
+  },
+  {
+   "company": "Siemens",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Research Intern - Machine Learning for Electronics Design Automation",
+   "location": "Remote in USA",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530520",
+   "posted_at": "2026-12-25T20:36:45+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Spring 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:1f7dd77e-9247-4c54-bede-c6594fe61887",
+   "order": 1,
+   "regions": [
+    "US",
+    "Remote"
+   ]
+  },
+  {
+   "company": "Oceaneering",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "C++ Robotics Algorithm Developer Intern",
+   "location": "Austin, TX",
+   "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713",
+   "posted_at": "2026-12-25T19:52:18+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:0042203d-2722-4f5c-a90d-d69dc0d9f3e8",
+   "order": 2,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Autodesk",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Researcher Intern",
+   "location": "NYC",
+   "url": "https://autodesk.eightfold.ai/careers/job/1443154034919",
+   "posted_at": "2026-12-25T19:38:54+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:5d50c21a-b867-40fa-b9ac-1305b8ea1bfc",
+   "order": 3,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Autodesk",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "PhD Research Intern - AI Research",
+   "location": "SF",
+   "url": "https://autodesk.eightfold.ai/careers/job/1443153850250",
+   "posted_at": "2026-12-25T19:38:48+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:87b0e790-6252-4ba0-8b59-b41377802ca0",
+   "order": 4,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Zendar",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "PhD Research Intern - Learned End-to-End Driving and Actuation",
+   "location": "Berkeley, CA",
+   "url": "https://zendar.breezy.hr/p/16cbc991ca25/apply",
+   "posted_at": "2026-12-25T19:13:18+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:158ae302-e710-4f4f-9ccb-ca6574e71a19",
+   "order": 5,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Siemens",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Research Intern - Machine Learning for Power Systems",
+   "location": "Remote in USA",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530521",
+   "posted_at": "2026-12-25T16:33:51+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Spring 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:441a9b87-7735-4f5a-b3c7-16ae78cfb445",
+   "order": 6,
+   "regions": [
+    "US",
+    "Remote"
+   ]
+  },
+  {
+   "company": "Siemens",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Scientific ML for Fluid Dynamics Simulations Intern",
+   "location": "Remote in USA, Princeton, NJ",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531764",
+   "posted_at": "2026-12-25T16:09:58+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
@@ -30,22 +258,23 @@
     "N/A"
    ],
    "domain": "",
-   "job_id": "simplify:a1672279-5f9a-41c8-baeb-07835fc3980d",
-   "order": 0,
+   "job_id": "simplify:7ea3bd3f-fd42-4f03-8d4c-9e675231b4b7",
+   "order": 7,
    "regions": [
-    "Canada"
+    "US",
+    "Remote"
    ]
   },
   {
-   "company": "Microsoft",
+   "company": "IBM",
    "tier": "bigtech",
    "ats": "simplify",
    "source": "simplify",
    "kind": "blindspot",
-   "title": "Research Intern - Robotics and Control",
-   "location": "Cambridge, UK",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988",
-   "posted_at": "2026-12-24T15:53:25+00:00",
+   "title": "AI-Native Hardware-Software Co-design Research Intern",
+   "location": "San Jose, CA, Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725",
+   "posted_at": "2026-12-25T15:43:02+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
@@ -53,35 +282,34 @@
    ],
    "phd": true,
    "degrees": [
+    "Master's",
     "PhD"
    ],
    "sponsorship": "Other",
    "terms": [
-    "N/A"
+    "Summer 2027"
    ],
-   "domain": "microsoft.com",
-   "job_id": "simplify:015c2257-09f3-4cd6-89dc-95d8e1572df8",
-   "order": 1,
+   "domain": "ibm.com",
+   "job_id": "simplify:5405ee06-dfe9-4eff-abe1-f3a4af1ca6f2",
+   "order": 8,
    "regions": [
-    "UK"
+    "US"
    ]
   },
   {
-   "company": "Evolve Technology",
-   "tier": "other",
+   "company": "IBM",
+   "tier": "bigtech",
    "ats": "simplify",
    "source": "simplify",
-   "kind": "discovery",
-   "title": "Applied Scientist Intern - CV & Sensor Fusion",
-   "location": "Waltham, MA",
-   "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
-   "posted_at": "2026-12-24T15:31:16+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
+   "kind": "blindspot",
+   "title": "Hardware and Systems Developer Intern",
+   "location": "Austin, TX",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110",
+   "posted_at": "2026-12-25T15:43:01+00:00",
+   "department": "Hardware",
+   "confidence": "medium",
    "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
+    "simplify-degrees-phd"
    ],
    "phd": true,
    "degrees": [
@@ -93,199 +321,305 @@
    "terms": [
     "Summer 2027"
    ],
-   "domain": "",
-   "job_id": "simplify:8a941886-758f-4606-838c-624e65db1f94",
-   "order": 2,
+   "domain": "ibm.com",
+   "job_id": "simplify:a4e372e3-e272-424f-9245-ec26e435bde7",
+   "order": 9,
    "regions": [
     "US"
    ]
   },
   {
-   "company": "GSMA",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "Research Associate Intern - 6G & AI Systems",
-   "location": "London, UK",
-   "url": "https://gsma.wd3.myworkdayjobs.com/External_Careers/job/London/Research-Associate---6G---AI-Systems_R-03437",
-   "posted_at": "2026-12-24T00:00:00+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-strong"
-   ],
-   "phd": true,
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "Fall 2027"
-   ],
-   "domain": "",
-   "job_id": "simplify:6e22fce7-1aab-443d-bd28-3843b4941234",
-   "order": 4,
-   "regions": [
-    "UK"
-   ]
-  },
-  {
-   "company": "Guardant Health",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "Machine Learning Intern",
-   "location": "Palo Alto, CA",
-   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1",
-   "posted_at": "2026-12-24T00:00:00+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "domain": "",
-   "job_id": "simplify:639b2689-416a-4683-8570-abcadc6c7cee",
-   "order": 5,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Guardant Health",
-   "tier": "other",
-   "ats": "simplify",
-   "source": "simplify",
-   "kind": "discovery",
-   "title": "Machine Learning Intern",
-   "location": "Palo Alto, CA",
-   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1",
-   "posted_at": "2026-12-24T00:00:00+00:00",
-   "department": "AI/ML/Data",
-   "confidence": "high",
-   "match": [
-    "simplify-degrees-phd",
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "domain": "",
-   "job_id": "simplify:53883556-0b11-4354-ab2f-0e548e2f9806",
-   "order": 6,
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "company": "Microsoft / MSR",
+   "company": "IBM",
    "tier": "bigtech",
-   "ats": "eightfold",
-   "domain": "microsoft.com",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "Research Internship - Robotics and Control",
-   "location": "United Kingdom, Cambridgeshire, Cambridge",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988",
-   "posted_at": "2026-12-23T14:42:30+00:00",
-   "department": "HR Group",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "AI Foundations Research Co-op",
+   "location": "Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=138632",
+   "posted_at": "2026-12-25T15:42:44+00:00",
+   "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
-    "title-strong"
+    "simplify-research-title"
+   ],
+   "phd": false,
+   "degrees": [],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "ibm.com",
+   "job_id": "simplify:f47587ca-0e2f-4efe-91b0-175dd824d1ed",
+   "order": 10,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "IBM",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Quantum Control Systems FPGA Developer Intern",
+   "location": "Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140",
+   "posted_at": "2026-12-25T15:42:43+00:00",
+   "department": "Hardware",
+   "confidence": "medium",
+   "match": [
+    "simplify-degrees-phd"
    ],
    "phd": true,
-   "job_id": "eightfold:microsoft.com:1970393557158988",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "ibm.com",
+   "job_id": "simplify:26d345e6-f0a5-4665-8f77-a562eea59e94",
    "order": 11,
    "regions": [
-    "UK"
+    "US"
    ]
   },
   {
-   "company": "Microsoft / MSR",
+   "company": "IBM",
    "tier": "bigtech",
-   "ats": "eightfold",
-   "domain": "microsoft.com",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "Research Intern - Office of Applied Research",
-   "location": "United States, Washington, Redmond; United States, New York, New York",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
-   "posted_at": "2026-10-30T21:13:00+00:00",
-   "department": "Cloud + AI",
-   "confidence": "high",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Quantum Control Distributed Runtime Intern",
+   "location": "Cambridge, MA, Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145",
+   "posted_at": "2026-12-25T15:42:40+00:00",
+   "department": "Software",
+   "confidence": "medium",
    "match": [
-    "title-strong"
+    "simplify-degrees-phd"
    ],
    "phd": true,
-   "job_id": "eightfold:microsoft.com:1970393557051409",
-   "order": 475,
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "ibm.com",
+   "job_id": "simplify:5c2594d9-d523-48e4-908b-598df09eaeac",
+   "order": 12,
    "regions": [
     "US"
    ]
   },
   {
-   "company": "Microsoft / MSR",
+   "company": "IBM",
    "tier": "bigtech",
-   "ats": "eightfold",
-   "domain": "microsoft.com",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "Research Intern - Gray Systems Lab (GSL)",
-   "location": "United States, Washington, Redmond; United States, California, Mountain View",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
-   "posted_at": "2026-10-22T20:15:08+00:00",
-   "department": "Cloud + AI",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "AI Foundations Research Intern - Software Engineer",
+   "location": "Cambridge, MA, San Jose, CA, Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307",
+   "posted_at": "2026-12-25T15:42:30+00:00",
+   "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
-    "title-strong"
+    "simplify-research-title"
    ],
-   "phd": true,
-   "job_id": "eightfold:microsoft.com:1970393557045445",
-   "order": 552,
+   "phd": false,
+   "degrees": [],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "ibm.com",
+   "job_id": "simplify:4b547dc5-16f8-4577-a9c8-53493cad2971",
+   "order": 13,
    "regions": [
     "US"
    ]
   },
   {
-   "company": "Microsoft / MSR",
+   "company": "IBM",
    "tier": "bigtech",
-   "ats": "eightfold",
-   "domain": "microsoft.com",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "Research Intern - Brain-Computer Interfaces",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
-   "posted_at": "2026-10-08T17:31:32+00:00",
-   "department": "Cloud + AI",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Research Intern - Superconducting Circuit Design for Quantum Computing",
+   "location": "Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133129",
+   "posted_at": "2026-12-25T15:42:09+00:00",
+   "department": "Hardware",
+   "confidence": "medium",
+   "match": [
+    "simplify-research-title"
+   ],
+   "phd": false,
+   "degrees": [],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "ibm.com",
+   "job_id": "simplify:f2c2a028-1941-4930-b0b5-aa6f4d67e430",
+   "order": 14,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "IBM",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "AI Native Systems Research Scientist Intern",
+   "location": "Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132423",
+   "posted_at": "2026-12-25T15:42:08+00:00",
+   "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
-    "title-strong"
+    "simplify-degrees-phd"
    ],
    "phd": true,
-   "job_id": "eightfold:microsoft.com:1970393557027378",
-   "order": 668,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Winter 2027"
+   ],
+   "domain": "ibm.com",
+   "job_id": "simplify:ba855387-2289-493d-9bfa-1d566cee8051",
+   "order": 15,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "IBM",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "AI Foundations Research Intern - Research Scientist",
+   "location": "Cambridge, MA, San Jose, CA, Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827",
+   "posted_at": "2026-12-25T15:41:50+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-research-title"
+   ],
+   "phd": false,
+   "degrees": [],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "ibm.com",
+   "job_id": "simplify:19300c5b-34d6-48c0-87aa-17f7f5788b73",
+   "order": 16,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "IBM",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Quantum Data Analyst Intern",
+   "location": "Cambridge, MA, San Jose, CA, Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431",
+   "posted_at": "2026-12-25T15:40:59+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "ibm.com",
+   "job_id": "simplify:fdea9f81-fb6b-4246-99fd-aefb472ffcf8",
+   "order": 17,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "IBM",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Quantum Performance and Demonstrations Intern",
+   "location": "Cambridge, MA, San Jose, CA, Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798",
+   "posted_at": "2026-12-25T15:40:14+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "ibm.com",
+   "job_id": "simplify:988f4376-0587-48cf-8f4a-c6b530522449",
+   "order": 18,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "IBM",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Research Intern - AI and Quantum Algorithms for Optimization",
+   "location": "Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132434",
+   "posted_at": "2026-12-25T15:40:07+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-research-title"
+   ],
+   "phd": false,
+   "degrees": [],
+   "sponsorship": "Other",
+   "terms": [
+    "Winter 2027"
+   ],
+   "domain": "ibm.com",
+   "job_id": "simplify:84004236-c78f-4507-aed7-708422a943f9",
+   "order": 19,
    "regions": [
     "US"
    ]
