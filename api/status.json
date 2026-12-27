@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-26T06:55:21.530367+00:00",
+ "generated_at": "2026-12-27T06:47:33.188238+00:00",
  "scanned_labs": 110,
- "scanned_jobs": 8334,
+ "scanned_jobs": 8337,
  "by_kind": {
-  "discovery": 404,
+  "discovery": 427,
   "blindspot": 391,
-  "tracked": 189,
+  "tracked": 181,
   "evergreen": 26
  },
- "total_listings": 1010,
- "matched": 189,
+ "total_listings": 1025,
+ "matched": 181,
  "off_board_file": 6,
  "evergreen": 26,
  "xposts": 22,
- "discover": 795,
+ "discover": 818,
  "simplify": {
   "season": "Summer2027",
   "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
   "tried": [
-   "Summer2027: 5343 live",
+   "Summer2027: 5714 live",
    "Summer2028: HTTP 404",
-   "Summer2026: 5343 live"
+   "Summer2026: 5714 live"
   ],
   "newest_entry_age_days": 0,
   "stale": false,
-  "total": 18552,
-  "active": 5343,
-  "phd": 1413,
+  "total": 18891,
+  "active": 5714,
+  "phd": 1468,
   "blindspot": 391,
-  "discovery": 531,
-  "dropped_tracked": 65,
-  "dropped_category": 410,
+  "discovery": 567,
+  "dropped_tracked": 64,
+  "dropped_category": 430,
   "dropped_excluded": 16,
   "by_title": 109,
-  "discovery_after_title_filter": 404
+  "discovery_after_title_filter": 427
  },
- "new": 20,
+ "new": 25,
  "by_lab": [
   {
    "lab": "Microsoft / MSR",
    "ats": "eightfold",
    "slug": "apply.careers.microsoft.com/microsoft.com",
-   "postings": 100,
+   "postings": 99,
    "matched": 83,
    "evergreen": 0,
    "error": null
@@ -86,7 +86,7 @@
    "lab": "Scale AI",
    "ats": "greenhouse",
    "slug": "scaleai",
-   "postings": 145,
+   "postings": 150,
    "matched": 6,
    "evergreen": 0,
    "error": null
@@ -95,7 +95,7 @@
    "lab": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "postings": 736,
+   "postings": 738,
    "matched": 3,
    "evergreen": 1,
    "error": null
@@ -113,7 +113,7 @@
    "lab": "Perplexity",
    "ats": "ashby",
    "slug": "perplexity",
-   "postings": 152,
+   "postings": 153,
    "matched": 3,
    "evergreen": 0,
    "error": null
@@ -194,7 +194,7 @@
    "lab": "Databricks",
    "ats": "greenhouse",
    "slug": "databricks",
-   "postings": 719,
+   "postings": 717,
    "matched": 1,
    "evergreen": 0,
    "error": null
@@ -554,7 +554,7 @@
    "lab": "KRAFTON",
    "ats": "greenhouse",
    "slug": "krafton",
-   "postings": 59,
+   "postings": 57,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -976,7 +976,7 @@
    "matched": 0,
    "evergreen": 0,
    "error": "ValueError: http 429 on 'research intern'",
-   "carried": 8
+   "carried": 0
   },
   {
    "lab": "Aleph Alpha",
