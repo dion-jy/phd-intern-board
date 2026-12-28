@@ -1,48 +1,48 @@
 {
- "generated_at": "2026-12-27T06:47:33.188238+00:00",
+ "generated_at": "2026-12-28T07:38:49.330754+00:00",
  "scanned_labs": 110,
- "scanned_jobs": 8337,
+ "scanned_jobs": 8322,
  "by_kind": {
-  "discovery": 427,
-  "blindspot": 391,
-  "tracked": 181,
+  "tracked": 183,
+  "discovery": 428,
+  "blindspot": 389,
   "evergreen": 26
  },
- "total_listings": 1025,
- "matched": 181,
+ "total_listings": 1026,
+ "matched": 183,
  "off_board_file": 6,
  "evergreen": 26,
  "xposts": 22,
- "discover": 818,
+ "discover": 817,
  "simplify": {
   "season": "Summer2027",
   "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
   "tried": [
-   "Summer2027: 5714 live",
+   "Summer2027: 5734 live",
    "Summer2028: HTTP 404",
-   "Summer2026: 5714 live"
+   "Summer2026: 5734 live"
   ],
   "newest_entry_age_days": 0,
   "stale": false,
-  "total": 18891,
-  "active": 5714,
+  "total": 18851,
+  "active": 5734,
   "phd": 1468,
-  "blindspot": 391,
-  "discovery": 567,
-  "dropped_tracked": 64,
-  "dropped_category": 430,
+  "blindspot": 389,
+  "discovery": 569,
+  "dropped_tracked": 65,
+  "dropped_category": 429,
   "dropped_excluded": 16,
-  "by_title": 109,
-  "discovery_after_title_filter": 427
+  "by_title": 108,
+  "discovery_after_title_filter": 428
  },
- "new": 25,
+ "new": 5,
  "by_lab": [
   {
    "lab": "Microsoft / MSR",
    "ats": "eightfold",
    "slug": "apply.careers.microsoft.com/microsoft.com",
-   "postings": 99,
-   "matched": 83,
+   "postings": 98,
+   "matched": 82,
    "evergreen": 0,
    "error": null
   },
@@ -50,7 +50,7 @@
    "lab": "Waymo",
    "ats": "greenhouse",
    "slug": "waymo",
-   "postings": 303,
+   "postings": 302,
    "matched": 29,
    "evergreen": 0,
    "error": null
@@ -59,8 +59,8 @@
    "lab": "Woven by Toyota",
    "ats": "lever",
    "slug": "woven-by-toyota",
-   "postings": 183,
-   "matched": 12,
+   "postings": 191,
+   "matched": 15,
    "evergreen": 0,
    "error": null
   },
@@ -86,7 +86,7 @@
    "lab": "Scale AI",
    "ats": "greenhouse",
    "slug": "scaleai",
-   "postings": 150,
+   "postings": 151,
    "matched": 6,
    "evergreen": 0,
    "error": null
@@ -95,7 +95,7 @@
    "lab": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "postings": 738,
+   "postings": 737,
    "matched": 3,
    "evergreen": 1,
    "error": null
@@ -194,7 +194,7 @@
    "lab": "Databricks",
    "ats": "greenhouse",
    "slug": "databricks",
-   "postings": 717,
+   "postings": 715,
    "matched": 1,
    "evergreen": 0,
    "error": null
@@ -221,7 +221,7 @@
    "lab": "1X",
    "ats": "ashby",
    "slug": "1x",
-   "postings": 143,
+   "postings": 144,
    "matched": 1,
    "evergreen": 0,
    "error": null
@@ -419,7 +419,7 @@
    "lab": "OpenAI",
    "ats": "ashby",
    "slug": "openai",
-   "postings": 878,
+   "postings": 877,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -437,7 +437,7 @@
    "lab": "Harvey",
    "ats": "ashby",
    "slug": "harvey",
-   "postings": 329,
+   "postings": 328,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -509,7 +509,7 @@
    "lab": "LangChain",
    "ats": "ashby",
    "slug": "langchain",
-   "postings": 99,
+   "postings": 100,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -545,16 +545,7 @@
    "lab": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "postings": 66,
-   "matched": 0,
-   "evergreen": 0,
-   "error": null
-  },
-  {
-   "lab": "KRAFTON",
-   "ats": "greenhouse",
-   "slug": "krafton",
-   "postings": 57,
+   "postings": 63,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -609,6 +600,15 @@
    "ats": "ashby",
    "slug": "suno",
    "postings": 44,
+   "matched": 0,
+   "evergreen": 0,
+   "error": null
+  },
+  {
+   "lab": "KRAFTON",
+   "ats": "greenhouse",
+   "slug": "krafton",
+   "postings": 41,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -1052,13 +1052,13 @@
   "Together AI",
   "Lovable",
   "ElevenLabs",
-  "KRAFTON",
   "Agility Robotics",
   "Thinking Machines Lab",
   "FuriosaAI",
   "Sarvam AI",
   "Writer",
   "Suno",
+  "KRAFTON",
   "Prime Intellect",
   "Dust",
   "Parloa",

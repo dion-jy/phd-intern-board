@@ -5,7 +5,21 @@
   <link rel="alternate" href="https://phd-intern-board.github.io/"/>
   <link rel="self" href="https://phd-intern-board.github.io/feed.xml"/>
   <id>https://phd-intern-board.github.io/</id>
-  <updated>2026-12-26T16:02:19+00:00</updated>
+  <updated>2026-12-28T03:14:37.220000+00:00</updated>
+  <entry>
+    <title>Woven by Toyota &#8212; Research Scientist, Foundation Model, Vision AI (FY27 Internship)</title>
+    <link rel="alternate" href="https://jobs.lever.co/woven-by-toyota/d0544c82-e643-4d25-8b94-5d09c22d94d6"/>
+    <id>urn:phd-intern-board:lever:woven-by-toyota:d0544c82-e643-4d25-8b94-5d09c22d94d6</id>
+    <updated>2026-12-28T03:14:37.220000+00:00</updated>
+    <summary>Tokyo · Big tech · PhD</summary>
+  </entry>
+  <entry>
+    <title>Woven by Toyota &#8212; Robotics Operations Engineer, Robot PF Software (FY27 Internship)</title>
+    <link rel="alternate" href="https://jobs.lever.co/woven-by-toyota/0be724fc-85ea-4dff-a511-e0ef69cd05f8"/>
+    <id>urn:phd-intern-board:lever:woven-by-toyota:0be724fc-85ea-4dff-a511-e0ef69cd05f8</id>
+    <updated>2026-12-28T02:21:45.649000+00:00</updated>
+    <summary>Tokyo · Big tech · PhD</summary>
+  </entry>
   <entry>
     <title>Minnesota Twins &#8212; Biomechanics Fellow</title>
     <link rel="alternate" href="https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08b729b3e018b72dc67f6007f&amp;id=8a78839fa2397dff01a25672f8590a20"/>
@@ -315,6 +329,13 @@
     <summary>Yorktown Heights, NY · Big tech</summary>
   </entry>
   <entry>
+    <title>Woven by Toyota &#8212; ML Engineer, Offboard ML Behavior (FY27 Internship)</title>
+    <link rel="alternate" href="https://jobs.lever.co/woven-by-toyota/e2af2a7e-84af-4805-8813-ac94af948f45"/>
+    <id>urn:phd-intern-board:lever:woven-by-toyota:e2af2a7e-84af-4805-8813-ac94af948f45</id>
+    <updated>2026-12-25T01:17:34.360000+00:00</updated>
+    <summary>Tokyo · Big tech · PhD</summary>
+  </entry>
+  <entry>
     <title>Amii &#8212; Machine Learning Resident</title>
     <link rel="alternate" href="https://amii.bamboohr.com/careers/266/"/>
     <id>urn:phd-intern-board:simplify:a1672279-5f9a-41c8-baeb-07835fc3980d</id>
@@ -404,26 +425,5 @@
     <id>urn:phd-intern-board:ashby:hcompany:117be4d8-f8d9-4483-915d-55482f2280f1</id>
     <updated>2026-12-23T13:32:23.084+00:00</updated>
     <summary>Hybrid London · Frontier lab · PhD</summary>
-  </entry>
-  <entry>
-    <title>H Company &#8212; Graduation Internship, Research Team (MSc, PhD)</title>
-    <link rel="alternate" href="https://jobs.ashbyhq.com/hcompany/b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1"/>
-    <id>urn:phd-intern-board:ashby:hcompany:b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1</id>
-    <updated>2026-12-23T13:31:56.727+00:00</updated>
-    <summary>Hybrid Paris · Frontier lab · PhD</summary>
-  </entry>
-  <entry>
-    <title>Woven by Toyota &#8212; Research Scientist (World Models), Vision AI Platform (FY27 Internship)</title>
-    <link rel="alternate" href="https://jobs.lever.co/woven-by-toyota/043a9454-7fb3-47a2-8a46-c272d8948016"/>
-    <id>urn:phd-intern-board:lever:woven-by-toyota:043a9454-7fb3-47a2-8a46-c272d8948016</id>
-    <updated>2026-12-23T02:37:16.664000+00:00</updated>
-    <summary>Tokyo · Big tech · PhD</summary>
-  </entry>
-  <entry>
-    <title>Analog Devices &#8212; AI and Agentic Engineering Intern</title>
-    <link rel="alternate" href="https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126"/>
-    <id>urn:phd-intern-board:simplify:f88fd2aa-d165-4fbc-99a7-c2dc6c89ed1a</id>
-    <updated>2026-12-23T00:00:00+00:00</updated>
-    <summary>San Jose, CA, Canada, United States · Other · PhD</summary>
   </entry>
 </feed>
