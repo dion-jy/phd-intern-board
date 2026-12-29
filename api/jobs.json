@@ -1,7 +1,30 @@
 {
- "generated_at": "2026-12-28T07:38:49.330754+00:00",
+ "generated_at": "2026-12-29T07:51:07.186454+00:00",
  "count": 183,
  "jobs": [
+  {
+   "company": "Microsoft / MSR",
+   "tier": "bigtech",
+   "ats": "eightfold",
+   "domain": "microsoft.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "Research Intern - AI Frameworks",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
+   "posted_at": "2026-12-28T16:22:43+00:00",
+   "department": "Cloud + AI",
+   "confidence": "high",
+   "match": [
+    "title-strong"
+   ],
+   "phd": true,
+   "job_id": "eightfold:microsoft.com:1970393557167996",
+   "order": 9,
+   "regions": [
+    "US"
+   ]
+  },
   {
    "company": "Woven by Toyota",
    "tier": "bigtech",
@@ -21,7 +44,7 @@
    ],
    "phd": true,
    "job_id": "lever:woven-by-toyota:d0544c82-e643-4d25-8b94-5d09c22d94d6",
-   "order": 0,
+   "order": 10,
    "regions": [
     "Asia"
    ]
@@ -45,7 +68,7 @@
    ],
    "phd": true,
    "job_id": "lever:woven-by-toyota:0be724fc-85ea-4dff-a511-e0ef69cd05f8",
-   "order": 1,
+   "order": 11,
    "regions": [
     "Asia"
    ]
@@ -69,7 +92,7 @@
    ],
    "phd": true,
    "job_id": "lever:woven-by-toyota:e2af2a7e-84af-4805-8813-ac94af948f45",
-   "order": 46,
+   "order": 52,
    "regions": [
     "Asia"
    ]
@@ -93,7 +116,7 @@
    ],
    "phd": true,
    "job_id": "ashby:mistral.ai:c8beaf12-675c-4b63-a07c-8bad9260c08c",
-   "order": 54,
+   "order": 59,
    "regions": [
     "UK",
     "Europe"
@@ -117,7 +140,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557158988",
-   "order": 57,
+   "order": 62,
    "regions": [
     "UK"
    ]
@@ -140,7 +163,7 @@
    ],
    "phd": true,
    "job_id": "ashby:hcompany:68f79328-6531-4b87-aafa-bb0b860b344f",
-   "order": 58,
+   "order": 63,
    "regions": [
     "UK",
     "Remote"
@@ -164,7 +187,7 @@
    ],
    "phd": true,
    "job_id": "ashby:hcompany:117be4d8-f8d9-4483-915d-55482f2280f1",
-   "order": 59,
+   "order": 64,
    "regions": [
     "UK",
     "Remote"
@@ -188,7 +211,7 @@
    ],
    "phd": true,
    "job_id": "ashby:hcompany:b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1",
-   "order": 60,
+   "order": 65,
    "regions": [
     "Europe",
     "Remote"
@@ -213,7 +236,7 @@
    ],
    "phd": true,
    "job_id": "lever:woven-by-toyota:043a9454-7fb3-47a2-8a46-c272d8948016",
-   "order": 61,
+   "order": 66,
    "regions": [
     "Asia"
    ]
@@ -236,7 +259,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8508232",
-   "order": 68,
+   "order": 73,
    "regions": [
     "US"
    ]
@@ -259,7 +282,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557141753",
-   "order": 77,
+   "order": 81,
    "regions": [
     "US"
    ]
@@ -282,7 +305,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:nuro:8470431",
-   "order": 79,
+   "order": 83,
    "regions": [
     "US"
    ]
@@ -305,7 +328,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557141678",
-   "order": 80,
+   "order": 84,
    "regions": [
     "US"
    ]
@@ -328,7 +351,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557140508",
-   "order": 90,
+   "order": 94,
    "regions": [
     "US"
    ]
@@ -351,7 +374,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557140133",
-   "order": 97,
+   "order": 101,
    "regions": [
     "UK"
    ]
@@ -374,7 +397,7 @@
    ],
    "phd": false,
    "job_id": "ashby:pika:07a2b29b-2b3e-49ab-8faf-83a63b796153",
-   "order": 99,
+   "order": 103,
    "regions": [
     "US"
    ]
@@ -397,7 +420,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557139610",
-   "order": 110,
+   "order": 114,
    "regions": [
     "UK"
    ]
@@ -421,7 +444,7 @@
    ],
    "phd": true,
    "job_id": "lever:woven-by-toyota:ab01e5d9-3959-4948-b942-3a42e53747c0",
-   "order": 111,
+   "order": 115,
    "regions": [
     "Asia"
    ]
@@ -445,7 +468,7 @@
    ],
    "phd": true,
    "job_id": "lever:woven-by-toyota:0ce631a1-63bd-4b02-9f53-ff2a0805cef6",
-   "order": 112,
+   "order": 116,
    "regions": [
     "Asia"
    ]
@@ -468,7 +491,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557139312",
-   "order": 131,
+   "order": 135,
    "regions": [
     "US"
    ]
@@ -492,7 +515,7 @@
    ],
    "phd": true,
    "job_id": "lever:woven-by-toyota:e91bbef9-676b-4f4b-ab1a-0b08066eab51",
-   "order": 133,
+   "order": 137,
    "regions": [
     "Asia"
    ]
@@ -516,7 +539,7 @@
    ],
    "phd": true,
    "job_id": "lever:woven-by-toyota:1bf44129-f171-4896-ae20-5a1d6e688aaf",
-   "order": 134,
+   "order": 138,
    "regions": [
     "Asia"
    ]
@@ -539,7 +562,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557138831",
-   "order": 152,
+   "order": 156,
    "regions": [
     "US"
    ]
@@ -563,7 +586,7 @@
    ],
    "phd": false,
    "job_id": "lever:woven-by-toyota:bdfc9bba-b623-4c73-a45e-88341a15bc4c",
-   "order": 153,
+   "order": 157,
    "regions": [
     "US"
    ]
@@ -586,7 +609,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557138809",
-   "order": 154,
+   "order": 158,
    "regions": [
     "UK"
    ]
@@ -609,7 +632,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557138802",
-   "order": 155,
+   "order": 159,
    "regions": [
     "UK"
    ]
@@ -633,7 +656,7 @@
    ],
    "phd": true,
    "job_id": "ashby:mistral.ai:5aad1970-d552-4de6-a677-4ecee946508e",
-   "order": 164,
+   "order": 168,
    "regions": [
     "US"
    ]
@@ -656,7 +679,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557138196",
-   "order": 165,
+   "order": 169,
    "regions": [
     "US"
    ]
@@ -679,7 +702,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557138179",
-   "order": 166,
+   "order": 170,
    "regions": [
     "UK"
    ]
@@ -702,7 +725,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557138162",
-   "order": 167,
+   "order": 171,
    "regions": [
     "UK"
    ]
@@ -725,7 +748,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557138158",
-   "order": 168,
+   "order": 172,
    "regions": [
     "UK"
    ]
@@ -748,7 +771,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557136624",
-   "order": 179,
+   "order": 181,
    "regions": [
     "US"
    ]
@@ -771,7 +794,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557132582",
-   "order": 186,
+   "order": 188,
    "regions": [
     "US"
    ]
@@ -794,7 +817,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557132215",
-   "order": 188,
+   "order": 190,
    "regions": [
     "US"
    ]
@@ -817,7 +840,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557132052",
-   "order": 201,
+   "order": 203,
    "regions": [
     "US"
    ]
@@ -840,7 +863,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8464008",
-   "order": 210,
+   "order": 212,
    "regions": [
     "US"
    ]
@@ -863,7 +886,7 @@
    ],
    "phd": false,
    "job_id": "ashby:abridge:6c83323b-1d45-4da2-aa14-962dfaab5ce6",
-   "order": 213,
+   "order": 215,
    "regions": [
     "US"
    ]
@@ -887,7 +910,7 @@
    ],
    "phd": false,
    "job_id": "lever:woven-by-toyota:11749443-9b77-4ab9-8f88-3a60a73fcbcd",
-   "order": 215,
+   "order": 217,
    "regions": [
     "US"
    ]
@@ -910,7 +933,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557115280",
-   "order": 231,
+   "order": 233,
    "regions": [
     "US"
    ]
@@ -933,7 +956,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393557114754",
-   "order": 232,
+   "order": 234,
    "regions": [
     "Asia"
    ]
@@ -956,7 +979,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557114605",
-   "order": 245,
+   "order": 247,
    "regions": [
     "US"
    ]
@@ -979,7 +1002,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557114581",
-   "order": 246,
+   "order": 248,
    "regions": [
     "US"
    ]
@@ -1002,7 +1025,7 @@
    ],
    "phd": true,
    "job_id": "ashby:wayve:cc8748b7-4391-4a04-a302-75413ccd0ee1",
-   "order": 258,
+   "order": 260,
    "regions": [
     "UK",
     "Canada",
@@ -1027,7 +1050,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393557113294",
-   "order": 264,
+   "order": 266,
    "regions": [
     "US"
    ]
@@ -1050,7 +1073,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557113289",
-   "order": 270,
+   "order": 272,
    "regions": [
     "US"
    ]
@@ -1073,7 +1096,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:moloco:8220103003",
-   "order": 279,
+   "order": 281,
    "regions": [
     "US"
    ]
@@ -1096,7 +1119,7 @@
    ],
    "phd": false,
    "job_id": "ashby:wayve:ccae83b5-3a5e-45d6-8c6c-22b55577d3cb",
-   "order": 280,
+   "order": 282,
    "regions": [
     "US"
    ]
@@ -1119,7 +1142,7 @@
    ],
    "phd": false,
    "job_id": "ashby:wayve:4647155f-9251-4dd8-90e7-66acf43da25d",
-   "order": 281,
+   "order": 283,
    "regions": [
     "US"
    ]
@@ -1143,7 +1166,7 @@
    ],
    "phd": true,
    "job_id": "lever:woven-by-toyota:e56cc0db-ba40-4899-b618-fc17fb82f4b8",
-   "order": 283,
+   "order": 285,
    "regions": [
     "Asia"
    ]
@@ -1166,7 +1189,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393557109739",
-   "order": 287,
+   "order": 289,
    "regions": [
     "US"
    ]
@@ -1189,7 +1212,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8418200",
-   "order": 295,
+   "order": 297,
    "regions": [
     "US"
    ]
@@ -1212,7 +1235,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8414710",
-   "order": 296,
+   "order": 298,
    "regions": [
     "US"
    ]
@@ -1235,7 +1258,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557097217",
-   "order": 300,
+   "order": 302,
    "regions": [
     "US"
    ]
@@ -1258,7 +1281,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:sambanovasystems:6271395004",
-   "order": 303,
+   "order": 305,
    "regions": [
     "US"
    ]
@@ -1281,7 +1304,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8415223",
-   "order": 304,
+   "order": 306,
    "regions": [
     "US"
    ]
@@ -1304,7 +1327,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:sambanovasystems:6271289004",
-   "order": 305,
+   "order": 307,
    "regions": [
     "US"
    ]
@@ -1327,7 +1350,7 @@
    ],
    "phd": false,
    "job_id": "greenhouse:sambanovasystems:6271183004",
-   "order": 306,
+   "order": 308,
    "regions": [
     "US"
    ]
@@ -1350,7 +1373,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557079448",
-   "order": 309,
+   "order": 311,
    "regions": [
     "US"
    ]
@@ -1373,7 +1396,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557079445",
-   "order": 311,
+   "order": 313,
    "regions": [
     "US"
    ]
@@ -1397,7 +1420,7 @@
    ],
    "phd": true,
    "job_id": "ashby:mistral.ai:f2443351-6105-44fb-8024-f31b9ba60d0b",
-   "order": 316,
+   "order": 318,
    "regions": [
     "UK",
     "Europe"
@@ -1422,7 +1445,7 @@
    ],
    "phd": true,
    "job_id": "ashby:mistral.ai:36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2",
-   "order": 317,
+   "order": 319,
    "regions": [
     "UK",
     "Europe"
@@ -1447,7 +1470,7 @@
    ],
    "phd": true,
    "job_id": "lever:woven-by-toyota:0246a3d2-2a48-4bcd-9726-876322867986",
-   "order": 318,
+   "order": 320,
    "regions": [
     "Asia"
    ]
@@ -1471,7 +1494,7 @@
    ],
    "phd": true,
    "job_id": "lever:woven-by-toyota:7314e017-bebe-4b96-b809-c6bf69a87fdb",
-   "order": 319,
+   "order": 321,
    "regions": [
     "Asia"
    ]
@@ -1495,7 +1518,7 @@
    ],
    "phd": true,
    "job_id": "lever:woven-by-toyota:32514b0d-47b7-45d8-b62a-3910e7bd22f1",
-   "order": 320,
+   "order": 322,
    "regions": [
     "Asia"
    ]
@@ -1518,7 +1541,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393557078227",
-   "order": 327,
+   "order": 329,
    "regions": [
     "US"
    ]
@@ -1541,7 +1564,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557077583",
-   "order": 332,
+   "order": 334,
    "regions": [
     "US"
    ]
@@ -1564,7 +1587,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557076525",
-   "order": 333,
+   "order": 335,
    "regions": [
     "US"
    ]
@@ -1587,7 +1610,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:thealleninstitute:8404052",
-   "order": 336,
+   "order": 338,
    "regions": [
     "US"
    ]
@@ -1610,7 +1633,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557076215",
-   "order": 349,
+   "order": 351,
    "regions": [
     "US"
    ]
@@ -1633,7 +1656,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557076203",
-   "order": 353,
+   "order": 355,
    "regions": [
     "Canada"
    ]
@@ -1656,7 +1679,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557076159",
-   "order": 356,
+   "order": 357,
    "regions": [
     "US"
    ]
@@ -1679,7 +1702,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557076142",
-   "order": 357,
+   "order": 358,
    "regions": [
     "US"
    ]
@@ -1702,7 +1725,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557076095",
-   "order": 358,
+   "order": 359,
    "regions": [
     "US"
    ]
@@ -1725,7 +1748,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557075527",
-   "order": 367,
+   "order": 368,
    "regions": [
     "US"
    ]
@@ -1748,7 +1771,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557075490",
-   "order": 369,
+   "order": 370,
    "regions": [
     "US"
    ]
@@ -1771,7 +1794,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557075474",
-   "order": 370,
+   "order": 371,
    "regions": [
     "Canada"
    ]
@@ -1794,7 +1817,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557075457",
-   "order": 371,
+   "order": 372,
    "regions": [
     "US"
    ]
@@ -1817,7 +1840,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557075140",
-   "order": 379,
+   "order": 380,
    "regions": [
     "US"
    ]
@@ -1840,7 +1863,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557075136",
-   "order": 380,
+   "order": 381,
    "regions": [
     "US"
    ]
@@ -1863,7 +1886,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393557075074",
-   "order": 381,
+   "order": 382,
    "regions": [
     "US"
    ]
@@ -1886,7 +1909,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557074642",
-   "order": 388,
+   "order": 389,
    "regions": [
     "US"
    ]
@@ -1909,7 +1932,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393557073455",
-   "order": 407,
+   "order": 408,
    "regions": [
     "US"
    ]
@@ -1932,7 +1955,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557073416",
-   "order": 408,
+   "order": 409,
    "regions": [
     "US"
    ]
@@ -1955,7 +1978,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557070079",
-   "order": 431,
+   "order": 432,
    "regions": [
     "US"
    ]
@@ -1978,7 +2001,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557056017",
-   "order": 446,
+   "order": 447,
    "regions": [
     "US"
    ]
@@ -2002,7 +2025,7 @@
    ],
    "phd": true,
    "job_id": "ashby:mistral.ai:f7245b49-92a0-4111-bba1-343183de7d97",
-   "order": 450,
+   "order": 451,
    "regions": [
     "UK",
     "Europe"
@@ -2026,7 +2049,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8351210",
-   "order": 451,
+   "order": 452,
    "regions": [
     "US"
    ]
@@ -2049,7 +2072,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:thealleninstitute:8337364",
-   "order": 461,
+   "order": 462,
    "regions": [
     "US"
    ]
@@ -2072,7 +2095,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557054069",
-   "order": 479,
+   "order": 480,
    "regions": [
     "US"
    ]
@@ -2096,7 +2119,7 @@
    ],
    "phd": true,
    "job_id": "ashby:etched:05d67dff-a7a4-4ece-a809-3200d95e7440",
-   "order": 481,
+   "order": 482,
    "regions": [
     "US"
    ]
@@ -2119,7 +2142,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557053024",
-   "order": 497,
+   "order": 498,
    "regions": [
     "US"
    ]
@@ -2142,7 +2165,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557053016",
-   "order": 498,
+   "order": 499,
    "regions": [
     "US"
    ]
@@ -2165,7 +2188,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557052982",
-   "order": 499,
+   "order": 500,
    "regions": [
     "US"
    ]
@@ -2189,7 +2212,7 @@
    ],
    "phd": true,
    "job_id": "ashby:sierra:ef896ee9-e903-4a1f-84c2-537373cb9081",
-   "order": 503,
+   "order": 504,
    "regions": [
     "US"
    ]
@@ -2212,7 +2235,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557051409",
-   "order": 511,
+   "order": 512,
    "regions": [
     "US"
    ]
@@ -2235,7 +2258,7 @@
    ],
    "phd": true,
    "job_id": "greenhouse:waymo:8337719",
-   "order": 512,
+   "order": 513,
    "regions": [
     "US"
    ]
@@ -2258,7 +2281,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557050154",
-   "order": 529,
+   "order": 530,
    "regions": [
     "US"
    ]
@@ -2281,7 +2304,7 @@
    ],
    "phd": false,
    "job_id": "eightfold:microsoft.com:1970393557050150",
-   "order": 530,
+   "order": 531,
    "regions": [
     "US"
    ]
@@ -2304,7 +2327,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557050039",
-   "order": 531,
+   "order": 532,
    "regions": [
     "US"
    ]
@@ -2327,7 +2350,7 @@
    ],
    "phd": true,
    "job_id": "eightfold:microsoft.com:1970393557049981",
-   "order": 533,
+   "order": 534,
    "regions": [
     "US"
    ]
@@ -3503,32 +3526,9 @@
    ],
    "phd": false,
    "job_id": "ashby:perplexity:ab076e26-adf1-414f-a006-7b1bdc9247c8",
-   "order": 765,
+   "order": 766,
    "regions": [
     "US"
-   ]
-  },
-  {
-   "company": "Microsoft / MSR",
-   "tier": "bigtech",
-   "ats": "eightfold",
-   "domain": "microsoft.com",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "Copilot & AI Solution Engineer Intern",
-   "location": "Belgium, Brussels Region, Brussels; Brussels, Belgium",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556998782",
-   "posted_at": "2026-09-15T08:58:21+00:00",
-   "department": "MCAPS - Regions",
-   "confidence": "medium",
-   "match": [
-    "title-research"
-   ],
-   "phd": false,
-   "job_id": "eightfold:microsoft.com:1970393556998782",
-   "order": 784,
-   "regions": [
-    "Europe"
    ]
   },
   {

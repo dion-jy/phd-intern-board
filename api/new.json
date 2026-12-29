@@ -1,90 +1,18 @@
 {
- "generated_at": "2026-12-28T07:38:49.330754+00:00",
+ "generated_at": "2026-12-29T07:51:07.186454+00:00",
  "first_run": false,
- "count": 5,
+ "count": 11,
  "jobs": [
   {
-   "company": "Woven by Toyota",
-   "tier": "bigtech",
-   "ats": "lever",
-   "domain": "woven.toyota",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "Research Scientist, Foundation Model, Vision AI (FY27 Internship)",
-   "location": "Tokyo",
-   "url": "https://jobs.lever.co/woven-by-toyota/d0544c82-e643-4d25-8b94-5d09c22d94d6",
-   "posted_at": "2026-12-28T03:14:37.220000+00:00",
-   "department": "Internship",
-   "confidence": "high",
-   "match": [
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "job_id": "lever:woven-by-toyota:d0544c82-e643-4d25-8b94-5d09c22d94d6",
-   "order": 0,
-   "regions": [
-    "Asia"
-   ]
-  },
-  {
-   "company": "Woven by Toyota",
-   "tier": "bigtech",
-   "ats": "lever",
-   "domain": "woven.toyota",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "Robotics Operations Engineer, Robot PF Software (FY27 Internship)",
-   "location": "Tokyo",
-   "url": "https://jobs.lever.co/woven-by-toyota/0be724fc-85ea-4dff-a511-e0ef69cd05f8",
-   "posted_at": "2026-12-28T02:21:45.649000+00:00",
-   "department": "Internship",
-   "confidence": "high",
-   "match": [
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "job_id": "lever:woven-by-toyota:0be724fc-85ea-4dff-a511-e0ef69cd05f8",
-   "order": 1,
-   "regions": [
-    "Asia"
-   ]
-  },
-  {
-   "company": "Woven by Toyota",
-   "tier": "bigtech",
-   "ats": "lever",
-   "domain": "woven.toyota",
-   "source": "ats",
-   "kind": "tracked",
-   "title": "ML Engineer, Offboard ML Behavior (FY27 Internship)",
-   "location": "Tokyo",
-   "url": "https://jobs.lever.co/woven-by-toyota/e2af2a7e-84af-4805-8813-ac94af948f45",
-   "posted_at": "2026-12-25T01:17:34.360000+00:00",
-   "department": "Internship",
-   "confidence": "high",
-   "match": [
-    "ats-intern-flag",
-    "title-research"
-   ],
-   "phd": true,
-   "job_id": "lever:woven-by-toyota:e2af2a7e-84af-4805-8813-ac94af948f45",
-   "order": 46,
-   "regions": [
-    "Asia"
-   ]
-  },
-  {
-   "company": "NetraDyne",
+   "company": "ALTREN AI",
    "tier": "other",
    "ats": "simplify",
    "source": "simplify",
    "kind": "discovery",
-   "title": "AI Research & Engineering Intern",
-   "location": "San Diego, CA",
-   "url": "https://www.netradyne.com/company/careers?gh_jid=4763270005",
-   "posted_at": "2026-12-16T19:56:21+00:00",
+   "title": "AI Data Science Intern",
+   "location": "London, UK",
+   "url": "https://apply.workable.com/altrenai/j/1206BF981C/apply",
+   "posted_at": "2026-12-29T01:45:10+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
@@ -102,22 +30,22 @@
     "N/A"
    ],
    "domain": "",
-   "job_id": "simplify:c1632ebd-2b48-48d5-8772-9068b62530b0",
-   "order": 126,
+   "job_id": "simplify:8aed68d3-df35-435f-9c0e-2cd0ffcbc3d4",
+   "order": 0,
    "regions": [
-    "US"
+    "UK"
    ]
   },
   {
-   "company": "Rippling",
+   "company": "ALTREN AI",
    "tier": "other",
    "ats": "simplify",
    "source": "simplify",
    "kind": "discovery",
-   "title": "Machine Learning Software Engineer Intern",
-   "location": "SF",
-   "url": "https://ats.rippling.com/rippling/jobs/82c13e8f-ae96-4c60-a872-c0ddf9eb0781",
-   "posted_at": "2026-06-05T22:09:20+00:00",
+   "title": "AI Data Science Intern - Simulation Optimization and Reinforcement Learning",
+   "location": "Santa Monica, CA",
+   "url": "https://apply.workable.com/altrenai/j/263B34D737/apply",
+   "posted_at": "2026-12-29T01:45:09+00:00",
    "department": "AI/ML/Data",
    "confidence": "high",
    "match": [
@@ -132,11 +60,293 @@
    ],
    "sponsorship": "Other",
    "terms": [
-    "Winter 2027"
+    "Summer 2027"
    ],
    "domain": "",
-   "job_id": "simplify:0271dfee-afcf-4a95-ad39-156710edc8ce",
-   "order": 962,
+   "job_id": "simplify:5864e97a-6530-4180-9e1f-9ba8c6bc8bf9",
+   "order": 1,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Institute of Foundation Models",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "AI Research Intern - Product",
+   "location": "Sunnyvale, CA",
+   "url": "https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8/apply",
+   "posted_at": "2026-12-29T01:37:24+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:a6690877-62a6-43fd-a519-f2fe4edbc083",
+   "order": 2,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Bitdeer",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Research Engineer Model Efficiency Intern",
+   "location": "Austin, TX, Singapore",
+   "url": "https://bitdeer.breezy.hr/p/c45e44fa50c6/apply",
+   "posted_at": "2026-12-29T01:36:49+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:958d922c-dbfb-4ad5-a6ec-26c67edcfcd4",
+   "order": 3,
+   "regions": [
+    "Asia",
+    "US"
+   ]
+  },
+  {
+   "company": "Oak Ridge National Laboratory",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Postdoctoral Research Associate Intern - AI for Lab Operations",
+   "location": "Oak Ridge, TN",
+   "url": "https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-AI-for-Lab-Operations-TN-37830/1446358200/?ats=successfactors",
+   "posted_at": "2026-12-28T20:06:09+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:d601f6ab-c940-45f6-88b4-29f292340acc",
+   "order": 4,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "National Research Council Canada",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Postdoctoral Research Intern - Reinforcement Learning and Vision",
+   "location": "Hamilton, ON, Canada",
+   "url": "https://recruitment-recrutement.nrc-cnrc.gc.ca/job/Hamilton-Stagiaire-de-recherche-postdoctorale,-Apprentissage-par-renforcement-et-la-vision-ON/596863917/?ats=successfactors",
+   "posted_at": "2026-12-28T20:06:05+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:f6937a2c-107b-4331-8ee7-a4081c3a6c76",
+   "order": 5,
+   "regions": [
+    "Canada"
+   ]
+  },
+  {
+   "company": "National Research Council Canada",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Postdoctoral Research Intern - Uncertainty Quantification in Large Language Models",
+   "location": "Ottawa, ON, Canada",
+   "url": "https://recruitment-recrutement.nrc-cnrc.gc.ca/job/Ottawa-Stagiaire-postdoctorale-Quantification-d'incertitude-dans-les-grands-mod%C3%A8les-de-langages-ON/607413417/?ats=successfactors",
+   "posted_at": "2026-12-28T20:06:04+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:aaa96a5a-bb38-4d1a-bf51-63c4b82e4f20",
+   "order": 6,
+   "regions": [
+    "Canada"
+   ]
+  },
+  {
+   "company": "Microsoft",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Research Intern - AI Frameworks",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
+   "posted_at": "2026-12-28T19:56:02+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "microsoft.com",
+   "job_id": "simplify:4c1ab898-2983-43b9-8eb4-10f78eb19c6e",
+   "order": 7,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Intuitive Surgical",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Reinforcement Learning Engineer Intern",
+   "location": "Sunnyvale, CA",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000169163197",
+   "posted_at": "2026-12-28T19:41:00+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:aab39075-904c-466f-888b-8e402f885958",
+   "order": 8,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Microsoft / MSR",
+   "tier": "bigtech",
+   "ats": "eightfold",
+   "domain": "microsoft.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "Research Intern - AI Frameworks",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
+   "posted_at": "2026-12-28T16:22:43+00:00",
+   "department": "Cloud + AI",
+   "confidence": "high",
+   "match": [
+    "title-strong"
+   ],
+   "phd": true,
+   "job_id": "eightfold:microsoft.com:1970393557167996",
+   "order": 9,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Symbotic",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Robot Perception",
+   "location": "Wilmington, MA",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964",
+   "posted_at": "2026-09-21T00:00:00+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:6a8df327-be36-4d08-802c-d5a2793c0b67",
+   "order": 765,
    "regions": [
     "US"
    ]
