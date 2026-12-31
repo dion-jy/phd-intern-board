@@ -1,6 +1,162 @@
 {
- "generated_at": "2026-12-30T07:32:39.106826+00:00",
+ "generated_at": "2026-12-31T07:36:48.758501+00:00",
  "first_run": false,
- "count": 0,
- "jobs": []
+ "count": 5,
+ "jobs": [
+  {
+   "company": "Microsoft",
+   "tier": "bigtech",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "blindspot",
+   "title": "Research Intern - Large Language Model Foundations",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603",
+   "posted_at": "2026-12-31T02:46:06+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "domain": "microsoft.com",
+   "job_id": "simplify:c0a73649-705f-4e9a-bfcd-a255c47784d0",
+   "order": 0,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "Microsoft / MSR",
+   "tier": "bigtech",
+   "ats": "eightfold",
+   "domain": "microsoft.com",
+   "source": "ats",
+   "kind": "tracked",
+   "title": "Research Intern - Large Language Model Foundations",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603",
+   "posted_at": "2026-12-31T00:22:16+00:00",
+   "department": "Cloud + AI",
+   "confidence": "high",
+   "match": [
+    "title-strong"
+   ],
+   "phd": true,
+   "job_id": "eightfold:microsoft.com:1970393557168603",
+   "order": 1,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "WCIRB California",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Data Research Intern - Data Analytics",
+   "location": "SF",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bb244608-e6f4-40bb-bc83-efdedb8af462&jobId=9201289431485_1&requisitionId=9201289431485_1",
+   "posted_at": "2026-12-31T00:18:42+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-strong"
+   ],
+   "phd": true,
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Winter 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:fdd8db7b-78e8-4e15-a158-9da43aab25fc",
+   "order": 2,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "MITRE",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "AI Engineer Intern",
+   "location": "McLean, VA, Bedford, MA",
+   "url": "https://careers.mitre.org/us/en/job/R117620",
+   "posted_at": "2026-12-30T23:18:38+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "N/A"
+   ],
+   "domain": "",
+   "job_id": "simplify:3517b097-97f1-40bc-a2e0-656dae0cf036",
+   "order": 3,
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "company": "MITRE",
+   "tier": "other",
+   "ats": "simplify",
+   "source": "simplify",
+   "kind": "discovery",
+   "title": "Economic Research & Data Analytics Intern",
+   "location": "Bedford, MA",
+   "url": "https://careers.mitre.org/us/en/job/R118139",
+   "posted_at": "2026-12-30T23:18:36+00:00",
+   "department": "AI/ML/Data",
+   "confidence": "high",
+   "match": [
+    "simplify-degrees-phd",
+    "ats-intern-flag",
+    "title-research"
+   ],
+   "phd": true,
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "terms": [
+    "Spring 2027"
+   ],
+   "domain": "",
+   "job_id": "simplify:3de27b82-8439-4448-b686-9562d05e1abe",
+   "order": 4,
+   "regions": [
+    "US"
+   ]
+  }
+ ]
 }

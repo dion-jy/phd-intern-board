@@ -5,7 +5,42 @@
   <link rel="alternate" href="https://phd-intern-board.github.io/"/>
   <link rel="self" href="https://phd-intern-board.github.io/feed.xml"/>
   <id>https://phd-intern-board.github.io/</id>
-  <updated>2026-12-29T01:45:10+00:00</updated>
+  <updated>2026-12-31T02:46:06+00:00</updated>
+  <entry>
+    <title>Microsoft &#8212; Research Intern - Large Language Model Foundations</title>
+    <link rel="alternate" href="https://apply.careers.microsoft.com/careers/job/1970393557168603"/>
+    <id>urn:phd-intern-board:simplify:c0a73649-705f-4e9a-bfcd-a255c47784d0</id>
+    <updated>2026-12-31T02:46:06+00:00</updated>
+    <summary>Redmond, WA · Big tech · PhD</summary>
+  </entry>
+  <entry>
+    <title>Microsoft / MSR &#8212; Research Intern - Large Language Model Foundations</title>
+    <link rel="alternate" href="https://apply.careers.microsoft.com/careers/job/1970393557168603"/>
+    <id>urn:phd-intern-board:eightfold:microsoft.com:1970393557168603</id>
+    <updated>2026-12-31T00:22:16+00:00</updated>
+    <summary>United States, Washington, Redmond · Big tech · PhD</summary>
+  </entry>
+  <entry>
+    <title>WCIRB California &#8212; Data Research Intern - Data Analytics</title>
+    <link rel="alternate" href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bb244608-e6f4-40bb-bc83-efdedb8af462&amp;jobId=9201289431485_1&amp;requisitionId=9201289431485_1"/>
+    <id>urn:phd-intern-board:simplify:fdd8db7b-78e8-4e15-a158-9da43aab25fc</id>
+    <updated>2026-12-31T00:18:42+00:00</updated>
+    <summary>SF · Other · PhD</summary>
+  </entry>
+  <entry>
+    <title>MITRE &#8212; AI Engineer Intern</title>
+    <link rel="alternate" href="https://careers.mitre.org/us/en/job/R117620"/>
+    <id>urn:phd-intern-board:simplify:3517b097-97f1-40bc-a2e0-656dae0cf036</id>
+    <updated>2026-12-30T23:18:38+00:00</updated>
+    <summary>McLean, VA, Bedford, MA · Other · PhD</summary>
+  </entry>
+  <entry>
+    <title>MITRE &#8212; Economic Research &amp; Data Analytics Intern</title>
+    <link rel="alternate" href="https://careers.mitre.org/us/en/job/R118139"/>
+    <id>urn:phd-intern-board:simplify:3de27b82-8439-4448-b686-9562d05e1abe</id>
+    <updated>2026-12-30T23:18:36+00:00</updated>
+    <summary>Bedford, MA · Other · PhD</summary>
+  </entry>
   <entry>
     <title>ALTREN AI &#8212; AI Data Science Intern</title>
     <link rel="alternate" href="https://apply.workable.com/altrenai/j/1206BF981C/apply"/>
@@ -33,13 +68,6 @@
     <id>urn:phd-intern-board:simplify:958d922c-dbfb-4ad5-a6ec-26c67edcfcd4</id>
     <updated>2026-12-29T01:36:49+00:00</updated>
     <summary>Austin, TX, Singapore · Other · PhD</summary>
-  </entry>
-  <entry>
-    <title>Oak Ridge National Laboratory &#8212; Postdoctoral Research Associate Intern - AI for Lab Operations</title>
-    <link rel="alternate" href="https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-AI-for-Lab-Operations-TN-37830/1446358200/?ats=successfactors"/>
-    <id>urn:phd-intern-board:simplify:d601f6ab-c940-45f6-88b4-29f292340acc</id>
-    <updated>2026-12-28T20:06:09+00:00</updated>
-    <summary>Oak Ridge, TN · Other · PhD</summary>
   </entry>
   <entry>
     <title>National Research Council Canada &#8212; Postdoctoral Research Intern - Reinforcement Learning and Vision</title>
@@ -397,33 +425,5 @@
     <id>urn:phd-intern-board:simplify:639b2689-416a-4683-8570-abcadc6c7cee</id>
     <updated>2026-12-24T00:00:00+00:00</updated>
     <summary>Palo Alto, CA · Other · PhD</summary>
-  </entry>
-  <entry>
-    <title>Guardant Health &#8212; Machine Learning Intern</title>
-    <link rel="alternate" href="https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1"/>
-    <id>urn:phd-intern-board:simplify:53883556-0b11-4354-ab2f-0e548e2f9806</id>
-    <updated>2026-12-24T00:00:00+00:00</updated>
-    <summary>Palo Alto, CA · Other · PhD</summary>
-  </entry>
-  <entry>
-    <title>Evolve Technology &#8212; Machine Learning Engineer Intern - Edge AI &amp; Model Optimization</title>
-    <link rel="alternate" href="https://apply.workable.com/evolv-technology/j/46D1F60503/apply"/>
-    <id>urn:phd-intern-board:simplify:356b3ff2-59b5-4d06-a6c4-be249e8c1f65</id>
-    <updated>2026-12-23T23:17:23+00:00</updated>
-    <summary>Waltham, MA · Other · PhD</summary>
-  </entry>
-  <entry>
-    <title>Mistral AI &#8212; Applied Scientist (Internship), EMEA</title>
-    <link rel="alternate" href="https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c"/>
-    <id>urn:phd-intern-board:ashby:mistral.ai:c8beaf12-675c-4b63-a07c-8bad9260c08c</id>
-    <updated>2026-12-23T21:20:48.682+00:00</updated>
-    <summary>Paris, London · Frontier lab · PhD</summary>
-  </entry>
-  <entry>
-    <title>Amii &#8212; Machine Learning Resident</title>
-    <link rel="alternate" href="https://amii.bamboohr.com/careers/263/"/>
-    <id>urn:phd-intern-board:simplify:b50f4d26-841a-476a-98d8-75cb0a0627d4</id>
-    <updated>2026-12-23T19:40:11+00:00</updated>
-    <summary>Calgary, AB, Canada · Other · PhD</summary>
   </entry>
 </feed>
