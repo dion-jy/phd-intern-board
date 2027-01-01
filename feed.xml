@@ -5,7 +5,28 @@
   <link rel="alternate" href="https://phd-intern-board.github.io/"/>
   <link rel="self" href="https://phd-intern-board.github.io/feed.xml"/>
   <id>https://phd-intern-board.github.io/</id>
-  <updated>2026-12-31T02:46:06+00:00</updated>
+  <updated>2026-12-31T23:41:37+00:00</updated>
+  <entry>
+    <title>IBM &#8212; AI Native Hardware &amp; Software Codesign Intern</title>
+    <link rel="alternate" href="https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488"/>
+    <id>urn:phd-intern-board:simplify:c117fef7-3e9f-444c-9d03-3a5fe5d87163</id>
+    <updated>2026-12-31T23:41:37+00:00</updated>
+    <summary>San Jose, CA, Yorktown Heights, NY · Big tech · PhD</summary>
+  </entry>
+  <entry>
+    <title>Microsoft &#8212; Research Intern - Azure Research, Systems</title>
+    <link rel="alternate" href="https://apply.careers.microsoft.com/careers/job/1970393557168499"/>
+    <id>urn:phd-intern-board:simplify:0a47b375-9aec-49a6-a569-720296f7b702</id>
+    <updated>2026-12-31T20:04:22+00:00</updated>
+    <summary>United States · Big tech · PhD</summary>
+  </entry>
+  <entry>
+    <title>Samsung Research America &#8212; Summer Intern - AI Wireless Research</title>
+    <link rel="alternate" href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002"/>
+    <id>urn:phd-intern-board:simplify:4ffc06ee-80d7-4698-aec2-949646b0499a</id>
+    <updated>2026-12-31T16:27:18+00:00</updated>
+    <summary>Plano, TX · Other · PhD</summary>
+  </entry>
   <entry>
     <title>Microsoft &#8212; Research Intern - Large Language Model Foundations</title>
     <link rel="alternate" href="https://apply.careers.microsoft.com/careers/job/1970393557168603"/>
@@ -28,6 +49,13 @@
     <summary>SF · Other · PhD</summary>
   </entry>
   <entry>
+    <title>Genentech &#8212; Summer Intern - R&amp;D Autonomous Lab Accelerator</title>
+    <link rel="alternate" href="https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-R-D-Autonomous-Lab-Accelerator_202612-132632"/>
+    <id>urn:phd-intern-board:simplify:b82b8b15-db68-4eb7-b8a8-04b84c30b245</id>
+    <updated>2026-12-31T00:00:00+00:00</updated>
+    <summary>South SF · Other · PhD</summary>
+  </entry>
+  <entry>
     <title>MITRE &#8212; AI Engineer Intern</title>
     <link rel="alternate" href="https://careers.mitre.org/us/en/job/R117620"/>
     <id>urn:phd-intern-board:simplify:3517b097-97f1-40bc-a2e0-656dae0cf036</id>
@@ -40,6 +68,13 @@
     <id>urn:phd-intern-board:simplify:3de27b82-8439-4448-b686-9562d05e1abe</id>
     <updated>2026-12-30T23:18:36+00:00</updated>
     <summary>Bedford, MA · Other · PhD</summary>
+  </entry>
+  <entry>
+    <title>Microsoft / MSR &#8212; Research Intern - Azure Research - Systems</title>
+    <link rel="alternate" href="https://apply.careers.microsoft.com/careers/job/1970393557168499"/>
+    <id>urn:phd-intern-board:eightfold:microsoft.com:1970393557168499</id>
+    <updated>2026-12-30T15:40:00+00:00</updated>
+    <summary>United States, Washington, Redmond, United States · Big tech · PhD</summary>
   </entry>
   <entry>
     <title>ALTREN AI &#8212; AI Data Science Intern</title>
@@ -280,20 +315,6 @@
     <summary>Lexington, MA · Other · PhD</summary>
   </entry>
   <entry>
-    <title>Siemens &#8212; Research Intern - Scientific Machine Learning for Physics and Simulation</title>
-    <link rel="alternate" href="https://siemens.avature.net/en_US/externaljobs/JobDetail/530519"/>
-    <id>urn:phd-intern-board:simplify:e9c4766f-fc38-4d8c-a2b2-592d61be0ae9</id>
-    <updated>2026-12-25T20:36:49+00:00</updated>
-    <summary>Remote in USA · Other · PhD</summary>
-  </entry>
-  <entry>
-    <title>Siemens &#8212; Research Intern - Machine Learning for Electronics Design Automation</title>
-    <link rel="alternate" href="https://siemens.avature.net/en_US/externaljobs/JobDetail/530520"/>
-    <id>urn:phd-intern-board:simplify:1f7dd77e-9247-4c54-bede-c6594fe61887</id>
-    <updated>2026-12-25T20:36:45+00:00</updated>
-    <summary>Remote in USA · Other · PhD</summary>
-  </entry>
-  <entry>
     <title>Oceaneering &#8212; C++ Robotics Algorithm Developer Intern</title>
     <link rel="alternate" href="https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713"/>
     <id>urn:phd-intern-board:simplify:0042203d-2722-4f5c-a90d-d69dc0d9f3e8</id>
@@ -320,13 +341,6 @@
     <id>urn:phd-intern-board:simplify:158ae302-e710-4f4f-9ccb-ca6574e71a19</id>
     <updated>2026-12-25T19:13:18+00:00</updated>
     <summary>Berkeley, CA · Other · PhD</summary>
-  </entry>
-  <entry>
-    <title>Siemens &#8212; Research Intern - Machine Learning for Power Systems</title>
-    <link rel="alternate" href="https://siemens.avature.net/en_US/externaljobs/JobDetail/530521"/>
-    <id>urn:phd-intern-board:simplify:441a9b87-7735-4f5a-b3c7-16ae78cfb445</id>
-    <updated>2026-12-25T16:33:51+00:00</updated>
-    <summary>Remote in USA · Other · PhD</summary>
   </entry>
   <entry>
     <title>Siemens &#8212; Scientific ML for Fluid Dynamics Simulations Intern</title>
@@ -411,19 +425,5 @@
     <id>urn:phd-intern-board:simplify:015c2257-09f3-4cd6-89dc-95d8e1572df8</id>
     <updated>2026-12-24T15:53:25+00:00</updated>
     <summary>Cambridge, UK · Big tech · PhD</summary>
-  </entry>
-  <entry>
-    <title>Evolve Technology &#8212; Applied Scientist Intern - CV &amp; Sensor Fusion</title>
-    <link rel="alternate" href="https://apply.workable.com/evolv-technology/j/D87892FB3B/apply"/>
-    <id>urn:phd-intern-board:simplify:8a941886-758f-4606-838c-624e65db1f94</id>
-    <updated>2026-12-24T15:31:16+00:00</updated>
-    <summary>Waltham, MA · Other · PhD</summary>
-  </entry>
-  <entry>
-    <title>Guardant Health &#8212; Machine Learning Intern</title>
-    <link rel="alternate" href="https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1"/>
-    <id>urn:phd-intern-board:simplify:639b2689-416a-4683-8570-abcadc6c7cee</id>
-    <updated>2026-12-24T00:00:00+00:00</updated>
-    <summary>Palo Alto, CA · Other · PhD</summary>
   </entry>
 </feed>

@@ -1,39 +1,39 @@
 {
- "generated_at": "2026-12-31T07:36:48.758501+00:00",
+ "generated_at": "2027-01-01T07:49:17.515853+00:00",
  "scanned_labs": 110,
- "scanned_jobs": 8241,
+ "scanned_jobs": 8245,
  "by_kind": {
-  "blindspot": 376,
-  "tracked": 184,
-  "discovery": 425,
+  "blindspot": 378,
+  "discovery": 421,
+  "tracked": 185,
   "evergreen": 26
  },
- "total_listings": 1011,
- "matched": 184,
+ "total_listings": 1010,
+ "matched": 185,
  "off_board_file": 6,
  "evergreen": 26,
  "xposts": 22,
- "discover": 801,
+ "discover": 799,
  "simplify": {
   "season": "Summer2027",
   "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
   "tried": [
-   "Summer2027: 5830 live",
    "Summer2028: HTTP 404",
-   "Summer2026: 5830 live"
+   "Summer2029: HTTP 404",
+   "Summer2027: 5770 live"
   ],
   "newest_entry_age_days": 0,
   "stale": false,
-  "total": 19064,
-  "active": 5830,
-  "phd": 1448,
-  "blindspot": 376,
-  "discovery": 564,
+  "total": 19016,
+  "active": 5770,
+  "phd": 1442,
+  "blindspot": 378,
+  "discovery": 561,
   "dropped_tracked": 65,
-  "dropped_category": 427,
+  "dropped_category": 422,
   "dropped_excluded": 16,
   "by_title": 105,
-  "discovery_after_title_filter": 425
+  "discovery_after_title_filter": 421
  },
  "new": 5,
  "by_lab": [
@@ -41,8 +41,8 @@
    "lab": "Microsoft / MSR",
    "ats": "eightfold",
    "slug": "apply.careers.microsoft.com/microsoft.com",
-   "postings": 99,
-   "matched": 83,
+   "postings": 98,
+   "matched": 84,
    "evergreen": 0,
    "error": null
   },
@@ -77,7 +77,7 @@
    "lab": "Mistral AI",
    "ats": "ashby",
    "slug": "mistral.ai",
-   "postings": 291,
+   "postings": 293,
    "matched": 6,
    "evergreen": 0,
    "error": null
@@ -95,7 +95,7 @@
    "lab": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "postings": 735,
+   "postings": 736,
    "matched": 3,
    "evergreen": 1,
    "error": null
@@ -113,7 +113,7 @@
    "lab": "Perplexity",
    "ats": "ashby",
    "slug": "perplexity",
-   "postings": 152,
+   "postings": 155,
    "matched": 3,
    "evergreen": 0,
    "error": null
@@ -194,7 +194,7 @@
    "lab": "Databricks",
    "ats": "greenhouse",
    "slug": "databricks",
-   "postings": 684,
+   "postings": 683,
    "matched": 1,
    "evergreen": 0,
    "error": null
@@ -212,7 +212,7 @@
    "lab": "Cognition",
    "ats": "ashby",
    "slug": "cognition",
-   "postings": 188,
+   "postings": 189,
    "matched": 0,
    "evergreen": 1,
    "error": null
@@ -284,7 +284,7 @@
    "lab": "Cresta",
    "ats": "greenhouse",
    "slug": "cresta",
-   "postings": 57,
+   "postings": 56,
    "matched": 1,
    "evergreen": 0,
    "error": null
@@ -428,7 +428,7 @@
    "lab": "CoreWeave",
    "ats": "greenhouse",
    "slug": "coreweave",
-   "postings": 340,
+   "postings": 343,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -545,7 +545,7 @@
    "lab": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "postings": 66,
+   "postings": 63,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -1023,7 +1023,7 @@
    "postings": null,
    "matched": 0,
    "evergreen": 0,
-   "error": "ValueError: http 429 on 'phd intern'",
+   "error": "ValueError: http 429 on 'research intern'",
    "carried": 0
   },
   {
@@ -1138,7 +1138,7 @@
    "lab": "Sony (global)",
    "ats": "workday",
    "slug": "sonyglobal.wd1.myworkdayjobs.com/sonyglobal/SonyGlobalCareers",
-   "error": "ValueError: http 429 on 'phd intern'"
+   "error": "ValueError: http 429 on 'research intern'"
   },
   {
    "lab": "Samsung Research",
