@@ -1,48 +1,48 @@
 {
- "generated_at": "2027-01-01T07:49:17.515853+00:00",
+ "generated_at": "2027-01-02T07:25:39.225934+00:00",
  "scanned_labs": 110,
- "scanned_jobs": 8245,
+ "scanned_jobs": 8246,
  "by_kind": {
-  "blindspot": 378,
-  "discovery": 421,
-  "tracked": 185,
+  "blindspot": 377,
+  "discovery": 418,
+  "tracked": 184,
   "evergreen": 26
  },
- "total_listings": 1010,
- "matched": 185,
+ "total_listings": 1005,
+ "matched": 184,
  "off_board_file": 6,
  "evergreen": 26,
  "xposts": 22,
- "discover": 799,
+ "discover": 795,
  "simplify": {
   "season": "Summer2027",
   "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
   "tried": [
    "Summer2028: HTTP 404",
    "Summer2029: HTTP 404",
-   "Summer2027: 5770 live"
+   "Summer2027: 5761 live"
   ],
   "newest_entry_age_days": 0,
   "stale": false,
-  "total": 19016,
-  "active": 5770,
-  "phd": 1442,
-  "blindspot": 378,
-  "discovery": 561,
+  "total": 18954,
+  "active": 5761,
+  "phd": 1437,
+  "blindspot": 377,
+  "discovery": 558,
   "dropped_tracked": 65,
-  "dropped_category": 422,
+  "dropped_category": 421,
   "dropped_excluded": 16,
   "by_title": 105,
-  "discovery_after_title_filter": 421
+  "discovery_after_title_filter": 418
  },
- "new": 5,
+ "new": 0,
  "by_lab": [
   {
    "lab": "Microsoft / MSR",
    "ats": "eightfold",
    "slug": "apply.careers.microsoft.com/microsoft.com",
-   "postings": 98,
-   "matched": 84,
+   "postings": 96,
+   "matched": 83,
    "evergreen": 0,
    "error": null
   },
@@ -95,7 +95,7 @@
    "lab": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "postings": 736,
+   "postings": 737,
    "matched": 3,
    "evergreen": 1,
    "error": null
@@ -257,7 +257,7 @@
    "lab": "Glean",
    "ats": "greenhouse",
    "slug": "gleanwork",
-   "postings": 112,
+   "postings": 111,
    "matched": 1,
    "evergreen": 0,
    "error": null
@@ -428,7 +428,7 @@
    "lab": "CoreWeave",
    "ats": "greenhouse",
    "slug": "coreweave",
-   "postings": 343,
+   "postings": 346,
    "matched": 0,
    "evergreen": 0,
    "error": null
@@ -965,7 +965,7 @@
    "postings": null,
    "matched": 0,
    "evergreen": 0,
-   "error": "ValueError: http 429 on 'research intern'",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "carried": 0
   },
   {
@@ -975,7 +975,7 @@
    "postings": null,
    "matched": 0,
    "evergreen": 0,
-   "error": "ValueError: http 429 on 'research intern'",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "carried": 0
   },
   {
@@ -1013,7 +1013,7 @@
    "postings": null,
    "matched": 0,
    "evergreen": 0,
-   "error": "ValueError: http 429 on 'research intern'",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "carried": 0
   },
   {
@@ -1023,7 +1023,7 @@
    "postings": null,
    "matched": 0,
    "evergreen": 0,
-   "error": "ValueError: http 429 on 'research intern'",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "carried": 0
   },
   {
@@ -1114,13 +1114,13 @@
    "lab": "NVIDIA",
    "ats": "workday",
    "slug": "nvidia.wd5.myworkdayjobs.com/nvidia/NVIDIAExternalCareerSite",
-   "error": "ValueError: http 429 on 'research intern'"
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "lab": "Adobe",
    "ats": "workday",
    "slug": "adobe.wd5.myworkdayjobs.com/adobe/external_experienced",
-   "error": "ValueError: http 429 on 'research intern'"
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "lab": "Langfuse",
@@ -1132,13 +1132,13 @@
    "lab": "Sony AI (Japan)",
    "ats": "workday",
    "slug": "sonyglobal.wd1.myworkdayjobs.com/sonyglobal/SonyJapanCareers",
-   "error": "ValueError: http 429 on 'research intern'"
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "lab": "Sony (global)",
    "ats": "workday",
    "slug": "sonyglobal.wd1.myworkdayjobs.com/sonyglobal/SonyGlobalCareers",
-   "error": "ValueError: http 429 on 'research intern'"
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "lab": "Samsung Research",
